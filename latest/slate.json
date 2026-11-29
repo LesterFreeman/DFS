@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-29T22:14:56Z",
+ "generated_at": "2026-11-29T22:39:03Z",
  "sample": false,
  "season": 2026,
  "week": 12,
@@ -122,11 +122,11 @@
    "away": "LV",
    "home": "CLE",
    "kickoff": "2026-11-30T01:20:00Z",
-   "total": 38.5,
-   "spread": 5.5,
+   "total": 37.5,
+   "spread": 6.0,
    "implied": {
-    "CLE": 22.0,
-    "LV": 16.5
+    "CLE": 21.75,
+    "LV": 15.75
    }
   },
   {
