@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T17:13:30Z",
+ "generated_at": "2026-11-29T17:56:04Z",
  "sources": [
   {
    "name": "draftkings_csv",
@@ -22,7 +22,7 @@
    "kind": "salaries",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-11-29T17:13:30Z",
+   "fetched_at": "2026-11-29T17:56:04Z",
    "rows": 576,
    "coverage": null,
    "error": null,
@@ -38,7 +38,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-11-29T17:13:30Z",
+   "fetched_at": "2026-11-29T17:56:04Z",
    "rows": 4225,
    "coverage": null,
    "error": null,
@@ -51,7 +51,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-11-29T17:13:30Z",
+   "fetched_at": "2026-11-29T17:56:04Z",
    "rows": 272,
    "coverage": null,
    "error": null,
@@ -64,9 +64,9 @@
    "kind": "projections",
    "access": "Undocumented public endpoint",
    "status": "ok",
-   "fetched_at": "2026-11-29T17:13:30Z",
-   "rows": 433,
-   "coverage": 0.977,
+   "fetched_at": "2026-11-29T17:56:04Z",
+   "rows": 440,
+   "coverage": 0.97,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -77,13 +77,13 @@
    "kind": "projections",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-11-29T17:13:30Z",
-   "rows": 338,
-   "coverage": 0.964,
+   "fetched_at": "2026-11-29T17:56:04Z",
+   "rows": 340,
+   "coverage": 0.955,
    "error": null,
    "stale_hours": null,
    "notes": [
-    "limit 1000 + sort by owned: 1000 players, 338 week-12 projections",
+    "limit 1000 + sort by owned: 1000 players, 340 week-12 projections",
     "using: limit 1000 + sort by owned"
    ]
   },
@@ -93,7 +93,7 @@
    "kind": "projections",
    "access": "Scraped HTML",
    "status": "ok",
-   "fetched_at": "2026-11-29T17:13:30Z",
+   "fetched_at": "2026-11-29T17:56:04Z",
    "rows": 362,
    "coverage": 0.982,
    "error": null,
@@ -106,7 +106,7 @@
    "kind": "projections",
    "access": "Derived from nflverse lines",
    "status": "ok",
-   "fetched_at": "2026-11-29T17:13:30Z",
+   "fetched_at": "2026-11-29T17:56:04Z",
    "rows": 22,
    "coverage": 1.0,
    "error": null,
@@ -236,7 +236,7 @@
    "kind": "projections",
    "access": "Uploaded CSV",
    "status": "ok",
-   "fetched_at": "2026-11-29T17:13:30Z",
+   "fetched_at": "2026-11-29T17:56:04Z",
    "rows": 574,
    "coverage": 1.0,
    "error": null,
@@ -257,7 +257,7 @@
    "error": null,
    "stale_hours": null,
    "notes": [
-    "reused download from 2.8h ago (refreshed every 20h)"
+    "reused download from 3.5h ago (refreshed every 20h)"
    ]
   },
   {
@@ -266,7 +266,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-11-29T17:13:30Z",
+   "fetched_at": "2026-11-29T17:56:04Z",
    "rows": 9802,
    "coverage": null,
    "error": null,
@@ -279,7 +279,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-11-29T17:13:30Z",
+   "fetched_at": "2026-11-29T17:56:04Z",
    "rows": 336,
    "coverage": null,
    "error": null,

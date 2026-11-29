@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-29T17:13:30Z",
+ "generated_at": "2026-11-29T17:56:04Z",
  "sample": false,
  "season": 2026,
  "week": 12,
@@ -38,11 +38,11 @@
    "away": "NO",
    "home": "CIN",
    "kickoff": "2026-11-29T18:00:00Z",
-   "total": 48.5,
+   "total": 47.5,
    "spread": 9.5,
    "implied": {
-    "CIN": 29.0,
-    "NO": 19.5
+    "CIN": 28.5,
+    "NO": 19.0
    }
   },
   {
@@ -98,11 +98,11 @@
    "away": "SEA",
    "home": "SF",
    "kickoff": "2026-11-29T21:25:00Z",
-   "total": 41.5,
+   "total": 40.5,
    "spread": -1.5,
    "implied": {
-    "SF": 20.0,
-    "SEA": 21.5
+    "SF": 19.5,
+    "SEA": 21.0
    }
   },
   {
