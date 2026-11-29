@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T18:28:29Z",
+ "generated_at": "2026-11-29T22:14:56Z",
  "sources": [
   {
    "name": "draftkings_csv",
@@ -22,7 +22,7 @@
    "kind": "salaries",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-11-29T18:28:29Z",
+   "fetched_at": "2026-11-29T22:14:56Z",
    "rows": 576,
    "coverage": null,
    "error": null,
@@ -38,7 +38,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-11-29T18:28:29Z",
+   "fetched_at": "2026-11-29T22:14:56Z",
    "rows": 4225,
    "coverage": null,
    "error": null,
@@ -51,7 +51,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-11-29T18:28:29Z",
+   "fetched_at": "2026-11-29T22:14:56Z",
    "rows": 272,
    "coverage": null,
    "error": null,
@@ -64,9 +64,9 @@
    "kind": "projections",
    "access": "Undocumented public endpoint",
    "status": "ok",
-   "fetched_at": "2026-11-29T18:28:29Z",
-   "rows": 440,
-   "coverage": 0.97,
+   "fetched_at": "2026-11-29T22:14:56Z",
+   "rows": 436,
+   "coverage": 0.908,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -77,9 +77,9 @@
    "kind": "projections",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-11-29T18:28:29Z",
+   "fetched_at": "2026-11-29T22:14:56Z",
    "rows": 340,
-   "coverage": 0.955,
+   "coverage": 0.891,
    "error": null,
    "stale_hours": null,
    "notes": [
@@ -93,9 +93,9 @@
    "kind": "projections",
    "access": "Scraped HTML",
    "status": "ok",
-   "fetched_at": "2026-11-29T18:28:29Z",
-   "rows": 362,
-   "coverage": 0.982,
+   "fetched_at": "2026-11-29T22:14:56Z",
+   "rows": 361,
+   "coverage": 0.916,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -106,7 +106,7 @@
    "kind": "projections",
    "access": "Derived from nflverse lines",
    "status": "ok",
-   "fetched_at": "2026-11-29T18:28:29Z",
+   "fetched_at": "2026-11-29T22:14:56Z",
    "rows": 22,
    "coverage": 1.0,
    "error": null,
@@ -236,9 +236,9 @@
    "kind": "projections",
    "access": "Uploaded CSV",
    "status": "ok",
-   "fetched_at": "2026-11-29T18:28:29Z",
+   "fetched_at": "2026-11-29T22:14:56Z",
    "rows": 574,
-   "coverage": 1.0,
+   "coverage": 0.957,
    "error": null,
    "stale_hours": null,
    "notes": [
@@ -257,7 +257,7 @@
    "error": null,
    "stale_hours": null,
    "notes": [
-    "reused download from 4.0h ago (refreshed every 20h)"
+    "reused download from 7.8h ago (refreshed every 20h)"
    ]
   },
   {
@@ -266,8 +266,8 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-11-29T18:28:29Z",
-   "rows": 9802,
+   "fetched_at": "2026-11-29T22:14:56Z",
+   "rows": 9938,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -279,8 +279,8 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-11-29T18:28:29Z",
-   "rows": 336,
+   "fetched_at": "2026-11-29T22:14:56Z",
+   "rows": 348,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -315,7 +315,7 @@
      "name": "Nicholas Singleton",
      "pos": "RB",
      "team": "TEN",
-     "points": 3.96
+     "points": 4.25
     }
    ],
    "cbs": [
@@ -354,10 +354,47 @@
     }
    ]
   },
-  "no_projection": [],
+  "no_projection": [
+   {
+    "name": "Bhayshul Tuten",
+    "pos": "RB",
+    "team": "JAX",
+    "salary": 7300
+   },
+   {
+    "name": "Parker Washington",
+    "pos": "WR",
+    "team": "JAX",
+    "salary": 7000
+   },
+   {
+    "name": "Omar Cooper Jr.",
+    "pos": "WR",
+    "team": "NYJ",
+    "salary": 5400
+   },
+   {
+    "name": "Seth McGowan",
+    "pos": "RB",
+    "team": "IND",
+    "salary": 4900
+   },
+   {
+    "name": "Jordan Addison",
+    "pos": "WR",
+    "team": "MIN",
+    "salary": 4300
+   },
+   {
+    "name": "Kayshon Boutte",
+    "pos": "WR",
+    "team": "HOU",
+    "salary": 4000
+   }
+  ],
   "calibration": {}
  },
  "notes": [
-  "history: kept the pre-kickoff projections of 310 players whose games have started"
+  "history: kept the pre-kickoff projections of 479 players whose games have started"
  ]
 }
