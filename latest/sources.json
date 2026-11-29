@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T03:34:09Z",
+ "generated_at": "2026-11-29T14:28:27Z",
  "sources": [
   {
    "name": "draftkings_csv",
@@ -22,7 +22,7 @@
    "kind": "salaries",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-11-29T03:34:09Z",
+   "fetched_at": "2026-11-29T14:28:27Z",
    "rows": 576,
    "coverage": null,
    "error": null,
@@ -38,7 +38,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-11-29T03:34:09Z",
+   "fetched_at": "2026-11-29T14:28:27Z",
    "rows": 4225,
    "coverage": null,
    "error": null,
@@ -51,7 +51,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-11-29T03:34:09Z",
+   "fetched_at": "2026-11-29T14:28:27Z",
    "rows": 272,
    "coverage": null,
    "error": null,
@@ -64,9 +64,9 @@
    "kind": "projections",
    "access": "Undocumented public endpoint",
    "status": "ok",
-   "fetched_at": "2026-11-29T03:34:09Z",
+   "fetched_at": "2026-11-29T14:28:27Z",
    "rows": 431,
-   "coverage": 0.985,
+   "coverage": 0.978,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -77,7 +77,7 @@
    "kind": "projections",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-11-29T03:34:09Z",
+   "fetched_at": "2026-11-29T14:28:27Z",
    "rows": 338,
    "coverage": 0.964,
    "error": null,
@@ -93,7 +93,7 @@
    "kind": "projections",
    "access": "Scraped HTML",
    "status": "ok",
-   "fetched_at": "2026-11-29T03:34:09Z",
+   "fetched_at": "2026-11-29T14:28:27Z",
    "rows": 362,
    "coverage": 0.982,
    "error": null,
@@ -106,7 +106,7 @@
    "kind": "projections",
    "access": "Derived from nflverse lines",
    "status": "ok",
-   "fetched_at": "2026-11-29T03:34:09Z",
+   "fetched_at": "2026-11-29T14:28:27Z",
    "rows": 22,
    "coverage": 1.0,
    "error": null,
@@ -231,19 +231,32 @@
    "notes": []
   },
   {
+   "name": "fantasypros",
+   "label": "Fantasypros (uploaded)",
+   "kind": "projections",
+   "access": "Uploaded CSV",
+   "status": "ok",
+   "fetched_at": "2026-11-29T14:28:27Z",
+   "rows": 574,
+   "coverage": 1.0,
+   "error": null,
+   "stale_hours": null,
+   "notes": [
+    "using projections/fantasypros_week12_dst.csv (uploaded Sun Nov 29 14:26Z), projections/fantasypros_week12_flex.csv (uploaded Sun Nov 29 14:26Z), projections/fantasypros_week12_qb.csv (uploaded Sun Nov 29 14:26Z)"
+   ]
+  },
+  {
    "name": "sleeper_status",
    "label": "Sleeper injuries",
    "kind": "status",
    "access": "Documented public API (unofficial)",
    "status": "ok",
-   "fetched_at": "2026-11-28T17:55:27Z",
-   "rows": 837,
+   "fetched_at": "2026-11-29T14:28:27Z",
+   "rows": 838,
    "coverage": null,
    "error": null,
    "stale_hours": null,
-   "notes": [
-    "reused download from 9.6h ago (refreshed every 20h)"
-   ]
+   "notes": []
   },
   {
    "name": "nflverse_stats",
@@ -251,7 +264,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-11-29T03:34:09Z",
+   "fetched_at": "2026-11-29T14:28:27Z",
    "rows": 9802,
    "coverage": null,
    "error": null,
@@ -264,7 +277,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-11-29T03:34:09Z",
+   "fetched_at": "2026-11-29T14:28:27Z",
    "rows": 336,
    "coverage": null,
    "error": null,
@@ -292,7 +305,7 @@
      "name": "Nicholas Singleton",
      "pos": "RB",
      "team": "TEN",
-     "points": 0.45
+     "points": 0.46
     }
    ],
    "espn": [
@@ -308,7 +321,7 @@
      "name": "Kenneth Gainwell",
      "pos": "RB",
      "team": "TB",
-     "points": 8.96
+     "points": 8.97
     },
     {
      "name": "Hayden Rucci",
@@ -317,7 +330,21 @@
      "points": 1.78
     }
    ],
-   "vegas_dst": []
+   "vegas_dst": [],
+   "fantasypros": [
+    {
+     "name": "Nicholas Singleton",
+     "pos": "RB",
+     "team": "TEN",
+     "points": 1.24
+    },
+    {
+     "name": "Jawhar Jordan",
+     "pos": "RB",
+     "team": "HOU",
+     "points": 0.0
+    }
+   ]
   },
   "no_projection": [],
   "calibration": {}
