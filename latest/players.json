@@ -1544,11 +1544,11 @@
   "name": "Deshaun Watson",
   "pos": "QB",
   "team": "CLE",
-  "opp": "LV",
-  "home": true,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 5400,
   "status": "ACTIVE",
   "status_detail": {
@@ -1570,7 +1570,7 @@
   "proj_min": 15.91,
   "proj_max": 20.65,
   "team_total": 22.0,
-  "opp_total": 15.5,
+  "opp_total": null,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -1701,14 +1701,7 @@
    "tgt_share": 0.0,
    "games_20": 3
   },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 20.5,
-   "rank": 6,
-   "pos_avg": 17.9,
-   "games": 11,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45083936",
@@ -5861,11 +5854,11 @@
   "name": "Quinshon Judkins",
   "pos": "RB",
   "team": "CLE",
-  "opp": "LV",
-  "home": true,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 5500,
   "status": "ACTIVE",
   "status_detail": {
@@ -5887,7 +5880,7 @@
   "proj_min": 13.01,
   "proj_max": 16.2,
   "team_total": 22.0,
-  "opp_total": 15.5,
+  "opp_total": null,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -6027,14 +6020,7 @@
    "tgt_share": 0.092,
    "games_20": 2
   },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 27.4,
-   "rank": 4,
-   "pos_avg": 22.6,
-   "games": 11,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084279",
@@ -6517,11 +6503,11 @@
   "name": "Fernando Mendoza",
   "pos": "QB",
   "team": "LV",
-  "opp": "CLE",
-  "home": false,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 5200,
   "status": "ACTIVE",
   "status_detail": {
@@ -6543,7 +6529,7 @@
   "proj_min": 12.36,
   "proj_max": 16.17,
   "team_total": 15.5,
-  "opp_total": 22.0,
+  "opp_total": null,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -6649,25 +6635,18 @@
    "tgt_share": 0.0,
    "games_20": 1
   },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 15.6,
-   "rank": 25,
-   "pos_avg": 17.9,
-   "games": 10,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084023",
   "name": "Ashton Jeanty",
   "pos": "RB",
   "team": "LV",
-  "opp": "CLE",
-  "home": false,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 5900,
   "status": "ACTIVE",
   "status_detail": {
@@ -6689,7 +6668,7 @@
   "proj_min": 13.3,
   "proj_max": 15.79,
   "team_total": 15.5,
-  "opp_total": 22.0,
+  "opp_total": null,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -6836,14 +6815,7 @@
    "tgt_share": 0.177,
    "games_20": 2
   },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 21.4,
-   "rank": 20,
-   "pos_avg": 22.6,
-   "games": 10,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084319",
@@ -7013,11 +6985,11 @@
   "name": "Brock Bowers",
   "pos": "TE",
   "team": "LV",
-  "opp": "CLE",
-  "home": false,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 6800,
   "status": "O",
   "status_detail": {
@@ -7040,7 +7012,7 @@
   "proj_min": 13.83,
   "proj_max": 13.83,
   "team_total": 15.5,
-  "opp_total": 22.0,
+  "opp_total": null,
   "match": {
    "fantasypros": "name"
   },
@@ -7166,14 +7138,7 @@
    "tgt_share": 0.235,
    "games_20": 4
   },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 14.2,
-   "rank": 11,
-   "pos_avg": 13.6,
-   "games": 10,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45083931",
@@ -9503,11 +9468,11 @@
   "name": "Harold Fannin Jr.",
   "pos": "TE",
   "team": "CLE",
-  "opp": "LV",
-  "home": true,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 5200,
   "status": "ACTIVE",
   "status_detail": {
@@ -9529,7 +9494,7 @@
   "proj_min": 10.66,
   "proj_max": 15.68,
   "team_total": 22.0,
-  "opp_total": 15.5,
+  "opp_total": null,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -9660,14 +9625,7 @@
    "tgt_share": 0.194,
    "games_20": 2
   },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 16.6,
-   "rank": 5,
-   "pos_avg": 13.6,
-   "games": 11,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084301",
@@ -9819,11 +9777,11 @@
   "name": "KC Concepcion Jr.",
   "pos": "WR",
   "team": "CLE",
-  "opp": "LV",
-  "home": true,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 5000,
   "status": "ACTIVE",
   "status_detail": {
@@ -9845,7 +9803,7 @@
   "proj_min": 10.86,
   "proj_max": 12.52,
   "team_total": 22.0,
-  "opp_total": 15.5,
+  "opp_total": null,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -9983,14 +9941,7 @@
    "tgt_share": 0.201,
    "games_20": 1
   },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 34.5,
-   "rank": 10,
-   "pos_avg": 32.8,
-   "games": 11,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084031",
@@ -12146,11 +12097,11 @@
   "name": "Dylan Sampson",
   "pos": "RB",
   "team": "CLE",
-  "opp": "LV",
-  "home": true,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 5000,
   "status": "ACTIVE",
   "status_detail": {
@@ -12172,7 +12123,7 @@
   "proj_min": 9.09,
   "proj_max": 11.53,
   "team_total": 22.0,
-  "opp_total": 15.5,
+  "opp_total": null,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -12288,14 +12239,7 @@
    "tgt_share": 0.161,
    "games_20": 0
   },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 27.4,
-   "rank": 4,
-   "pos_avg": 22.6,
-   "games": 11,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084305",
@@ -14064,11 +14008,11 @@
   "name": "Browns DST",
   "pos": "DST",
   "team": "CLE",
-  "opp": "LV",
-  "home": true,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 3400,
   "status": "ACTIVE",
   "status_detail": {
@@ -14088,7 +14032,7 @@
   "proj_min": 8.48,
   "proj_max": 9.99,
   "team_total": 22.0,
-  "opp_total": 15.5,
+  "opp_total": null,
   "match": {
    "sleeper": "team",
    "vegas_dst": "team",
@@ -14101,14 +14045,7 @@
   "hist_games": 0,
   "hist_mean": null,
   "in_pool": true,
-  "matchup": {
-   "kind": "offense",
-   "allowed": 25.0,
-   "rank": 22,
-   "pos_avg": 23.1,
-   "games": 11,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084325",
@@ -15496,11 +15433,11 @@
   "name": "Tre Tucker",
   "pos": "WR",
   "team": "LV",
-  "opp": "CLE",
-  "home": false,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 4600,
   "status": "ACTIVE",
   "status_detail": {
@@ -15522,7 +15459,7 @@
   "proj_min": 7.61,
   "proj_max": 9.56,
   "team_total": 15.5,
-  "opp_total": 22.0,
+  "opp_total": null,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -15652,14 +15589,7 @@
    "tgt_share": 0.175,
    "games_20": 2
   },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 31.9,
-   "rank": 20,
-   "pos_avg": 32.8,
-   "games": 10,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084709",
@@ -16244,11 +16174,11 @@
   "name": "Denzel Boston",
   "pos": "WR",
   "team": "CLE",
-  "opp": "LV",
-  "home": true,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 5100,
   "status": "O",
   "status_detail": {
@@ -16271,7 +16201,7 @@
   "proj_min": 8.0,
   "proj_max": 8.0,
   "team_total": 22.0,
-  "opp_total": 15.5,
+  "opp_total": null,
   "match": {
    "fantasypros": "name"
   },
@@ -16397,14 +16327,7 @@
    "tgt_share": 0.195,
    "games_20": 0
   },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 34.5,
-   "rank": 10,
-   "pos_avg": 32.8,
-   "games": 11,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084944",
@@ -18533,11 +18456,11 @@
   "name": "Michael Mayer",
   "pos": "TE",
   "team": "LV",
-  "opp": "CLE",
-  "home": false,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 3800,
   "status": "ACTIVE",
   "status_detail": {
@@ -18559,7 +18482,7 @@
   "proj_min": 5.98,
   "proj_max": 7.82,
   "team_total": 15.5,
-  "opp_total": 22.0,
+  "opp_total": null,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -18689,14 +18612,7 @@
    "tgt_share": 0.136,
    "games_20": 0
   },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 14.2,
-   "rank": 11,
-   "pos_avg": 13.6,
-   "games": 10,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084725",
@@ -20030,11 +19946,11 @@
   "name": "Jerry Jeudy",
   "pos": "WR",
   "team": "CLE",
-  "opp": "LV",
-  "home": true,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 3200,
   "status": "ACTIVE",
   "status_detail": {
@@ -20056,7 +19972,7 @@
   "proj_min": 5.39,
   "proj_max": 8.17,
   "team_total": 22.0,
-  "opp_total": 15.5,
+  "opp_total": null,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -20177,14 +20093,7 @@
    "tgt_share": 0.121,
    "games_20": 0
   },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 34.5,
-   "rank": 10,
-   "pos_avg": 32.8,
-   "games": 11,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084950",
@@ -20663,11 +20572,11 @@
   "name": "Raiders DST",
   "pos": "DST",
   "team": "LV",
-  "opp": "CLE",
-  "home": false,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 2300,
   "status": "ACTIVE",
   "status_detail": {
@@ -20687,7 +20596,7 @@
   "proj_min": 5.85,
   "proj_max": 6.59,
   "team_total": 15.5,
-  "opp_total": 22.0,
+  "opp_total": null,
   "match": {
    "sleeper": "team",
    "vegas_dst": "team",
@@ -20700,14 +20609,7 @@
   "hist_games": 0,
   "hist_mean": null,
   "in_pool": true,
-  "matchup": {
-   "kind": "offense",
-   "allowed": 18.8,
-   "rank": 6,
-   "pos_avg": 23.1,
-   "games": 10,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084391",
@@ -20874,11 +20776,11 @@
   "name": "Jack Bech",
   "pos": "WR",
   "team": "LV",
-  "opp": "CLE",
-  "home": false,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 3600,
   "status": "ACTIVE",
   "status_detail": {
@@ -20900,7 +20802,7 @@
   "proj_min": 4.59,
   "proj_max": 7.85,
   "team_total": 15.5,
-  "opp_total": 22.0,
+  "opp_total": null,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -21004,25 +20906,18 @@
    "tgt_share": 0.188,
    "games_20": 1
   },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 31.9,
-   "rank": 20,
-   "pos_avg": 32.8,
-   "games": 10,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084063",
   "name": "Mike Washington Jr.",
   "pos": "RB",
   "team": "LV",
-  "opp": "CLE",
-  "home": false,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 4900,
   "status": "ACTIVE",
   "status_detail": {
@@ -21044,7 +20939,7 @@
   "proj_min": 5.3,
   "proj_max": 7.52,
   "team_total": 15.5,
-  "opp_total": 22.0,
+  "opp_total": null,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -21177,14 +21072,7 @@
    "tgt_share": 0.019,
    "games_20": 0
   },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 21.4,
-   "rank": 20,
-   "pos_avg": 22.6,
-   "games": 10,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084351",
@@ -25112,11 +25000,11 @@
   "name": "Jalen Nailor",
   "pos": "WR",
   "team": "LV",
-  "opp": "CLE",
-  "home": false,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 3100,
   "status": "ACTIVE",
   "status_detail": {
@@ -25139,7 +25027,7 @@
   "proj_min": 3.69,
   "proj_max": 7.0,
   "team_total": 15.5,
-  "opp_total": 22.0,
+  "opp_total": null,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -25257,14 +25145,7 @@
    "tgt_share": 0.131,
    "games_20": 0
   },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 31.9,
-   "rank": 20,
-   "pos_avg": 32.8,
-   "games": 10,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084735",
@@ -29606,11 +29487,11 @@
   "name": "Isaiah Bond",
   "pos": "WR",
   "team": "CLE",
-  "opp": "LV",
-  "home": true,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 3000,
   "status": "ACTIVE",
   "status_detail": {
@@ -29633,7 +29514,7 @@
   "proj_min": 2.49,
   "proj_max": 3.28,
   "team_total": 22.0,
-  "opp_total": 15.5,
+  "opp_total": null,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -29736,14 +29617,7 @@
    "tgt_share": 0.05,
    "games_20": 0
   },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 34.5,
-   "rank": 10,
-   "pos_avg": 32.8,
-   "games": 11,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084893",
@@ -31991,11 +31865,11 @@
   "name": "Tylan Wallace",
   "pos": "WR",
   "team": "CLE",
-  "opp": "LV",
-  "home": true,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 3000,
   "status": "ACTIVE",
   "status_detail": {
@@ -32018,7 +31892,7 @@
   "proj_min": 1.48,
   "proj_max": 3.7,
   "team_total": 22.0,
-  "opp_total": 15.5,
+  "opp_total": null,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -32127,14 +32001,7 @@
    "tgt_share": 0.03,
    "games_20": 0
   },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 34.5,
-   "rank": 10,
-   "pos_avg": 32.8,
-   "games": 11,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084419",
@@ -32281,11 +32148,11 @@
   "name": "Raheim Sanders",
   "pos": "RB",
   "team": "CLE",
-  "opp": "LV",
-  "home": true,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 4000,
   "status": "ACTIVE",
   "status_detail": {
@@ -32308,7 +32175,7 @@
   "proj_min": 1.48,
   "proj_max": 4.68,
   "team_total": 22.0,
-  "opp_total": 15.5,
+  "opp_total": null,
   "match": {
    "sleeper": "id",
    "cbs": "name",
@@ -32416,25 +32283,18 @@
    "tgt_share": 0.086,
    "games_20": 0
   },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 27.4,
-   "rank": 4,
-   "pos_avg": 22.6,
-   "games": 11,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084241",
   "name": "Jaleel McLaughlin",
   "pos": "RB",
   "team": "CLE",
-  "opp": "LV",
-  "home": true,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 4000,
   "status": "ACTIVE",
   "status_detail": {
@@ -32457,7 +32317,7 @@
   "proj_min": 1.86,
   "proj_max": 1.86,
   "team_total": 22.0,
-  "opp_total": 15.5,
+  "opp_total": null,
   "match": {
    "cbs": "name"
   },
@@ -32559,25 +32419,18 @@
    "tgt_share": 0.048,
    "games_20": 0
   },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 27.4,
-   "rank": 4,
-   "pos_avg": 22.6,
-   "games": 11,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084913",
   "name": "Blake Whiteheart",
   "pos": "TE",
   "team": "CLE",
-  "opp": "LV",
-  "home": true,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 2500,
   "status": "ACTIVE",
   "status_detail": {
@@ -32599,7 +32452,7 @@
   "proj_min": 1.54,
   "proj_max": 2.02,
   "team_total": 22.0,
-  "opp_total": 15.5,
+  "opp_total": null,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -32705,14 +32558,7 @@
    "tgt_share": 0.025,
    "games_20": 0
   },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 16.6,
-   "rank": 5,
-   "pos_avg": 13.6,
-   "games": 11,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084905",
@@ -32846,11 +32692,11 @@
   "name": "Ian Thomas",
   "pos": "TE",
   "team": "LV",
-  "opp": "CLE",
-  "home": false,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 2800,
   "status": "ACTIVE",
   "status_detail": {
@@ -32872,7 +32718,7 @@
   "proj_min": 0.75,
   "proj_max": 3.04,
   "team_total": 15.5,
-  "opp_total": 22.0,
+  "opp_total": null,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -32987,14 +32833,7 @@
    "tgt_share": 0.031,
    "games_20": 0
   },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 14.2,
-   "rank": 11,
-   "pos_avg": 13.6,
-   "games": 10,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084361",
@@ -33697,11 +33536,11 @@
   "name": "Malachi Corley",
   "pos": "WR",
   "team": "CLE",
-  "opp": "LV",
-  "home": true,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 3000,
   "status": "ACTIVE",
   "status_detail": {
@@ -33724,7 +33563,7 @@
   "proj_min": 1.1,
   "proj_max": 3.08,
   "team_total": 22.0,
-  "opp_total": 15.5,
+  "opp_total": null,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -33831,14 +33670,7 @@
    "tgt_share": 0.014,
    "games_20": 0
   },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 34.5,
-   "rank": 10,
-   "pos_avg": 32.8,
-   "games": 11,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084395",
@@ -34890,11 +34722,11 @@
   "name": "Joe Royer",
   "pos": "TE",
   "team": "CLE",
-  "opp": "LV",
-  "home": true,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 2500,
   "status": "O",
   "status_detail": {
@@ -34917,7 +34749,7 @@
   "proj_min": 1.24,
   "proj_max": 1.88,
   "team_total": 22.0,
-  "opp_total": 15.5,
+  "opp_total": null,
   "match": {
    "cbs": "name",
    "fantasypros": "name"
@@ -34964,14 +34796,7 @@
    }
   ],
   "season_stats": null,
-  "matchup": {
-   "kind": "defense",
-   "allowed": 16.6,
-   "rank": 5,
-   "pos_avg": 13.6,
-   "games": 11,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084855",
@@ -37563,11 +37388,11 @@
   "name": "Dareke Young",
   "pos": "WR",
   "team": "LV",
-  "opp": "CLE",
-  "home": false,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 3000,
   "status": "ACTIVE",
   "status_detail": {
@@ -37590,7 +37415,7 @@
   "proj_min": 0.21,
   "proj_max": 2.34,
   "team_total": 15.5,
-  "opp_total": 22.0,
+  "opp_total": null,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -37690,14 +37515,7 @@
    "tgt_share": 0.008,
    "games_20": 0
   },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 31.9,
-   "rank": 20,
-   "pos_avg": 32.8,
-   "games": 10,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084219",
@@ -37818,11 +37636,11 @@
   "name": "Connor Heyward",
   "pos": "RB",
   "team": "LV",
-  "opp": "CLE",
-  "home": false,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 4000,
   "status": "ACTIVE",
   "status_detail": {
@@ -37844,7 +37662,7 @@
   "proj_min": 0.75,
   "proj_max": 2.04,
   "team_total": 15.5,
-  "opp_total": 22.0,
+  "opp_total": null,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -37925,14 +37743,7 @@
    }
   ],
   "season_stats": null,
-  "matchup": {
-   "kind": "defense",
-   "allowed": 21.4,
-   "rank": 20,
-   "pos_avg": 22.6,
-   "games": 10,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084897",
@@ -38460,11 +38271,11 @@
   "name": "Carter Runyon",
   "pos": "TE",
   "team": "LV",
-  "opp": "CLE",
-  "home": false,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 2500,
   "status": "ACTIVE",
   "status_detail": {
@@ -38486,7 +38297,7 @@
   "proj_min": 0.24,
   "proj_max": 1.51,
   "team_total": 15.5,
-  "opp_total": 22.0,
+  "opp_total": null,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -38576,14 +38387,7 @@
    "tgt_share": 0.0,
    "games_20": 0
   },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 14.2,
-   "rank": 11,
-   "pos_avg": 13.6,
-   "games": 10,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084775",
@@ -40260,11 +40064,11 @@
   "name": "Shedeur Sanders",
   "pos": "QB",
   "team": "CLE",
-  "opp": "LV",
-  "home": true,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 4000,
   "status": "ACTIVE",
   "status_detail": {
@@ -40287,7 +40091,7 @@
   "proj_min": 0.65,
   "proj_max": 0.89,
   "team_total": 22.0,
-  "opp_total": 15.5,
+  "opp_total": null,
   "match": {
    "cbs": "name",
    "fantasypros": "name"
@@ -40384,14 +40188,7 @@
    "tgt_share": 0.0,
    "games_20": 1
   },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 20.5,
-   "rank": 6,
-   "pos_avg": 17.9,
-   "games": 11,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084667",
@@ -40927,11 +40724,11 @@
   "name": "Aidan O'Connell",
   "pos": "QB",
   "team": "LV",
-  "opp": "CLE",
-  "home": false,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 4000,
   "status": "ACTIVE",
   "status_detail": {
@@ -40954,7 +40751,7 @@
   "proj_min": 0.6,
   "proj_max": 0.8,
   "team_total": 15.5,
-  "opp_total": 22.0,
+  "opp_total": null,
   "match": {
    "cbs": "name",
    "fantasypros": "name"
@@ -41017,14 +40814,7 @@
    }
   ],
   "season_stats": null,
-  "matchup": {
-   "kind": "defense",
-   "allowed": 15.6,
-   "rank": 25,
-   "pos_avg": 17.9,
-   "games": 10,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084561",
@@ -42289,11 +42079,11 @@
   "name": "Zaire Mitchell-Paden",
   "pos": "TE",
   "team": "CLE",
-  "opp": "LV",
-  "home": true,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 2500,
   "status": "ACTIVE",
   "status_detail": {
@@ -42316,7 +42106,7 @@
   "proj_min": 0.12,
   "proj_max": 1.26,
   "team_total": 22.0,
-  "opp_total": 15.5,
+  "opp_total": null,
   "match": {
    "sleeper": "id",
    "cbs": "name",
@@ -42405,14 +42195,7 @@
    "tgt_share": 0.0,
    "games_20": 0
   },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 16.6,
-   "rank": 5,
-   "pos_avg": 13.6,
-   "games": 11,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084777",
@@ -43916,11 +43699,11 @@
   "name": "Dylan Laube",
   "pos": "RB",
   "team": "LV",
-  "opp": "CLE",
-  "home": false,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 4000,
   "status": "ACTIVE",
   "status_detail": {
@@ -43943,7 +43726,7 @@
   "proj_min": 0.22,
   "proj_max": 0.89,
   "team_total": 15.5,
-  "opp_total": 22.0,
+  "opp_total": null,
   "match": {
    "sleeper": "id",
    "cbs": "name",
@@ -44056,14 +43839,7 @@
    "tgt_share": 0.014,
    "games_20": 0
   },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 21.4,
-   "rank": 20,
-   "pos_avg": 22.6,
-   "games": 10,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084835",
@@ -48182,11 +47958,11 @@
   "name": "Carsen Ryan",
   "pos": "TE",
   "team": "CLE",
-  "opp": "LV",
-  "home": true,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 2500,
   "status": "ACTIVE",
   "status_detail": {
@@ -48209,7 +47985,7 @@
   "proj_min": 0.0,
   "proj_max": 0.12,
   "team_total": 22.0,
-  "opp_total": 15.5,
+  "opp_total": null,
   "match": {
    "sleeper": "id",
    "fantasypros": "name"
@@ -48297,14 +48073,7 @@
    "tgt_share": 0.0,
    "games_20": 0
   },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 16.6,
-   "rank": 5,
-   "pos_avg": 13.6,
-   "games": 11,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084833",
@@ -48950,11 +48719,11 @@
   "name": "Malik Benson",
   "pos": "WR",
   "team": "LV",
-  "opp": "CLE",
-  "home": false,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 3000,
   "status": "ACTIVE",
   "status_detail": {
@@ -48977,7 +48746,7 @@
   "proj_min": 0.02,
   "proj_max": 0.02,
   "team_total": 15.5,
-  "opp_total": 22.0,
+  "opp_total": null,
   "match": {
    "sleeper": "id",
    "fantasypros": "name"
@@ -49075,14 +48844,7 @@
    "tgt_share": 0.034,
    "games_20": 0
   },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 31.9,
-   "rank": 20,
-   "pos_avg": 32.8,
-   "games": 10,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084293",
@@ -50283,11 +50045,11 @@
   "name": "Brett Rypien",
   "pos": "QB",
   "team": "LV",
-  "opp": "CLE",
-  "home": false,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 4000,
   "status": "ACTIVE",
   "status_detail": {
@@ -50309,7 +50071,7 @@
   "proj_min": null,
   "proj_max": null,
   "team_total": 15.5,
-  "opp_total": 22.0,
+  "opp_total": null,
   "match": {},
   "gsis_id": "00-0034955",
   "floor": null,
@@ -51781,11 +51543,11 @@
   "name": "Cody White",
   "pos": "WR",
   "team": "LV",
-  "opp": "CLE",
-  "home": false,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 3000,
   "status": "ACTIVE",
   "status_detail": {
@@ -51807,7 +51569,7 @@
   "proj_min": null,
   "proj_max": null,
   "team_total": 15.5,
-  "opp_total": 22.0,
+  "opp_total": null,
   "match": {},
   "gsis_id": "00-0035891",
   "floor": null,
@@ -52629,11 +52391,11 @@
   "name": "Deven Thompkins",
   "pos": "WR",
   "team": "LV",
-  "opp": "CLE",
-  "home": false,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 3000,
   "status": "ACTIVE",
   "status_detail": {
@@ -52656,7 +52418,7 @@
   "proj_min": 0.0,
   "proj_max": 0.0,
   "team_total": 15.5,
-  "opp_total": 22.0,
+  "opp_total": null,
   "match": {
    "fantasypros": "name"
   },
@@ -52746,14 +52508,7 @@
    "tgt_share": 0.028,
    "games_20": 0
   },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 31.9,
-   "rank": 20,
-   "pos_avg": 32.8,
-   "games": 10,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084151",
@@ -52881,11 +52636,11 @@
   "name": "Dillon Gabriel",
   "pos": "QB",
   "team": "CLE",
-  "opp": "LV",
-  "home": true,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 4000,
   "status": "O",
   "status_detail": {
@@ -52907,7 +52662,7 @@
   "proj_min": null,
   "proj_max": null,
   "team_total": 22.0,
-  "opp_total": 15.5,
+  "opp_total": null,
   "match": {},
   "gsis_id": "00-0040704",
   "floor": null,
@@ -52922,11 +52677,11 @@
   "name": "Dont'e Thornton Jr.",
   "pos": "WR",
   "team": "LV",
-  "opp": "CLE",
-  "home": false,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 3000,
   "status": "O",
   "status_detail": {
@@ -52949,7 +52704,7 @@
   "proj_min": 0.0,
   "proj_max": 0.0,
   "team_total": 15.5,
-  "opp_total": 22.0,
+  "opp_total": null,
   "match": {
    "fantasypros": "name"
   },
@@ -53019,14 +52774,7 @@
    }
   ],
   "season_stats": null,
-  "matchup": {
-   "kind": "defense",
-   "allowed": 31.9,
-   "rank": 20,
-   "pos_avg": 32.8,
-   "games": 10,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084609",
@@ -54345,11 +54093,11 @@
   "name": "Hassan Haskins",
   "pos": "RB",
   "team": "CLE",
-  "opp": "LV",
-  "home": true,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 4000,
   "status": "ACTIVE",
   "status_detail": {
@@ -54371,7 +54119,7 @@
   "proj_min": null,
   "proj_max": null,
   "team_total": 22.0,
-  "opp_total": 15.5,
+  "opp_total": null,
   "match": {},
   "gsis_id": "00-0037617",
   "floor": null,
@@ -56041,11 +55789,11 @@
   "name": "Jimmy Horn Jr.",
   "pos": "WR",
   "team": "CLE",
-  "opp": "LV",
-  "home": true,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 3000,
   "status": "ACTIVE",
   "status_detail": {
@@ -56068,7 +55816,7 @@
   "proj_min": 0.0,
   "proj_max": 0.0,
   "team_total": 22.0,
-  "opp_total": 15.5,
+  "opp_total": null,
   "match": {
    "fantasypros": "name"
   },
@@ -56146,14 +55894,7 @@
    }
   ],
   "season_stats": null,
-  "matchup": {
-   "kind": "defense",
-   "allowed": 34.5,
-   "rank": 10,
-   "pos_avg": 32.8,
-   "games": 11,
-   "teams": 32
-  }
+  "matchup": null
  },
  {
   "id": "45084839",
@@ -58487,11 +58228,11 @@
   "name": "Michael Burton",
   "pos": "RB",
   "team": "CLE",
-  "opp": "LV",
-  "home": true,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 4000,
   "status": "IR",
   "status_detail": {
@@ -58512,7 +58253,7 @@
   "proj_min": null,
   "proj_max": null,
   "team_total": 22.0,
-  "opp_total": 15.5,
+  "opp_total": null,
   "match": {},
   "gsis_id": "00-0031595",
   "floor": null,
@@ -59200,11 +58941,11 @@
   "name": "Owen Wright",
   "pos": "RB",
   "team": "LV",
-  "opp": "CLE",
-  "home": false,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 4000,
   "status": "ACTIVE",
   "status_detail": {
@@ -59226,7 +58967,7 @@
   "proj_min": null,
   "proj_max": null,
   "team_total": 15.5,
-  "opp_total": 22.0,
+  "opp_total": null,
   "match": {},
   "gsis_id": "00-0038458",
   "floor": null,
@@ -59282,11 +59023,11 @@
   "name": "Patrick Gurd",
   "pos": "TE",
   "team": "LV",
-  "opp": "CLE",
-  "home": false,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 2500,
   "status": "ACTIVE",
   "status_detail": {
@@ -59308,7 +59049,7 @@
   "proj_min": null,
   "proj_max": null,
   "team_total": 15.5,
-  "opp_total": 22.0,
+  "opp_total": null,
   "match": {},
   "gsis_id": null,
   "floor": null,
@@ -59569,11 +59310,11 @@
   "name": "Roman Hemby",
   "pos": "RB",
   "team": "LV",
-  "opp": "CLE",
-  "home": false,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 4000,
   "status": "ACTIVE",
   "status_detail": {
@@ -59595,7 +59336,7 @@
   "proj_min": null,
   "proj_max": null,
   "team_total": 15.5,
-  "opp_total": 22.0,
+  "opp_total": null,
   "match": {},
   "gsis_id": "00-0040998",
   "floor": null,
@@ -60473,11 +60214,11 @@
   "name": "Taylen Green",
   "pos": "QB",
   "team": "CLE",
-  "opp": "LV",
-  "home": true,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 4000,
   "status": "O",
   "status_detail": {
@@ -60499,7 +60240,7 @@
   "proj_min": null,
   "proj_max": null,
   "team_total": 22.0,
-  "opp_total": 15.5,
+  "opp_total": null,
   "match": {},
   "gsis_id": "00-0041092",
   "floor": null,
@@ -61968,11 +61709,11 @@
   "name": "Xavier Guillory",
   "pos": "WR",
   "team": "CLE",
-  "opp": "LV",
-  "home": true,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
   "salary": 3000,
   "status": "ACTIVE",
   "status_detail": {
@@ -61994,7 +61735,7 @@
   "proj_min": null,
   "proj_max": null,
   "team_total": 22.0,
-  "opp_total": 15.5,
+  "opp_total": null,
   "match": {},
   "gsis_id": null,
   "floor": null,
