@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T22:52:06Z",
+ "generated_at": "2026-11-30T00:44:28Z",
  "sources": [
   {
    "name": "draftkings_csv",
@@ -22,7 +22,7 @@
    "kind": "salaries",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-11-29T22:52:06Z",
+   "fetched_at": "2026-11-30T00:44:28Z",
    "rows": 576,
    "coverage": null,
    "error": null,
@@ -38,7 +38,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-11-29T22:52:06Z",
+   "fetched_at": "2026-11-30T00:44:28Z",
    "rows": 4225,
    "coverage": null,
    "error": null,
@@ -51,7 +51,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-11-29T22:52:06Z",
+   "fetched_at": "2026-11-30T00:44:28Z",
    "rows": 272,
    "coverage": null,
    "error": null,
@@ -64,9 +64,9 @@
    "kind": "projections",
    "access": "Undocumented public endpoint",
    "status": "ok",
-   "fetched_at": "2026-11-29T22:52:06Z",
-   "rows": 436,
-   "coverage": 0.908,
+   "fetched_at": "2026-11-30T00:44:28Z",
+   "rows": 434,
+   "coverage": 0.888,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -77,9 +77,9 @@
    "kind": "projections",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-11-29T22:52:06Z",
+   "fetched_at": "2026-11-30T00:44:28Z",
    "rows": 340,
-   "coverage": 0.891,
+   "coverage": 0.876,
    "error": null,
    "stale_hours": null,
    "notes": [
@@ -93,9 +93,9 @@
    "kind": "projections",
    "access": "Scraped HTML",
    "status": "ok",
-   "fetched_at": "2026-11-29T22:52:06Z",
+   "fetched_at": "2026-11-30T00:44:28Z",
    "rows": 361,
-   "coverage": 0.916,
+   "coverage": 0.884,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -106,7 +106,7 @@
    "kind": "projections",
    "access": "Derived from nflverse lines",
    "status": "ok",
-   "fetched_at": "2026-11-29T22:52:06Z",
+   "fetched_at": "2026-11-30T00:44:28Z",
    "rows": 22,
    "coverage": 1.0,
    "error": null,
@@ -236,9 +236,9 @@
    "kind": "projections",
    "access": "Uploaded CSV",
    "status": "ok",
-   "fetched_at": "2026-11-29T22:52:06Z",
+   "fetched_at": "2026-11-30T00:44:28Z",
    "rows": 574,
-   "coverage": 0.957,
+   "coverage": 0.93,
    "error": null,
    "stale_hours": null,
    "notes": [
@@ -257,7 +257,7 @@
    "error": null,
    "stale_hours": null,
    "notes": [
-    "reused download from 8.4h ago (refreshed every 20h)"
+    "reused download from 10.3h ago (refreshed every 20h)"
    ]
   },
   {
@@ -266,7 +266,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-11-29T22:52:06Z",
+   "fetched_at": "2026-11-30T00:44:28Z",
    "rows": 9938,
    "coverage": null,
    "error": null,
@@ -279,7 +279,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-11-29T22:52:06Z",
+   "fetched_at": "2026-11-30T00:44:28Z",
    "rows": 348,
    "coverage": null,
    "error": null,
@@ -368,16 +368,40 @@
     "salary": 7000
    },
    {
+    "name": "Brock Purdy",
+    "pos": "QB",
+    "team": "SF",
+    "salary": 6900
+   },
+   {
+    "name": "A.J. Brown",
+    "pos": "WR",
+    "team": "NE",
+    "salary": 5600
+   },
+   {
     "name": "Omar Cooper Jr.",
     "pos": "WR",
     "team": "NYJ",
     "salary": 5400
    },
    {
+    "name": "Justin Herbert",
+    "pos": "QB",
+    "team": "LAC",
+    "salary": 5300
+   },
+   {
     "name": "Seth McGowan",
     "pos": "RB",
     "team": "IND",
     "salary": 4900
+   },
+   {
+    "name": "Romeo Doubs",
+    "pos": "WR",
+    "team": "NE",
+    "salary": 4600
    },
    {
     "name": "Jordan Addison",

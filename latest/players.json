@@ -1557,20 +1557,20 @@
   },
   "status_conflict": false,
   "projections": {
-   "sleeper": 16.04,
+   "sleeper": 15.91,
    "espn": 20.38,
    "cbs": 20.65,
    "fantasypros": 18.59
   },
   "n_sources": 4,
   "missing_sources": [],
-  "proj": 18.18,
-  "proj_sd": 1.84,
-  "td_pts": 7.32,
-  "proj_min": 16.04,
+  "proj": 18.13,
+  "proj_sd": 1.89,
+  "td_pts": 7.3,
+  "proj_min": 15.91,
   "proj_max": 20.65,
-  "team_total": 21.75,
-  "opp_total": 15.75,
+  "team_total": 22.0,
+  "opp_total": 15.5,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -1578,8 +1578,8 @@
    "fantasypros": "name"
   },
   "gsis_id": "00-0033537",
-  "floor": 13.11,
-  "sigma": 6.04,
+  "floor": 13.07,
+  "sigma": 6.02,
   "cv": 0.332,
   "hist_games": 9,
   "hist_mean": 17.26,
@@ -5874,20 +5874,20 @@
   },
   "status_conflict": false,
   "projections": {
-   "sleeper": 14.22,
+   "sleeper": 14.19,
    "espn": 16.2,
-   "cbs": 12.98,
+   "cbs": 13.01,
    "fantasypros": 14.35
   },
   "n_sources": 4,
   "missing_sources": [],
   "proj": 14.51,
-  "proj_sd": 1.15,
-  "td_pts": 4.79,
-  "proj_min": 12.98,
+  "proj_sd": 1.14,
+  "td_pts": 4.78,
+  "proj_min": 13.01,
   "proj_max": 16.2,
-  "team_total": 21.75,
-  "opp_total": 15.75,
+  "team_total": 22.0,
+  "opp_total": 15.5,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -6530,20 +6530,20 @@
   },
   "status_conflict": false,
   "projections": {
-   "sleeper": 12.78,
+   "sleeper": 12.36,
    "espn": 16.17,
    "cbs": 15.24,
    "fantasypros": 14.33
   },
   "n_sources": 4,
   "missing_sources": [],
-  "proj": 14.18,
-  "proj_sd": 1.25,
-  "td_pts": 5.61,
-  "proj_min": 12.78,
+  "proj": 14.03,
+  "proj_sd": 1.41,
+  "td_pts": 5.55,
+  "proj_min": 12.36,
   "proj_max": 16.17,
-  "team_total": 15.75,
-  "opp_total": 21.75,
+  "team_total": 15.5,
+  "opp_total": 22.0,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -6551,8 +6551,8 @@
    "fantasypros": "name"
   },
   "gsis_id": "00-0041562",
-  "floor": 8.56,
-  "sigma": 6.69,
+  "floor": 8.47,
+  "sigma": 6.62,
   "cv": 0.472,
   "hist_games": 3,
   "hist_mean": 13.34,
@@ -6659,174 +6659,6 @@
   }
  },
  {
-  "id": "45084687",
-  "name": "Brock Bowers",
-  "pos": "TE",
-  "team": "LV",
-  "opp": "CLE",
-  "home": false,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
-  "salary": 6800,
-  "status": "Q",
-  "status_detail": {
-   "draftkings": "Q",
-   "sleeper": "Q"
-  },
-  "status_conflict": false,
-  "projections": {
-   "cbs": 14.84,
-   "fantasypros": 13.83
-  },
-  "n_sources": 2,
-  "missing_sources": [
-   "espn",
-   "sleeper"
-  ],
-  "proj": 14.03,
-  "proj_sd": 0.5,
-  "td_pts": 3.0,
-  "proj_min": 13.83,
-  "proj_max": 14.84,
-  "team_total": 15.75,
-  "opp_total": 21.75,
-  "match": {
-   "cbs": "name",
-   "fantasypros": "name"
-  },
-  "gsis_id": "00-0039338",
-  "floor": 6.14,
-  "sigma": 8.7,
-  "cv": 0.62,
-  "hist_games": 20,
-  "hist_mean": 17.15,
-  "in_pool": true,
-  "log": [
-   {
-    "week": 11,
-    "opp": "DEN",
-    "actual": 0.0,
-    "proj": 12.06,
-    "line": {},
-    "dnp": true
-   },
-   {
-    "week": 10,
-    "opp": "SEA",
-    "actual": 3.8,
-    "proj": 15.81,
-    "line": {
-     "tgt": 2.0,
-     "rec": 2.0,
-     "rec_yd": 18.0,
-     "tgt_share": 0.074
-    },
-    "dnp": false
-   },
-   {
-    "week": 9,
-    "opp": "SF",
-    "actual": 26.3,
-    "proj": 18.74,
-    "line": {
-     "car": 1.0,
-     "rush_yd": 2.0,
-     "tgt": 8.0,
-     "rec": 7.0,
-     "rec_yd": 111.0,
-     "rec_td": 1.0,
-     "tgt_share": 0.25
-    },
-    "dnp": false
-   },
-   {
-    "week": 8,
-    "opp": "NYJ",
-    "actual": 28.2,
-    "proj": 16.95,
-    "line": {
-     "tgt": 10.0,
-     "rec": 7.0,
-     "rec_yd": 92.0,
-     "rec_td": 2.0,
-     "tgt_share": 0.4
-    },
-    "dnp": false
-   },
-   {
-    "week": 7,
-    "opp": "LAR",
-    "actual": 13.3,
-    "proj": 18.18,
-    "line": {
-     "tgt": 8.0,
-     "rec": 6.0,
-     "rec_yd": 73.0,
-     "tgt_share": 0.186
-    },
-    "dnp": false
-   },
-   {
-    "week": 6,
-    "opp": "BUF",
-    "actual": 11.0,
-    "proj": 18.54,
-    "line": {
-     "tgt": 9.0,
-     "rec": 4.0,
-     "rec_yd": 70.0,
-     "tgt_share": 0.231
-    },
-    "dnp": false
-   },
-   {
-    "week": 5,
-    "opp": "NE",
-    "actual": 27.0,
-    "proj": 16.76,
-    "line": {
-     "tgt": 10.0,
-     "rec": 8.0,
-     "rec_yd": 110.0,
-     "rec_td": 1.0,
-     "tgt_share": 0.278
-    },
-    "dnp": false
-   },
-   {
-    "week": 4,
-    "opp": "KC",
-    "actual": 20.6,
-    "proj": 16.5,
-    "line": {
-     "tgt": 11.0,
-     "rec": 6.0,
-     "rec_yd": 86.0,
-     "rec_td": 1.0,
-     "tgt_share": 0.229
-    },
-    "dnp": false
-   }
-  ],
-  "season_stats": {
-   "games": 7,
-   "avg": 18.6,
-   "tgt": 8.3,
-   "car": 0.1,
-   "tgt_share": 0.235,
-   "games_20": 4
-  },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 14.2,
-   "rank": 11,
-   "pos_avg": 13.6,
-   "games": 10,
-   "teams": 32
-  }
- },
- {
   "id": "45084023",
   "name": "Ashton Jeanty",
   "pos": "RB",
@@ -6844,20 +6676,20 @@
   },
   "status_conflict": false,
   "projections": {
-   "sleeper": 13.54,
+   "sleeper": 13.3,
    "espn": 15.79,
-   "cbs": 13.26,
+   "cbs": 14.24,
    "fantasypros": 13.71
   },
   "n_sources": 4,
   "missing_sources": [],
   "proj": 13.99,
-  "proj_sd": 1.0,
-  "td_pts": 2.54,
-  "proj_min": 13.26,
+  "proj_sd": 0.94,
+  "td_pts": 2.66,
+  "proj_min": 13.3,
   "proj_max": 15.79,
-  "team_total": 15.75,
-  "opp_total": 21.75,
+  "team_total": 15.5,
+  "opp_total": 22.0,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -7175,6 +7007,173 @@
    "games_20": 0
   },
   "matchup": null
+ },
+ {
+  "id": "45084687",
+  "name": "Brock Bowers",
+  "pos": "TE",
+  "team": "LV",
+  "opp": "CLE",
+  "home": false,
+  "game": "LV@CLE",
+  "kickoff": "2026-11-30T01:20:00Z",
+  "late": true,
+  "salary": 6800,
+  "status": "O",
+  "status_detail": {
+   "draftkings": "O",
+   "sleeper": "Q"
+  },
+  "status_conflict": true,
+  "projections": {
+   "fantasypros": 13.83
+  },
+  "n_sources": 1,
+  "missing_sources": [
+   "cbs",
+   "espn",
+   "sleeper"
+  ],
+  "proj": 13.83,
+  "proj_sd": null,
+  "td_pts": 2.4,
+  "proj_min": 13.83,
+  "proj_max": 13.83,
+  "team_total": 15.5,
+  "opp_total": 22.0,
+  "match": {
+   "fantasypros": "name"
+  },
+  "gsis_id": "00-0039338",
+  "floor": 6.05,
+  "sigma": 8.58,
+  "cv": 0.62,
+  "hist_games": 20,
+  "hist_mean": 17.15,
+  "in_pool": false,
+  "log": [
+   {
+    "week": 11,
+    "opp": "DEN",
+    "actual": 0.0,
+    "proj": 12.06,
+    "line": {},
+    "dnp": true
+   },
+   {
+    "week": 10,
+    "opp": "SEA",
+    "actual": 3.8,
+    "proj": 15.81,
+    "line": {
+     "tgt": 2.0,
+     "rec": 2.0,
+     "rec_yd": 18.0,
+     "tgt_share": 0.074
+    },
+    "dnp": false
+   },
+   {
+    "week": 9,
+    "opp": "SF",
+    "actual": 26.3,
+    "proj": 18.74,
+    "line": {
+     "car": 1.0,
+     "rush_yd": 2.0,
+     "tgt": 8.0,
+     "rec": 7.0,
+     "rec_yd": 111.0,
+     "rec_td": 1.0,
+     "tgt_share": 0.25
+    },
+    "dnp": false
+   },
+   {
+    "week": 8,
+    "opp": "NYJ",
+    "actual": 28.2,
+    "proj": 16.95,
+    "line": {
+     "tgt": 10.0,
+     "rec": 7.0,
+     "rec_yd": 92.0,
+     "rec_td": 2.0,
+     "tgt_share": 0.4
+    },
+    "dnp": false
+   },
+   {
+    "week": 7,
+    "opp": "LAR",
+    "actual": 13.3,
+    "proj": 18.18,
+    "line": {
+     "tgt": 8.0,
+     "rec": 6.0,
+     "rec_yd": 73.0,
+     "tgt_share": 0.186
+    },
+    "dnp": false
+   },
+   {
+    "week": 6,
+    "opp": "BUF",
+    "actual": 11.0,
+    "proj": 18.54,
+    "line": {
+     "tgt": 9.0,
+     "rec": 4.0,
+     "rec_yd": 70.0,
+     "tgt_share": 0.231
+    },
+    "dnp": false
+   },
+   {
+    "week": 5,
+    "opp": "NE",
+    "actual": 27.0,
+    "proj": 16.76,
+    "line": {
+     "tgt": 10.0,
+     "rec": 8.0,
+     "rec_yd": 110.0,
+     "rec_td": 1.0,
+     "tgt_share": 0.278
+    },
+    "dnp": false
+   },
+   {
+    "week": 4,
+    "opp": "KC",
+    "actual": 20.6,
+    "proj": 16.5,
+    "line": {
+     "tgt": 11.0,
+     "rec": 6.0,
+     "rec_yd": 86.0,
+     "rec_td": 1.0,
+     "tgt_share": 0.229
+    },
+    "dnp": false
+   }
+  ],
+  "season_stats": {
+   "games": 7,
+   "avg": 18.6,
+   "tgt": 8.3,
+   "car": 0.1,
+   "tgt_share": 0.235,
+   "games_20": 4
+  },
+  "matchup": {
+   "kind": "defense",
+   "allowed": 14.2,
+   "rank": 11,
+   "pos_avg": 13.6,
+   "games": 10,
+   "teams": 32
+  }
  },
  {
   "id": "45083931",
@@ -9517,20 +9516,20 @@
   },
   "status_conflict": false,
   "projections": {
-   "sleeper": 10.77,
+   "sleeper": 10.66,
    "espn": 11.6,
-   "cbs": 14.97,
+   "cbs": 15.68,
    "fantasypros": 12.09
   },
   "n_sources": 4,
   "missing_sources": [],
-  "proj": 11.78,
-  "proj_sd": 1.58,
-  "td_pts": 3.17,
-  "proj_min": 10.77,
-  "proj_max": 14.97,
-  "team_total": 21.75,
-  "opp_total": 15.75,
+  "proj": 11.81,
+  "proj_sd": 1.9,
+  "td_pts": 3.31,
+  "proj_min": 10.66,
+  "proj_max": 15.68,
+  "team_total": 22.0,
+  "opp_total": 15.5,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -9538,8 +9537,8 @@
    "fantasypros": "name"
   },
   "gsis_id": "00-0040663",
-  "floor": 5.34,
-  "sigma": 7.1,
+  "floor": 5.36,
+  "sigma": 7.11,
   "cv": 0.602,
   "hist_games": 26,
   "hist_mean": 12.07,
@@ -9833,20 +9832,20 @@
   },
   "status_conflict": false,
   "projections": {
-   "sleeper": 10.98,
+   "sleeper": 10.86,
    "espn": 12.52,
-   "cbs": 10.52,
+   "cbs": 11.19,
    "fantasypros": 11.19
   },
   "n_sources": 4,
   "missing_sources": [],
-  "proj": 11.29,
-  "proj_sd": 0.74,
-  "td_pts": 1.79,
-  "proj_min": 10.52,
+  "proj": 11.31,
+  "proj_sd": 0.64,
+  "td_pts": 1.93,
+  "proj_min": 10.86,
   "proj_max": 12.52,
-  "team_total": 21.75,
-  "opp_total": 15.75,
+  "team_total": 22.0,
+  "opp_total": 15.5,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -9854,8 +9853,8 @@
    "fantasypros": "name"
   },
   "gsis_id": "00-0041547",
-  "floor": 4.66,
-  "sigma": 7.31,
+  "floor": 4.67,
+  "sigma": 7.32,
   "cv": 0.647,
   "hist_games": 10,
   "hist_mean": 10.41,
@@ -12143,6 +12142,162 @@
   "matchup": null
  },
  {
+  "id": "45084057",
+  "name": "Dylan Sampson",
+  "pos": "RB",
+  "team": "CLE",
+  "opp": "LV",
+  "home": true,
+  "game": "LV@CLE",
+  "kickoff": "2026-11-30T01:20:00Z",
+  "late": true,
+  "salary": 5000,
+  "status": "ACTIVE",
+  "status_detail": {
+   "draftkings": "ACTIVE",
+   "sleeper": "ACTIVE"
+  },
+  "status_conflict": false,
+  "projections": {
+   "sleeper": 9.09,
+   "espn": 11.53,
+   "cbs": 9.98,
+   "fantasypros": 9.68
+  },
+  "n_sources": 4,
+  "missing_sources": [],
+  "proj": 9.83,
+  "proj_sd": 0.9,
+  "td_pts": 2.01,
+  "proj_min": 9.09,
+  "proj_max": 11.53,
+  "team_total": 22.0,
+  "opp_total": 15.5,
+  "match": {
+   "sleeper": "id",
+   "espn": "id",
+   "cbs": "name",
+   "fantasypros": "name"
+  },
+  "gsis_id": "00-0040162",
+  "floor": 2.73,
+  "sigma": 7.35,
+  "cv": 0.747,
+  "hist_games": 20,
+  "hist_mean": 6.38,
+  "in_pool": true,
+  "log": [
+   {
+    "week": 10,
+    "opp": "HOU",
+    "actual": 7.7,
+    "proj": 8.35,
+    "line": {
+     "car": 4.0,
+     "rush_yd": 6.0,
+     "tgt": 6.0,
+     "rec": 4.0,
+     "rec_yd": 31.0,
+     "tgt_share": 0.15
+    },
+    "dnp": false
+   },
+   {
+    "week": 9,
+    "opp": "NO",
+    "actual": 7.8,
+    "proj": 8.75,
+    "line": {
+     "car": 8.0,
+     "rush_yd": 21.0,
+     "tgt": 6.0,
+     "rec": 3.0,
+     "rec_yd": 27.0,
+     "tgt_share": 0.207
+    },
+    "dnp": false
+   },
+   {
+    "week": 8,
+    "opp": "PIT",
+    "actual": 12.9,
+    "proj": 6.87,
+    "line": {
+     "car": 1.0,
+     "rush_yd": 7.0,
+     "tgt": 8.0,
+     "rec": 6.0,
+     "rec_yd": 62.0,
+     "tgt_share": 0.2
+    },
+    "dnp": false
+   },
+   {
+    "week": 7,
+    "opp": "TEN",
+    "actual": 10.7,
+    "proj": 6.75,
+    "line": {
+     "car": 6.0,
+     "rush_yd": 45.0,
+     "tgt": 3.0,
+     "rec": 3.0,
+     "rec_yd": 32.0,
+     "tgt_share": 0.086
+    },
+    "dnp": false
+   },
+   {
+    "week": 6,
+    "opp": "BAL",
+    "actual": 0.0,
+    "proj": 4.21,
+    "line": {},
+    "dnp": true
+   },
+   {
+    "week": 5,
+    "opp": "NYJ",
+    "actual": 0.0,
+    "proj": null,
+    "line": {},
+    "dnp": true
+   },
+   {
+    "week": 4,
+    "opp": "PIT",
+    "actual": 0.0,
+    "proj": null,
+    "line": {},
+    "dnp": true
+   },
+   {
+    "week": 3,
+    "opp": "CAR",
+    "actual": 0.0,
+    "proj": null,
+    "line": {},
+    "dnp": true
+   }
+  ],
+  "season_stats": {
+   "games": 4,
+   "avg": 9.78,
+   "tgt": 5.8,
+   "car": 4.8,
+   "tgt_share": 0.161,
+   "games_20": 0
+  },
+  "matchup": {
+   "kind": "defense",
+   "allowed": 27.4,
+   "rank": 4,
+   "pos_avg": 22.6,
+   "games": 11,
+   "teams": 32
+  }
+ },
+ {
   "id": "45084305",
   "name": "Emeka Egbuka",
   "pos": "WR",
@@ -12303,162 +12458,6 @@
    "rank": 17,
    "pos_avg": 32.8,
    "games": 10,
-   "teams": 32
-  }
- },
- {
-  "id": "45084057",
-  "name": "Dylan Sampson",
-  "pos": "RB",
-  "team": "CLE",
-  "opp": "LV",
-  "home": true,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
-  "salary": 5000,
-  "status": "ACTIVE",
-  "status_detail": {
-   "draftkings": "ACTIVE",
-   "sleeper": "ACTIVE"
-  },
-  "status_conflict": false,
-  "projections": {
-   "sleeper": 9.16,
-   "espn": 11.53,
-   "cbs": 9.34,
-   "fantasypros": 9.68
-  },
-  "n_sources": 4,
-  "missing_sources": [],
-  "proj": 9.8,
-  "proj_sd": 0.94,
-  "td_pts": 1.88,
-  "proj_min": 9.16,
-  "proj_max": 11.53,
-  "team_total": 21.75,
-  "opp_total": 15.75,
-  "match": {
-   "sleeper": "id",
-   "espn": "id",
-   "cbs": "name",
-   "fantasypros": "name"
-  },
-  "gsis_id": "00-0040162",
-  "floor": 2.73,
-  "sigma": 7.32,
-  "cv": 0.747,
-  "hist_games": 20,
-  "hist_mean": 6.38,
-  "in_pool": true,
-  "log": [
-   {
-    "week": 10,
-    "opp": "HOU",
-    "actual": 7.7,
-    "proj": 8.35,
-    "line": {
-     "car": 4.0,
-     "rush_yd": 6.0,
-     "tgt": 6.0,
-     "rec": 4.0,
-     "rec_yd": 31.0,
-     "tgt_share": 0.15
-    },
-    "dnp": false
-   },
-   {
-    "week": 9,
-    "opp": "NO",
-    "actual": 7.8,
-    "proj": 8.75,
-    "line": {
-     "car": 8.0,
-     "rush_yd": 21.0,
-     "tgt": 6.0,
-     "rec": 3.0,
-     "rec_yd": 27.0,
-     "tgt_share": 0.207
-    },
-    "dnp": false
-   },
-   {
-    "week": 8,
-    "opp": "PIT",
-    "actual": 12.9,
-    "proj": 6.87,
-    "line": {
-     "car": 1.0,
-     "rush_yd": 7.0,
-     "tgt": 8.0,
-     "rec": 6.0,
-     "rec_yd": 62.0,
-     "tgt_share": 0.2
-    },
-    "dnp": false
-   },
-   {
-    "week": 7,
-    "opp": "TEN",
-    "actual": 10.7,
-    "proj": 6.75,
-    "line": {
-     "car": 6.0,
-     "rush_yd": 45.0,
-     "tgt": 3.0,
-     "rec": 3.0,
-     "rec_yd": 32.0,
-     "tgt_share": 0.086
-    },
-    "dnp": false
-   },
-   {
-    "week": 6,
-    "opp": "BAL",
-    "actual": 0.0,
-    "proj": 4.21,
-    "line": {},
-    "dnp": true
-   },
-   {
-    "week": 5,
-    "opp": "NYJ",
-    "actual": 0.0,
-    "proj": null,
-    "line": {},
-    "dnp": true
-   },
-   {
-    "week": 4,
-    "opp": "PIT",
-    "actual": 0.0,
-    "proj": null,
-    "line": {},
-    "dnp": true
-   },
-   {
-    "week": 3,
-    "opp": "CAR",
-    "actual": 0.0,
-    "proj": null,
-    "line": {},
-    "dnp": true
-   }
-  ],
-  "season_stats": {
-   "games": 4,
-   "avg": 9.78,
-   "tgt": 5.8,
-   "car": 4.8,
-   "tgt_share": 0.161,
-   "games_20": 0
-  },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 27.4,
-   "rank": 4,
-   "pos_avg": 22.6,
-   "games": 11,
    "teams": 32
   }
  },
@@ -14077,27 +14076,27 @@
   },
   "status_conflict": false,
   "projections": {
-   "sleeper": 8.62,
-   "vegas_dst": 9.86,
+   "sleeper": 8.76,
+   "vegas_dst": 9.99,
    "fantasypros": 8.48
   },
   "n_sources": 3,
   "missing_sources": [],
-  "proj": 8.72,
-  "proj_sd": 0.62,
+  "proj": 8.78,
+  "proj_sd": 0.66,
   "td_pts": null,
   "proj_min": 8.48,
-  "proj_max": 9.86,
-  "team_total": 21.75,
-  "opp_total": 15.75,
+  "proj_max": 9.99,
+  "team_total": 22.0,
+  "opp_total": 15.5,
   "match": {
    "sleeper": "team",
    "vegas_dst": "team",
    "fantasypros": "team"
   },
   "gsis_id": null,
-  "floor": 2.51,
-  "sigma": 6.98,
+  "floor": 2.53,
+  "sigma": 7.02,
   "cv": 0.8,
   "hist_games": 0,
   "hist_mean": null,
@@ -14107,174 +14106,6 @@
    "allowed": 25.0,
    "rank": 22,
    "pos_avg": 23.1,
-   "games": 11,
-   "teams": 32
-  }
- },
- {
-  "id": "45084303",
-  "name": "Denzel Boston",
-  "pos": "WR",
-  "team": "CLE",
-  "opp": "LV",
-  "home": true,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
-  "salary": 5100,
-  "status": "Q",
-  "status_detail": {
-   "draftkings": "Q",
-   "sleeper": "Q"
-  },
-  "status_conflict": false,
-  "projections": {
-   "cbs": 11.5,
-   "fantasypros": 8.0
-  },
-  "n_sources": 2,
-  "missing_sources": [
-   "espn",
-   "sleeper"
-  ],
-  "proj": 8.7,
-  "proj_sd": 1.75,
-  "td_pts": 2.4,
-  "proj_min": 8.0,
-  "proj_max": 11.5,
-  "team_total": 21.75,
-  "opp_total": 15.75,
-  "match": {
-   "cbs": "name",
-   "fantasypros": "name"
-  },
-  "gsis_id": "00-0041037",
-  "floor": 4.2,
-  "sigma": 4.96,
-  "cv": 0.57,
-  "hist_games": 10,
-  "hist_mean": 10.53,
-  "in_pool": true,
-  "log": [
-   {
-    "week": 10,
-    "opp": "HOU",
-    "actual": 2.6,
-    "proj": 11.12,
-    "line": {
-     "tgt": 2.0,
-     "rec": 1.0,
-     "rec_yd": 16.0,
-     "tgt_share": 0.05
-    },
-    "dnp": false
-   },
-   {
-    "week": 9,
-    "opp": "NO",
-    "actual": 15.8,
-    "proj": 11.1,
-    "line": {
-     "tgt": 7.0,
-     "rec": 6.0,
-     "rec_yd": 98.0,
-     "tgt_share": 0.241
-    },
-    "dnp": false
-   },
-   {
-    "week": 8,
-    "opp": "PIT",
-    "actual": 9.7,
-    "proj": 10.45,
-    "line": {
-     "tgt": 11.0,
-     "rec": 6.0,
-     "rec_yd": 37.0,
-     "tgt_share": 0.275
-    },
-    "dnp": false
-   },
-   {
-    "week": 7,
-    "opp": "TEN",
-    "actual": 5.7,
-    "proj": 10.92,
-    "line": {
-     "tgt": 8.0,
-     "rec": 3.0,
-     "rec_yd": 27.0,
-     "tgt_share": 0.229
-    },
-    "dnp": false
-   },
-   {
-    "week": 6,
-    "opp": "BAL",
-    "actual": 2.5,
-    "proj": 11.11,
-    "line": {
-     "tgt": 5.0,
-     "rec": 1.0,
-     "rec_yd": 15.0,
-     "tgt_share": 0.2
-    },
-    "dnp": false
-   },
-   {
-    "week": 5,
-    "opp": "NYJ",
-    "actual": 13.6,
-    "proj": 10.61,
-    "line": {
-     "tgt": 7.0,
-     "rec": 3.0,
-     "rec_yd": 46.0,
-     "rec_td": 1.0,
-     "tgt_share": 0.219
-    },
-    "dnp": false
-   },
-   {
-    "week": 4,
-    "opp": "PIT",
-    "actual": 12.9,
-    "proj": null,
-    "line": {
-     "tgt": 7.0,
-     "rec": 4.0,
-     "rec_yd": 89.0,
-     "tgt_share": 0.212
-    },
-    "dnp": false
-   },
-   {
-    "week": 3,
-    "opp": "CAR",
-    "actual": 8.1,
-    "proj": 11.05,
-    "line": {
-     "tgt": 4.0,
-     "rec": 2.0,
-     "rec_yd": 41.0,
-     "tgt_share": 0.133
-    },
-    "dnp": false
-   }
-  ],
-  "season_stats": {
-   "games": 8,
-   "avg": 8.86,
-   "tgt": 6.4,
-   "car": 0,
-   "tgt_share": 0.195,
-   "games_20": 0
-  },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 34.5,
-   "rank": 10,
-   "pos_avg": 32.8,
    "games": 11,
    "teams": 32
   }
@@ -15499,176 +15330,6 @@
   "matchup": null
  },
  {
-  "id": "45084317",
-  "name": "Tre Tucker",
-  "pos": "WR",
-  "team": "LV",
-  "opp": "CLE",
-  "home": false,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
-  "salary": 4600,
-  "status": "ACTIVE",
-  "status_detail": {
-   "draftkings": "ACTIVE",
-   "sleeper": "ACTIVE"
-  },
-  "status_conflict": false,
-  "projections": {
-   "sleeper": 8.68,
-   "espn": 8.28,
-   "cbs": 9.21,
-   "fantasypros": 7.61
-  },
-  "n_sources": 4,
-  "missing_sources": [],
-  "proj": 8.27,
-  "proj_sd": 0.58,
-  "td_pts": 1.44,
-  "proj_min": 7.61,
-  "proj_max": 9.21,
-  "team_total": 15.75,
-  "opp_total": 21.75,
-  "match": {
-   "sleeper": "id",
-   "espn": "id",
-   "cbs": "name",
-   "fantasypros": "name"
-  },
-  "gsis_id": "00-0038563",
-  "floor": 1.97,
-  "sigma": 6.94,
-  "cv": 0.839,
-  "hist_games": 28,
-  "hist_mean": 10.32,
-  "in_pool": true,
-  "log": [
-   {
-    "week": 11,
-    "opp": "DEN",
-    "actual": 7.0,
-    "proj": 9.36,
-    "line": {
-     "tgt": 10.0,
-     "rec": 2.0,
-     "rec_yd": 50.0,
-     "tgt_share": 0.27
-    },
-    "dnp": false
-   },
-   {
-    "week": 10,
-    "opp": "SEA",
-    "actual": 1.9,
-    "proj": 8.14,
-    "line": {
-     "tgt": 2.0,
-     "rec": 1.0,
-     "rec_yd": 9.0,
-     "tgt_share": 0.074
-    },
-    "dnp": false
-   },
-   {
-    "week": 9,
-    "opp": "SF",
-    "actual": 9.5,
-    "proj": 10.36,
-    "line": {
-     "tgt": 8.0,
-     "rec": 4.0,
-     "rec_yd": 55.0,
-     "tgt_share": 0.25
-    },
-    "dnp": false
-   },
-   {
-    "week": 8,
-    "opp": "NYJ",
-    "actual": 0.0,
-    "proj": 11.79,
-    "line": {
-     "tgt": 1.0,
-     "tgt_share": 0.04
-    },
-    "dnp": false
-   },
-   {
-    "week": 7,
-    "opp": "LAR",
-    "actual": 24.3,
-    "proj": 10.78,
-    "line": {
-     "tgt": 12.0,
-     "rec": 5.0,
-     "rec_yd": 103.0,
-     "rec_td": 1.0,
-     "tgt_share": 0.279
-    },
-    "dnp": false
-   },
-   {
-    "week": 6,
-    "opp": "BUF",
-    "actual": 26.7,
-    "proj": 10.04,
-    "line": {
-     "tgt": 7.0,
-     "rec": 5.0,
-     "rec_yd": 97.0,
-     "rec_td": 2.0,
-     "tgt_share": 0.179
-    },
-    "dnp": false
-   },
-   {
-    "week": 5,
-    "opp": "NE",
-    "actual": 7.5,
-    "proj": 9.7,
-    "line": {
-     "car": 2.0,
-     "rush_yd": -6.0,
-     "tgt": 5.0,
-     "rec": 4.0,
-     "rec_yd": 41.0,
-     "tgt_share": 0.139
-    },
-    "dnp": false
-   },
-   {
-    "week": 4,
-    "opp": "KC",
-    "actual": 8.4,
-    "proj": 9.61,
-    "line": {
-     "tgt": 8.0,
-     "rec": 4.0,
-     "rec_yd": 44.0,
-     "tgt_share": 0.167
-    },
-    "dnp": false
-   }
-  ],
-  "season_stats": {
-   "games": 8,
-   "avg": 10.66,
-   "tgt": 6.6,
-   "car": 0.2,
-   "tgt_share": 0.175,
-   "games_20": 2
-  },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 31.9,
-   "rank": 20,
-   "pos_avg": 32.8,
-   "games": 10,
-   "teams": 32
-  }
- },
- {
   "id": "45084719",
   "name": "Dalton Schultz",
   "pos": "TE",
@@ -15831,16 +15492,16 @@
   "matchup": null
  },
  {
-  "id": "45084079",
-  "name": "Bam Knight",
-  "pos": "RB",
-  "team": "ARI",
-  "opp": null,
-  "home": null,
-  "game": null,
-  "kickoff": null,
-  "late": false,
-  "salary": 4500,
+  "id": "45084317",
+  "name": "Tre Tucker",
+  "pos": "WR",
+  "team": "LV",
+  "opp": "CLE",
+  "home": false,
+  "game": "LV@CLE",
+  "kickoff": "2026-11-30T01:20:00Z",
+  "late": true,
+  "salary": 4600,
   "status": "ACTIVE",
   "status_detail": {
    "draftkings": "ACTIVE",
@@ -15848,145 +15509,157 @@
   },
   "status_conflict": false,
   "projections": {
-   "sleeper": 8.47,
-   "espn": 8.23,
-   "cbs": 6.68,
-   "fantasypros": 8.3
+   "sleeper": 8.52,
+   "espn": 8.28,
+   "cbs": 9.56,
+   "fantasypros": 7.61
   },
   "n_sources": 4,
   "missing_sources": [],
-  "proj": 8.2,
-  "proj_sd": 0.72,
-  "td_pts": 1.72,
-  "proj_min": 6.68,
-  "proj_max": 8.47,
-  "team_total": 17.75,
-  "opp_total": null,
+  "proj": 8.24,
+  "proj_sd": 0.7,
+  "td_pts": 1.42,
+  "proj_min": 7.61,
+  "proj_max": 9.56,
+  "team_total": 15.5,
+  "opp_total": 22.0,
   "match": {
    "sleeper": "id",
    "espn": "id",
    "cbs": "name",
    "fantasypros": "name"
   },
-  "gsis_id": "00-0037157",
-  "floor": 2.43,
-  "sigma": 5.97,
-  "cv": 0.728,
-  "hist_games": 19,
-  "hist_mean": 6.71,
+  "gsis_id": "00-0038563",
+  "floor": 1.97,
+  "sigma": 6.92,
+  "cv": 0.839,
+  "hist_games": 28,
+  "hist_mean": 10.32,
   "in_pool": true,
   "log": [
    {
     "week": 11,
-    "opp": "KC",
-    "actual": 5.5,
-    "proj": 6.87,
+    "opp": "DEN",
+    "actual": 7.0,
+    "proj": 9.36,
     "line": {
-     "car": 7.0,
-     "rush_yd": 35.0,
-     "tgt": 1.0,
-     "rec": 1.0,
-     "rec_yd": 10.0,
-     "tgt_share": 0.032
+     "tgt": 10.0,
+     "rec": 2.0,
+     "rec_yd": 50.0,
+     "tgt_share": 0.27
     },
     "dnp": false
    },
    {
     "week": 10,
-    "opp": "LAR",
+    "opp": "SEA",
     "actual": 1.9,
-    "proj": 7.9,
+    "proj": 8.14,
     "line": {
-     "car": 5.0,
-     "rush_yd": 19.0,
      "tgt": 2.0,
-     "tgt_share": 0.111
+     "rec": 1.0,
+     "rec_yd": 9.0,
+     "tgt_share": 0.074
     },
     "dnp": false
    },
    {
     "week": 9,
-    "opp": "SEA",
-    "actual": 0.0,
-    "proj": null,
-    "line": {},
-    "dnp": true
+    "opp": "SF",
+    "actual": 9.5,
+    "proj": 10.36,
+    "line": {
+     "tgt": 8.0,
+     "rec": 4.0,
+     "rec_yd": 55.0,
+     "tgt_share": 0.25
+    },
+    "dnp": false
    },
    {
     "week": 8,
-    "opp": "DAL",
-    "actual": 1.8,
-    "proj": 5.17,
+    "opp": "NYJ",
+    "actual": 0.0,
+    "proj": 11.79,
     "line": {
-     "car": 3.0,
-     "rush_yd": 8.0,
-     "tgt": 2.0,
-     "rec": 1.0,
-     "rec_yd": 10.0,
-     "tgt_share": 0.049
+     "tgt": 1.0,
+     "tgt_share": 0.04
     },
     "dnp": false
    },
    {
     "week": 7,
-    "opp": "DEN",
-    "actual": 9.3,
-    "proj": 7.81,
+    "opp": "LAR",
+    "actual": 24.3,
+    "proj": 10.78,
     "line": {
-     "car": 7.0,
-     "rush_yd": 48.0,
-     "tgt": 5.0,
-     "rec": 3.0,
-     "rec_yd": 15.0,
-     "tgt_share": 0.114
+     "tgt": 12.0,
+     "rec": 5.0,
+     "rec_yd": 103.0,
+     "rec_td": 1.0,
+     "tgt_share": 0.279
     },
     "dnp": false
    },
    {
     "week": 6,
-    "opp": "LAR",
-    "actual": 11.8,
-    "proj": 4.63,
+    "opp": "BUF",
+    "actual": 26.7,
+    "proj": 10.04,
     "line": {
-     "car": 15.0,
-     "rush_yd": 80.0,
-     "tgt": 2.0,
-     "rec": 2.0,
-     "rec_yd": 18.0,
-     "tgt_share": 0.059
+     "tgt": 7.0,
+     "rec": 5.0,
+     "rec_yd": 97.0,
+     "rec_td": 2.0,
+     "tgt_share": 0.179
     },
     "dnp": false
    },
    {
     "week": 5,
-    "opp": "DET",
-    "actual": 0.8,
-    "proj": 1.18,
+    "opp": "NE",
+    "actual": 7.5,
+    "proj": 9.7,
     "line": {
-     "car": 1.0,
-     "rush_yd": 8.0,
-     "tgt_share": 0.0
+     "car": 2.0,
+     "rush_yd": -6.0,
+     "tgt": 5.0,
+     "rec": 4.0,
+     "rec_yd": 41.0,
+     "tgt_share": 0.139
     },
     "dnp": false
    },
    {
     "week": 4,
-    "opp": "NYG",
-    "actual": 0.0,
-    "proj": 1.26,
-    "line": {},
-    "dnp": true
+    "opp": "KC",
+    "actual": 8.4,
+    "proj": 9.61,
+    "line": {
+     "tgt": 8.0,
+     "rec": 4.0,
+     "rec_yd": 44.0,
+     "tgt_share": 0.167
+    },
+    "dnp": false
    }
   ],
   "season_stats": {
-   "games": 6,
-   "avg": 5.18,
-   "tgt": 2.0,
-   "car": 6.3,
-   "tgt_share": 0.061,
-   "games_20": 0
+   "games": 8,
+   "avg": 10.66,
+   "tgt": 6.6,
+   "car": 0.2,
+   "tgt_share": 0.175,
+   "games_20": 2
   },
-  "matchup": null
+  "matchup": {
+   "kind": "defense",
+   "allowed": 31.9,
+   "rank": 20,
+   "pos_avg": 32.8,
+   "games": 10,
+   "teams": 32
+  }
  },
  {
   "id": "45084709",
@@ -16241,6 +15914,164 @@
   "matchup": null
  },
  {
+  "id": "45084079",
+  "name": "Bam Knight",
+  "pos": "RB",
+  "team": "ARI",
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
+  "salary": 4500,
+  "status": "ACTIVE",
+  "status_detail": {
+   "draftkings": "ACTIVE",
+   "sleeper": "ACTIVE"
+  },
+  "status_conflict": false,
+  "projections": {
+   "espn": 8.23,
+   "cbs": 6.68,
+   "fantasypros": 8.3
+  },
+  "n_sources": 3,
+  "missing_sources": [
+   "sleeper"
+  ],
+  "proj": 8.05,
+  "proj_sd": 0.75,
+  "td_pts": 1.64,
+  "proj_min": 6.68,
+  "proj_max": 8.3,
+  "team_total": 17.75,
+  "opp_total": null,
+  "match": {
+   "espn": "id",
+   "cbs": "name",
+   "fantasypros": "name"
+  },
+  "gsis_id": "00-0037157",
+  "floor": 2.39,
+  "sigma": 5.86,
+  "cv": 0.728,
+  "hist_games": 19,
+  "hist_mean": 6.71,
+  "in_pool": true,
+  "log": [
+   {
+    "week": 11,
+    "opp": "KC",
+    "actual": 5.5,
+    "proj": 6.87,
+    "line": {
+     "car": 7.0,
+     "rush_yd": 35.0,
+     "tgt": 1.0,
+     "rec": 1.0,
+     "rec_yd": 10.0,
+     "tgt_share": 0.032
+    },
+    "dnp": false
+   },
+   {
+    "week": 10,
+    "opp": "LAR",
+    "actual": 1.9,
+    "proj": 7.9,
+    "line": {
+     "car": 5.0,
+     "rush_yd": 19.0,
+     "tgt": 2.0,
+     "tgt_share": 0.111
+    },
+    "dnp": false
+   },
+   {
+    "week": 9,
+    "opp": "SEA",
+    "actual": 0.0,
+    "proj": null,
+    "line": {},
+    "dnp": true
+   },
+   {
+    "week": 8,
+    "opp": "DAL",
+    "actual": 1.8,
+    "proj": 5.17,
+    "line": {
+     "car": 3.0,
+     "rush_yd": 8.0,
+     "tgt": 2.0,
+     "rec": 1.0,
+     "rec_yd": 10.0,
+     "tgt_share": 0.049
+    },
+    "dnp": false
+   },
+   {
+    "week": 7,
+    "opp": "DEN",
+    "actual": 9.3,
+    "proj": 7.81,
+    "line": {
+     "car": 7.0,
+     "rush_yd": 48.0,
+     "tgt": 5.0,
+     "rec": 3.0,
+     "rec_yd": 15.0,
+     "tgt_share": 0.114
+    },
+    "dnp": false
+   },
+   {
+    "week": 6,
+    "opp": "LAR",
+    "actual": 11.8,
+    "proj": 4.63,
+    "line": {
+     "car": 15.0,
+     "rush_yd": 80.0,
+     "tgt": 2.0,
+     "rec": 2.0,
+     "rec_yd": 18.0,
+     "tgt_share": 0.059
+    },
+    "dnp": false
+   },
+   {
+    "week": 5,
+    "opp": "DET",
+    "actual": 0.8,
+    "proj": 1.18,
+    "line": {
+     "car": 1.0,
+     "rush_yd": 8.0,
+     "tgt_share": 0.0
+    },
+    "dnp": false
+   },
+   {
+    "week": 4,
+    "opp": "NYG",
+    "actual": 0.0,
+    "proj": 1.26,
+    "line": {},
+    "dnp": true
+   }
+  ],
+  "season_stats": {
+   "games": 6,
+   "avg": 5.18,
+   "tgt": 2.0,
+   "car": 6.3,
+   "tgt_share": 0.061,
+   "games_20": 0
+  },
+  "matchup": null
+ },
+ {
   "id": "45084713",
   "name": "Darren Waller",
   "pos": "TE",
@@ -16405,6 +16236,173 @@
    "rank": 10,
    "pos_avg": 13.6,
    "games": 10,
+   "teams": 32
+  }
+ },
+ {
+  "id": "45084303",
+  "name": "Denzel Boston",
+  "pos": "WR",
+  "team": "CLE",
+  "opp": "LV",
+  "home": true,
+  "game": "LV@CLE",
+  "kickoff": "2026-11-30T01:20:00Z",
+  "late": true,
+  "salary": 5100,
+  "status": "O",
+  "status_detail": {
+   "draftkings": "O",
+   "sleeper": "Q"
+  },
+  "status_conflict": true,
+  "projections": {
+   "fantasypros": 8.0
+  },
+  "n_sources": 1,
+  "missing_sources": [
+   "cbs",
+   "espn",
+   "sleeper"
+  ],
+  "proj": 8.0,
+  "proj_sd": null,
+  "td_pts": 1.8,
+  "proj_min": 8.0,
+  "proj_max": 8.0,
+  "team_total": 22.0,
+  "opp_total": 15.5,
+  "match": {
+   "fantasypros": "name"
+  },
+  "gsis_id": "00-0041037",
+  "floor": 3.87,
+  "sigma": 4.56,
+  "cv": 0.57,
+  "hist_games": 10,
+  "hist_mean": 10.53,
+  "in_pool": false,
+  "log": [
+   {
+    "week": 10,
+    "opp": "HOU",
+    "actual": 2.6,
+    "proj": 11.12,
+    "line": {
+     "tgt": 2.0,
+     "rec": 1.0,
+     "rec_yd": 16.0,
+     "tgt_share": 0.05
+    },
+    "dnp": false
+   },
+   {
+    "week": 9,
+    "opp": "NO",
+    "actual": 15.8,
+    "proj": 11.1,
+    "line": {
+     "tgt": 7.0,
+     "rec": 6.0,
+     "rec_yd": 98.0,
+     "tgt_share": 0.241
+    },
+    "dnp": false
+   },
+   {
+    "week": 8,
+    "opp": "PIT",
+    "actual": 9.7,
+    "proj": 10.45,
+    "line": {
+     "tgt": 11.0,
+     "rec": 6.0,
+     "rec_yd": 37.0,
+     "tgt_share": 0.275
+    },
+    "dnp": false
+   },
+   {
+    "week": 7,
+    "opp": "TEN",
+    "actual": 5.7,
+    "proj": 10.92,
+    "line": {
+     "tgt": 8.0,
+     "rec": 3.0,
+     "rec_yd": 27.0,
+     "tgt_share": 0.229
+    },
+    "dnp": false
+   },
+   {
+    "week": 6,
+    "opp": "BAL",
+    "actual": 2.5,
+    "proj": 11.11,
+    "line": {
+     "tgt": 5.0,
+     "rec": 1.0,
+     "rec_yd": 15.0,
+     "tgt_share": 0.2
+    },
+    "dnp": false
+   },
+   {
+    "week": 5,
+    "opp": "NYJ",
+    "actual": 13.6,
+    "proj": 10.61,
+    "line": {
+     "tgt": 7.0,
+     "rec": 3.0,
+     "rec_yd": 46.0,
+     "rec_td": 1.0,
+     "tgt_share": 0.219
+    },
+    "dnp": false
+   },
+   {
+    "week": 4,
+    "opp": "PIT",
+    "actual": 12.9,
+    "proj": null,
+    "line": {
+     "tgt": 7.0,
+     "rec": 4.0,
+     "rec_yd": 89.0,
+     "tgt_share": 0.212
+    },
+    "dnp": false
+   },
+   {
+    "week": 3,
+    "opp": "CAR",
+    "actual": 8.1,
+    "proj": 11.05,
+    "line": {
+     "tgt": 4.0,
+     "rec": 2.0,
+     "rec_yd": 41.0,
+     "tgt_share": 0.133
+    },
+    "dnp": false
+   }
+  ],
+  "season_stats": {
+   "games": 8,
+   "avg": 8.86,
+   "tgt": 6.4,
+   "car": 0,
+   "tgt_share": 0.195,
+   "games_20": 0
+  },
+  "matchup": {
+   "kind": "defense",
+   "allowed": 34.5,
+   "rank": 10,
+   "pos_avg": 32.8,
+   "games": 11,
    "teams": 32
   }
  },
@@ -18548,20 +18546,20 @@
   },
   "status_conflict": false,
   "projections": {
-   "sleeper": 7.91,
+   "sleeper": 7.82,
    "espn": 7.55,
-   "cbs": 6.84,
+   "cbs": 7.08,
    "fantasypros": 5.98
   },
   "n_sources": 4,
   "missing_sources": [],
-  "proj": 7.05,
-  "proj_sd": 0.74,
+  "proj": 7.03,
+  "proj_sd": 0.7,
   "td_pts": 0.77,
   "proj_min": 5.98,
-  "proj_max": 7.91,
-  "team_total": 15.75,
-  "opp_total": 21.75,
+  "proj_max": 7.82,
+  "team_total": 15.5,
+  "opp_total": 22.0,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -18570,7 +18568,7 @@
   },
   "gsis_id": "00-0039066",
   "floor": 2.13,
-  "sigma": 5.42,
+  "sigma": 5.41,
   "cv": 0.769,
   "hist_games": 24,
   "hist_mean": 6.74,
@@ -20045,20 +20043,20 @@
   },
   "status_conflict": false,
   "projections": {
-   "sleeper": 6.99,
+   "sleeper": 6.95,
    "espn": 8.17,
-   "cbs": 6.49,
+   "cbs": 7.14,
    "fantasypros": 5.39
   },
   "n_sources": 4,
   "missing_sources": [],
-  "proj": 6.58,
-  "proj_sd": 1.0,
-  "td_pts": 0.65,
+  "proj": 6.62,
+  "proj_sd": 0.99,
+  "td_pts": 0.8,
   "proj_min": 5.39,
   "proj_max": 8.17,
-  "team_total": 21.75,
-  "opp_total": 15.75,
+  "team_total": 22.0,
+  "opp_total": 15.5,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -20066,8 +20064,8 @@
    "fantasypros": "name"
   },
   "gsis_id": "00-0036407",
-  "floor": 2.48,
-  "sigma": 4.52,
+  "floor": 2.5,
+  "sigma": 4.54,
   "cv": 0.686,
   "hist_games": 26,
   "hist_mean": 6.53,
@@ -20547,57 +20545,6 @@
   "matchup": null
  },
  {
-  "id": "45084959",
-  "name": "Raiders DST",
-  "pos": "DST",
-  "team": "LV",
-  "opp": "CLE",
-  "home": false,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
-  "salary": 2300,
-  "status": "ACTIVE",
-  "status_detail": {
-   "draftkings": "ACTIVE"
-  },
-  "status_conflict": false,
-  "projections": {
-   "sleeper": 5.86,
-   "vegas_dst": 6.72,
-   "fantasypros": 6.32
-  },
-  "n_sources": 3,
-  "missing_sources": [],
-  "proj": 6.25,
-  "proj_sd": 0.35,
-  "td_pts": null,
-  "proj_min": 5.86,
-  "proj_max": 6.72,
-  "team_total": 15.75,
-  "opp_total": 21.75,
-  "match": {
-   "sleeper": "team",
-   "vegas_dst": "team",
-   "fantasypros": "team"
-  },
-  "gsis_id": null,
-  "floor": 1.8,
-  "sigma": 5.0,
-  "cv": 0.8,
-  "hist_games": 0,
-  "hist_mean": null,
-  "in_pool": true,
-  "matchup": {
-   "kind": "offense",
-   "allowed": 18.8,
-   "rank": 6,
-   "pos_avg": 23.1,
-   "games": 10,
-   "teams": 32
-  }
- },
- {
   "id": "45084375",
   "name": "Andrei Iosivas",
   "pos": "WR",
@@ -20710,6 +20657,57 @@
   ],
   "season_stats": null,
   "matchup": null
+ },
+ {
+  "id": "45084959",
+  "name": "Raiders DST",
+  "pos": "DST",
+  "team": "LV",
+  "opp": "CLE",
+  "home": false,
+  "game": "LV@CLE",
+  "kickoff": "2026-11-30T01:20:00Z",
+  "late": true,
+  "salary": 2300,
+  "status": "ACTIVE",
+  "status_detail": {
+   "draftkings": "ACTIVE"
+  },
+  "status_conflict": false,
+  "projections": {
+   "sleeper": 5.85,
+   "vegas_dst": 6.59,
+   "fantasypros": 6.32
+  },
+  "n_sources": 3,
+  "missing_sources": [],
+  "proj": 6.22,
+  "proj_sd": 0.31,
+  "td_pts": null,
+  "proj_min": 5.85,
+  "proj_max": 6.59,
+  "team_total": 15.5,
+  "opp_total": 22.0,
+  "match": {
+   "sleeper": "team",
+   "vegas_dst": "team",
+   "fantasypros": "team"
+  },
+  "gsis_id": null,
+  "floor": 1.79,
+  "sigma": 4.98,
+  "cv": 0.8,
+  "hist_games": 0,
+  "hist_mean": null,
+  "in_pool": true,
+  "matchup": {
+   "kind": "offense",
+   "allowed": 18.8,
+   "rank": 6,
+   "pos_avg": 23.1,
+   "games": 10,
+   "teams": 32
+  }
  },
  {
   "id": "45084391",
@@ -20889,20 +20887,20 @@
   },
   "status_conflict": false,
   "projections": {
-   "sleeper": 6.98,
+   "sleeper": 6.86,
    "espn": 7.85,
-   "cbs": 6.05,
+   "cbs": 6.28,
    "fantasypros": 4.59
   },
   "n_sources": 4,
   "missing_sources": [],
-  "proj": 6.18,
-  "proj_sd": 1.21,
-  "td_pts": 1.15,
+  "proj": 6.16,
+  "proj_sd": 1.18,
+  "td_pts": 1.13,
   "proj_min": 4.59,
   "proj_max": 7.85,
-  "team_total": 15.75,
-  "opp_total": 21.75,
+  "team_total": 15.5,
+  "opp_total": 22.0,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -20911,7 +20909,7 @@
   },
   "gsis_id": "00-0040729",
   "floor": 0.45,
-  "sigma": 6.31,
+  "sigma": 6.29,
   "cv": 1.022,
   "hist_games": 19,
   "hist_mean": 4.52,
@@ -21033,20 +21031,20 @@
   },
   "status_conflict": false,
   "projections": {
-   "sleeper": 6.01,
+   "sleeper": 5.91,
    "espn": 7.52,
-   "cbs": 5.29,
+   "cbs": 5.3,
    "fantasypros": 5.89
   },
   "n_sources": 4,
   "missing_sources": [],
-  "proj": 6.18,
-  "proj_sd": 0.82,
-  "td_pts": 1.39,
-  "proj_min": 5.29,
+  "proj": 6.14,
+  "proj_sd": 0.83,
+  "td_pts": 1.38,
+  "proj_min": 5.3,
   "proj_max": 7.52,
-  "team_total": 15.75,
-  "opp_total": 21.75,
+  "team_total": 15.5,
+  "opp_total": 22.0,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -21054,8 +21052,8 @@
    "fantasypros": "name"
   },
   "gsis_id": "00-0040878",
-  "floor": 2.11,
-  "sigma": 4.22,
+  "floor": 2.09,
+  "sigma": 4.19,
   "cv": 0.682,
   "hist_games": 11,
   "hist_mean": 4.14,
@@ -21496,155 +21494,6 @@
    "tgt": 1.3,
    "car": 0.4,
    "tgt_share": 0.047,
-   "games_20": 0
-  },
-  "matchup": null
- },
- {
-  "id": "45084355",
-  "name": "Jauan Jennings",
-  "pos": "WR",
-  "team": "MIN",
-  "opp": null,
-  "home": null,
-  "game": null,
-  "kickoff": null,
-  "late": false,
-  "salary": 3800,
-  "status": "ACTIVE",
-  "status_detail": {
-   "draftkings": "ACTIVE",
-   "sleeper": "ACTIVE"
-  },
-  "status_conflict": false,
-  "projections": {
-   "sleeper": 4.68,
-   "espn": 8.45,
-   "fantasypros": 6.17
-  },
-  "n_sources": 3,
-  "missing_sources": [
-   "cbs"
-  ],
-  "proj": 6.03,
-  "proj_sd": 1.55,
-  "td_pts": 1.3,
-  "proj_min": 4.68,
-  "proj_max": 8.45,
-  "team_total": 24.0,
-  "opp_total": null,
-  "match": {
-   "sleeper": "id",
-   "espn": "id",
-   "fantasypros": "name"
-  },
-  "gsis_id": "00-0036259",
-  "floor": 2.15,
-  "sigma": 4.28,
-  "cv": 0.709,
-  "hist_games": 22,
-  "hist_mean": 8.67,
-  "in_pool": true,
-  "log": [
-   {
-    "week": 11,
-    "opp": "SF",
-    "actual": 5.0,
-    "proj": 5.82,
-    "line": {
-     "tgt": 6.0,
-     "rec": 3.0,
-     "rec_yd": 20.0,
-     "tgt_share": 0.14
-    },
-    "dnp": false
-   },
-   {
-    "week": 10,
-    "opp": "GB",
-    "actual": 0.0,
-    "proj": null,
-    "line": {},
-    "dnp": true
-   },
-   {
-    "week": 9,
-    "opp": "BUF",
-    "actual": 0.0,
-    "proj": 2.26,
-    "line": {},
-    "dnp": true
-   },
-   {
-    "week": 8,
-    "opp": "DET",
-    "actual": 3.1,
-    "proj": 3.81,
-    "line": {
-     "tgt": 2.0,
-     "rec": 2.0,
-     "rec_yd": 11.0,
-     "tgt_share": 0.071
-    },
-    "dnp": false
-   },
-   {
-    "week": 7,
-    "opp": "IND",
-    "actual": 5.4,
-    "proj": 4.29,
-    "line": {
-     "tgt": 3.0,
-     "rec": 2.0,
-     "rec_yd": 34.0,
-     "tgt_share": 0.125
-    },
-    "dnp": false
-   },
-   {
-    "week": 5,
-    "opp": "NO",
-    "actual": 0.0,
-    "proj": 5.95,
-    "line": {
-     "tgt": 1.0,
-     "tgt_share": 0.034
-    },
-    "dnp": false
-   },
-   {
-    "week": 4,
-    "opp": "MIA",
-    "actual": 1.8,
-    "proj": 9.7,
-    "line": {
-     "tgt": 1.0,
-     "rec": 1.0,
-     "rec_yd": 8.0,
-     "tgt_share": 0.03
-    },
-    "dnp": false
-   },
-   {
-    "week": 3,
-    "opp": "TB",
-    "actual": 1.1,
-    "proj": 6.99,
-    "line": {
-     "tgt": 2.0,
-     "rec": 1.0,
-     "rec_yd": 1.0,
-     "tgt_share": 0.08
-    },
-    "dnp": false
-   }
-  ],
-  "season_stats": {
-   "games": 6,
-   "avg": 2.73,
-   "tgt": 2.5,
-   "car": 0,
-   "tgt_share": 0.08,
    "games_20": 0
   },
   "matchup": null
@@ -22612,6 +22461,155 @@
    "tgt": 3.8,
    "car": 0.5,
    "tgt_share": 0.128,
+   "games_20": 0
+  },
+  "matchup": null
+ },
+ {
+  "id": "45084355",
+  "name": "Jauan Jennings",
+  "pos": "WR",
+  "team": "MIN",
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
+  "salary": 3800,
+  "status": "ACTIVE",
+  "status_detail": {
+   "draftkings": "ACTIVE",
+   "sleeper": "ACTIVE"
+  },
+  "status_conflict": false,
+  "projections": {
+   "sleeper": 4.68,
+   "espn": 8.45,
+   "cbs": 4.8,
+   "fantasypros": 6.17
+  },
+  "n_sources": 4,
+  "missing_sources": [],
+  "proj": 5.92,
+  "proj_sd": 1.52,
+  "td_pts": 1.27,
+  "proj_min": 4.68,
+  "proj_max": 8.45,
+  "team_total": 24.0,
+  "opp_total": null,
+  "match": {
+   "sleeper": "id",
+   "espn": "id",
+   "cbs": "name",
+   "fantasypros": "name"
+  },
+  "gsis_id": "00-0036259",
+  "floor": 2.11,
+  "sigma": 4.2,
+  "cv": 0.709,
+  "hist_games": 22,
+  "hist_mean": 8.67,
+  "in_pool": true,
+  "log": [
+   {
+    "week": 11,
+    "opp": "SF",
+    "actual": 5.0,
+    "proj": 5.82,
+    "line": {
+     "tgt": 6.0,
+     "rec": 3.0,
+     "rec_yd": 20.0,
+     "tgt_share": 0.14
+    },
+    "dnp": false
+   },
+   {
+    "week": 10,
+    "opp": "GB",
+    "actual": 0.0,
+    "proj": null,
+    "line": {},
+    "dnp": true
+   },
+   {
+    "week": 9,
+    "opp": "BUF",
+    "actual": 0.0,
+    "proj": 2.26,
+    "line": {},
+    "dnp": true
+   },
+   {
+    "week": 8,
+    "opp": "DET",
+    "actual": 3.1,
+    "proj": 3.81,
+    "line": {
+     "tgt": 2.0,
+     "rec": 2.0,
+     "rec_yd": 11.0,
+     "tgt_share": 0.071
+    },
+    "dnp": false
+   },
+   {
+    "week": 7,
+    "opp": "IND",
+    "actual": 5.4,
+    "proj": 4.29,
+    "line": {
+     "tgt": 3.0,
+     "rec": 2.0,
+     "rec_yd": 34.0,
+     "tgt_share": 0.125
+    },
+    "dnp": false
+   },
+   {
+    "week": 5,
+    "opp": "NO",
+    "actual": 0.0,
+    "proj": 5.95,
+    "line": {
+     "tgt": 1.0,
+     "tgt_share": 0.034
+    },
+    "dnp": false
+   },
+   {
+    "week": 4,
+    "opp": "MIA",
+    "actual": 1.8,
+    "proj": 9.7,
+    "line": {
+     "tgt": 1.0,
+     "rec": 1.0,
+     "rec_yd": 8.0,
+     "tgt_share": 0.03
+    },
+    "dnp": false
+   },
+   {
+    "week": 3,
+    "opp": "TB",
+    "actual": 1.1,
+    "proj": 6.99,
+    "line": {
+     "tgt": 2.0,
+     "rec": 1.0,
+     "rec_yd": 1.0,
+     "tgt_share": 0.08
+    },
+    "dnp": false
+   }
+  ],
+  "season_stats": {
+   "games": 6,
+   "avg": 2.73,
+   "tgt": 2.5,
+   "car": 0,
+   "tgt_share": 0.08,
    "games_20": 0
   },
   "matchup": null
@@ -25127,7 +25125,7 @@
   },
   "status_conflict": false,
   "projections": {
-   "sleeper": 4.59,
+   "sleeper": 4.48,
    "espn": 7.0,
    "fantasypros": 3.69
   },
@@ -25135,13 +25133,13 @@
   "missing_sources": [
    "cbs"
   ],
-  "proj": 4.71,
-  "proj_sd": 1.4,
-  "td_pts": 1.05,
+  "proj": 4.67,
+  "proj_sd": 1.41,
+  "td_pts": 1.03,
   "proj_min": 3.69,
   "proj_max": 7.0,
-  "team_total": 15.75,
-  "opp_total": 21.75,
+  "team_total": 15.5,
+  "opp_total": 22.0,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -25149,7 +25147,7 @@
   },
   "gsis_id": "00-0037291",
   "floor": 0.36,
-  "sigma": 4.79,
+  "sigma": 4.75,
   "cv": 1.018,
   "hist_games": 26,
   "hist_mean": 5.36,
@@ -29456,150 +29454,6 @@
   "matchup": null
  },
  {
-  "id": "45084659",
-  "name": "Isaiah Bond",
-  "pos": "WR",
-  "team": "CLE",
-  "opp": "LV",
-  "home": true,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
-  "salary": 3000,
-  "status": "ACTIVE",
-  "status_detail": {
-   "draftkings": "ACTIVE",
-   "sleeper": "ACTIVE"
-  },
-  "status_conflict": false,
-  "projections": {
-   "sleeper": 3.25,
-   "espn": 3.28,
-   "fantasypros": 2.49
-  },
-  "n_sources": 3,
-  "missing_sources": [
-   "cbs"
-  ],
-  "proj": 2.95,
-  "proj_sd": 0.37,
-  "td_pts": 0.64,
-  "proj_min": 2.49,
-  "proj_max": 3.28,
-  "team_total": 21.75,
-  "opp_total": 15.75,
-  "match": {
-   "sleeper": "id",
-   "espn": "id",
-   "fantasypros": "name"
-  },
-  "gsis_id": "00-0040782",
-  "floor": 0.5,
-  "sigma": 2.7,
-  "cv": 0.916,
-  "hist_games": 21,
-  "hist_mean": 3.25,
-  "in_pool": false,
-  "log": [
-   {
-    "week": 10,
-    "opp": "HOU",
-    "actual": 0.0,
-    "proj": 0.85,
-    "line": {
-     "tgt_share": 0.0
-    },
-    "dnp": false
-   },
-   {
-    "week": 9,
-    "opp": "NO",
-    "actual": 0.0,
-    "proj": 1.54,
-    "line": {
-     "tgt_share": 0.0
-    },
-    "dnp": false
-   },
-   {
-    "week": 8,
-    "opp": "PIT",
-    "actual": 0.0,
-    "proj": 1.55,
-    "line": {
-     "tgt_share": 0.0
-    },
-    "dnp": false
-   },
-   {
-    "week": 7,
-    "opp": "TEN",
-    "actual": 0.0,
-    "proj": 2.54,
-    "line": {},
-    "dnp": true
-   },
-   {
-    "week": 6,
-    "opp": "BAL",
-    "actual": 0.0,
-    "proj": 3.2,
-    "line": {},
-    "dnp": true
-   },
-   {
-    "week": 5,
-    "opp": "NYJ",
-    "actual": 10.4,
-    "proj": 2.77,
-    "line": {
-     "tgt": 7.0,
-     "rec": 3.0,
-     "rec_yd": 74.0,
-     "tgt_share": 0.219
-    },
-    "dnp": false
-   },
-   {
-    "week": 4,
-    "opp": "PIT",
-    "actual": 1.2,
-    "proj": null,
-    "line": {
-     "tgt": 1.0,
-     "rec": 1.0,
-     "rec_yd": 2.0,
-     "tgt_share": 0.03
-    },
-    "dnp": false
-   },
-   {
-    "week": 3,
-    "opp": "CAR",
-    "actual": 0.0,
-    "proj": 2.75,
-    "line": {},
-    "dnp": true
-   }
-  ],
-  "season_stats": {
-   "games": 5,
-   "avg": 2.32,
-   "tgt": 1.6,
-   "car": 0,
-   "tgt_share": 0.05,
-   "games_20": 0
-  },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 34.5,
-   "rank": 10,
-   "pos_avg": 32.8,
-   "games": 11,
-   "teams": 32
-  }
- },
- {
   "id": "45084901",
   "name": "Foster Moreau",
   "pos": "TE",
@@ -29746,6 +29600,150 @@
    "games_20": 0
   },
   "matchup": null
+ },
+ {
+  "id": "45084659",
+  "name": "Isaiah Bond",
+  "pos": "WR",
+  "team": "CLE",
+  "opp": "LV",
+  "home": true,
+  "game": "LV@CLE",
+  "kickoff": "2026-11-30T01:20:00Z",
+  "late": true,
+  "salary": 3000,
+  "status": "ACTIVE",
+  "status_detail": {
+   "draftkings": "ACTIVE",
+   "sleeper": "ACTIVE"
+  },
+  "status_conflict": false,
+  "projections": {
+   "sleeper": 3.18,
+   "espn": 3.28,
+   "fantasypros": 2.49
+  },
+  "n_sources": 3,
+  "missing_sources": [
+   "cbs"
+  ],
+  "proj": 2.92,
+  "proj_sd": 0.35,
+  "td_pts": 0.62,
+  "proj_min": 2.49,
+  "proj_max": 3.28,
+  "team_total": 22.0,
+  "opp_total": 15.5,
+  "match": {
+   "sleeper": "id",
+   "espn": "id",
+   "fantasypros": "name"
+  },
+  "gsis_id": "00-0040782",
+  "floor": 0.49,
+  "sigma": 2.67,
+  "cv": 0.916,
+  "hist_games": 21,
+  "hist_mean": 3.25,
+  "in_pool": false,
+  "log": [
+   {
+    "week": 10,
+    "opp": "HOU",
+    "actual": 0.0,
+    "proj": 0.85,
+    "line": {
+     "tgt_share": 0.0
+    },
+    "dnp": false
+   },
+   {
+    "week": 9,
+    "opp": "NO",
+    "actual": 0.0,
+    "proj": 1.54,
+    "line": {
+     "tgt_share": 0.0
+    },
+    "dnp": false
+   },
+   {
+    "week": 8,
+    "opp": "PIT",
+    "actual": 0.0,
+    "proj": 1.55,
+    "line": {
+     "tgt_share": 0.0
+    },
+    "dnp": false
+   },
+   {
+    "week": 7,
+    "opp": "TEN",
+    "actual": 0.0,
+    "proj": 2.54,
+    "line": {},
+    "dnp": true
+   },
+   {
+    "week": 6,
+    "opp": "BAL",
+    "actual": 0.0,
+    "proj": 3.2,
+    "line": {},
+    "dnp": true
+   },
+   {
+    "week": 5,
+    "opp": "NYJ",
+    "actual": 10.4,
+    "proj": 2.77,
+    "line": {
+     "tgt": 7.0,
+     "rec": 3.0,
+     "rec_yd": 74.0,
+     "tgt_share": 0.219
+    },
+    "dnp": false
+   },
+   {
+    "week": 4,
+    "opp": "PIT",
+    "actual": 1.2,
+    "proj": null,
+    "line": {
+     "tgt": 1.0,
+     "rec": 1.0,
+     "rec_yd": 2.0,
+     "tgt_share": 0.03
+    },
+    "dnp": false
+   },
+   {
+    "week": 3,
+    "opp": "CAR",
+    "actual": 0.0,
+    "proj": 2.75,
+    "line": {},
+    "dnp": true
+   }
+  ],
+  "season_stats": {
+   "games": 5,
+   "avg": 2.32,
+   "tgt": 1.6,
+   "car": 0,
+   "tgt_share": 0.05,
+   "games_20": 0
+  },
+  "matchup": {
+   "kind": "defense",
+   "allowed": 34.5,
+   "rank": 10,
+   "pos_avg": 32.8,
+   "games": 11,
+   "teams": 32
+  }
  },
  {
   "id": "45084893",
@@ -32006,7 +32004,7 @@
   },
   "status_conflict": false,
   "projections": {
-   "sleeper": 1.49,
+   "sleeper": 1.48,
    "espn": 3.7,
    "fantasypros": 1.51
   },
@@ -32017,10 +32015,10 @@
   "proj": 1.94,
   "proj_sd": 1.04,
   "td_pts": 0.3,
-  "proj_min": 1.49,
+  "proj_min": 1.48,
   "proj_max": 3.7,
-  "team_total": 21.75,
-  "opp_total": 15.75,
+  "team_total": 22.0,
+  "opp_total": 15.5,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -32297,7 +32295,7 @@
   "status_conflict": false,
   "projections": {
    "sleeper": 1.58,
-   "cbs": 4.66,
+   "cbs": 4.68,
    "fantasypros": 1.48
   },
   "n_sources": 3,
@@ -32305,12 +32303,12 @@
    "espn"
   ],
   "proj": 1.88,
-  "proj_sd": 1.48,
+  "proj_sd": 1.49,
   "td_pts": 0.3,
   "proj_min": 1.48,
-  "proj_max": 4.66,
-  "team_total": 21.75,
-  "opp_total": 15.75,
+  "proj_max": 4.68,
+  "team_total": 22.0,
+  "opp_total": 15.5,
   "match": {
    "sleeper": "id",
    "cbs": "name",
@@ -32458,8 +32456,8 @@
   "td_pts": 0.6,
   "proj_min": 1.86,
   "proj_max": 1.86,
-  "team_total": 21.75,
-  "opp_total": 15.75,
+  "team_total": 22.0,
+  "opp_total": 15.5,
   "match": {
    "cbs": "name"
   },
@@ -32588,7 +32586,7 @@
   },
   "status_conflict": false,
   "projections": {
-   "sleeper": 2.03,
+   "sleeper": 2.02,
    "espn": 1.54,
    "cbs": 1.69,
    "fantasypros": 1.87
@@ -32599,9 +32597,9 @@
   "proj_sd": 0.18,
   "td_pts": 0.51,
   "proj_min": 1.54,
-  "proj_max": 2.03,
-  "team_total": 21.75,
-  "opp_total": 15.75,
+  "proj_max": 2.02,
+  "team_total": 22.0,
+  "opp_total": 15.5,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -32861,20 +32859,20 @@
   },
   "status_conflict": false,
   "projections": {
-   "sleeper": 2.31,
+   "sleeper": 2.23,
    "espn": 3.04,
    "cbs": 1.82,
    "fantasypros": 0.75
   },
   "n_sources": 4,
   "missing_sources": [],
-  "proj": 1.83,
+  "proj": 1.8,
   "proj_sd": 0.83,
-  "td_pts": 0.41,
+  "td_pts": 0.4,
   "proj_min": 0.75,
   "proj_max": 3.04,
-  "team_total": 15.75,
-  "opp_total": 21.75,
+  "team_total": 15.5,
+  "opp_total": 22.0,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -32882,8 +32880,8 @@
    "fantasypros": "name"
   },
   "gsis_id": "00-0034365",
-  "floor": 0.46,
-  "sigma": 1.51,
+  "floor": 0.45,
+  "sigma": 1.49,
   "cv": 0.827,
   "hist_games": 15,
   "hist_mean": 3.51,
@@ -33712,7 +33710,7 @@
   },
   "status_conflict": false,
   "projections": {
-   "sleeper": 1.33,
+   "sleeper": 1.32,
    "espn": 3.08,
    "fantasypros": 1.1
   },
@@ -33720,21 +33718,21 @@
   "missing_sources": [
    "cbs"
   ],
-  "proj": 1.59,
-  "proj_sd": 0.88,
+  "proj": 1.58,
+  "proj_sd": 0.89,
   "td_pts": 0.26,
   "proj_min": 1.1,
   "proj_max": 3.08,
-  "team_total": 21.75,
-  "opp_total": 15.75,
+  "team_total": 22.0,
+  "opp_total": 15.5,
   "match": {
    "sleeper": "id",
    "espn": "id",
    "fantasypros": "name"
   },
   "gsis_id": "00-0039920",
-  "floor": 0.7,
-  "sigma": 0.99,
+  "floor": 0.69,
+  "sigma": 0.98,
   "cv": 0.62,
   "hist_games": 0,
   "hist_mean": 1.74,
@@ -33855,10 +33853,10 @@
   "salary": 3300,
   "status": "O",
   "status_detail": {
-   "draftkings": "O",
+   "draftkings": "ACTIVE",
    "sleeper": "O"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {
    "fantasypros": 1.55
   },
@@ -34918,8 +34916,8 @@
   "td_pts": 0.6,
   "proj_min": 1.24,
   "proj_max": 1.88,
-  "team_total": 21.75,
-  "opp_total": 15.75,
+  "team_total": 22.0,
+  "opp_total": 15.5,
   "match": {
    "cbs": "name",
    "fantasypros": "name"
@@ -35114,10 +35112,10 @@
   "salary": 4000,
   "status": "O",
   "status_detail": {
-   "draftkings": "O",
+   "draftkings": "ACTIVE",
    "sleeper": "O"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {
    "cbs": 1.82,
    "fantasypros": 1.22
@@ -37425,147 +37423,6 @@
   "matchup": null
  },
  {
-  "id": "45084645",
-  "name": "Dareke Young",
-  "pos": "WR",
-  "team": "LV",
-  "opp": "CLE",
-  "home": false,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
-  "salary": 3000,
-  "status": "ACTIVE",
-  "status_detail": {
-   "draftkings": "ACTIVE",
-   "sleeper": "ACTIVE"
-  },
-  "status_conflict": false,
-  "projections": {
-   "sleeper": 1.29,
-   "espn": 2.34,
-   "fantasypros": 0.21
-  },
-  "n_sources": 3,
-  "missing_sources": [
-   "cbs"
-  ],
-  "proj": 1.07,
-  "proj_sd": 0.87,
-  "td_pts": 0.18,
-  "proj_min": 0.21,
-  "proj_max": 2.34,
-  "team_total": 15.75,
-  "opp_total": 21.75,
-  "match": {
-   "sleeper": "id",
-   "espn": "id",
-   "fantasypros": "name"
-  },
-  "gsis_id": "00-0037093",
-  "floor": 0.47,
-  "sigma": 0.66,
-  "cv": 0.62,
-  "hist_games": 0,
-  "hist_mean": 0.78,
-  "in_pool": false,
-  "log": [
-   {
-    "week": 11,
-    "opp": "DEN",
-    "actual": 0.0,
-    "proj": 0.8,
-    "line": {},
-    "dnp": true
-   },
-   {
-    "week": 10,
-    "opp": "SEA",
-    "actual": 0.0,
-    "proj": 0.34,
-    "line": {
-     "tgt_share": 0.0
-    },
-    "dnp": false
-   },
-   {
-    "week": 9,
-    "opp": "SF",
-    "actual": 0.0,
-    "proj": 0.39,
-    "line": {
-     "tgt_share": 0.0
-    },
-    "dnp": false
-   },
-   {
-    "week": 8,
-    "opp": "NYJ",
-    "actual": 0.0,
-    "proj": 1.88,
-    "line": {
-     "tgt_share": 0.0
-    },
-    "dnp": false
-   },
-   {
-    "week": 7,
-    "opp": "LAR",
-    "actual": 0.0,
-    "proj": 1.82,
-    "line": {},
-    "dnp": true
-   },
-   {
-    "week": 6,
-    "opp": "BUF",
-    "actual": 0.0,
-    "proj": 0.53,
-    "line": {
-     "tgt_share": 0.0
-    },
-    "dnp": false
-   },
-   {
-    "week": 5,
-    "opp": "NE",
-    "actual": 0.0,
-    "proj": 2.16,
-    "line": {},
-    "dnp": true
-   },
-   {
-    "week": 4,
-    "opp": "KC",
-    "actual": 1.9,
-    "proj": 1.97,
-    "line": {
-     "tgt": 2.0,
-     "rec": 1.0,
-     "rec_yd": 9.0,
-     "tgt_share": 0.042
-    },
-    "dnp": false
-   }
-  ],
-  "season_stats": {
-   "games": 5,
-   "avg": 0.38,
-   "tgt": 0.4,
-   "car": 0,
-   "tgt_share": 0.008,
-   "games_20": 0
-  },
-  "matchup": {
-   "kind": "defense",
-   "allowed": 31.9,
-   "rank": 20,
-   "pos_avg": 32.8,
-   "games": 10,
-   "teams": 32
-  }
- },
- {
   "id": "45084815",
   "name": "Hunter Long",
   "pos": "TE",
@@ -37702,6 +37559,147 @@
   "matchup": null
  },
  {
+  "id": "45084645",
+  "name": "Dareke Young",
+  "pos": "WR",
+  "team": "LV",
+  "opp": "CLE",
+  "home": false,
+  "game": "LV@CLE",
+  "kickoff": "2026-11-30T01:20:00Z",
+  "late": true,
+  "salary": 3000,
+  "status": "ACTIVE",
+  "status_detail": {
+   "draftkings": "ACTIVE",
+   "sleeper": "ACTIVE"
+  },
+  "status_conflict": false,
+  "projections": {
+   "sleeper": 1.28,
+   "espn": 2.34,
+   "fantasypros": 0.21
+  },
+  "n_sources": 3,
+  "missing_sources": [
+   "cbs"
+  ],
+  "proj": 1.06,
+  "proj_sd": 0.87,
+  "td_pts": 0.18,
+  "proj_min": 0.21,
+  "proj_max": 2.34,
+  "team_total": 15.5,
+  "opp_total": 22.0,
+  "match": {
+   "sleeper": "id",
+   "espn": "id",
+   "fantasypros": "name"
+  },
+  "gsis_id": "00-0037093",
+  "floor": 0.46,
+  "sigma": 0.66,
+  "cv": 0.62,
+  "hist_games": 0,
+  "hist_mean": 0.78,
+  "in_pool": false,
+  "log": [
+   {
+    "week": 11,
+    "opp": "DEN",
+    "actual": 0.0,
+    "proj": 0.8,
+    "line": {},
+    "dnp": true
+   },
+   {
+    "week": 10,
+    "opp": "SEA",
+    "actual": 0.0,
+    "proj": 0.34,
+    "line": {
+     "tgt_share": 0.0
+    },
+    "dnp": false
+   },
+   {
+    "week": 9,
+    "opp": "SF",
+    "actual": 0.0,
+    "proj": 0.39,
+    "line": {
+     "tgt_share": 0.0
+    },
+    "dnp": false
+   },
+   {
+    "week": 8,
+    "opp": "NYJ",
+    "actual": 0.0,
+    "proj": 1.88,
+    "line": {
+     "tgt_share": 0.0
+    },
+    "dnp": false
+   },
+   {
+    "week": 7,
+    "opp": "LAR",
+    "actual": 0.0,
+    "proj": 1.82,
+    "line": {},
+    "dnp": true
+   },
+   {
+    "week": 6,
+    "opp": "BUF",
+    "actual": 0.0,
+    "proj": 0.53,
+    "line": {
+     "tgt_share": 0.0
+    },
+    "dnp": false
+   },
+   {
+    "week": 5,
+    "opp": "NE",
+    "actual": 0.0,
+    "proj": 2.16,
+    "line": {},
+    "dnp": true
+   },
+   {
+    "week": 4,
+    "opp": "KC",
+    "actual": 1.9,
+    "proj": 1.97,
+    "line": {
+     "tgt": 2.0,
+     "rec": 1.0,
+     "rec_yd": 9.0,
+     "tgt_share": 0.042
+    },
+    "dnp": false
+   }
+  ],
+  "season_stats": {
+   "games": 5,
+   "avg": 0.38,
+   "tgt": 0.4,
+   "car": 0,
+   "tgt_share": 0.008,
+   "games_20": 0
+  },
+  "matchup": {
+   "kind": "defense",
+   "allowed": 31.9,
+   "rank": 20,
+   "pos_avg": 32.8,
+   "games": 10,
+   "teams": 32
+  }
+ },
+ {
   "id": "45084219",
   "name": "Davon Booth",
   "pos": "RB",
@@ -37833,20 +37831,20 @@
   },
   "status_conflict": false,
   "projections": {
-   "sleeper": 1.22,
+   "sleeper": 1.14,
    "espn": 0.75,
-   "cbs": 1.41,
+   "cbs": 2.04,
    "fantasypros": 0.77
   },
   "n_sources": 4,
   "missing_sources": [],
-  "proj": 0.99,
-  "proj_sd": 0.29,
-  "td_pts": 0.1,
+  "proj": 1.02,
+  "proj_sd": 0.52,
+  "td_pts": 0.23,
   "proj_min": 0.75,
-  "proj_max": 1.41,
-  "team_total": 15.75,
-  "opp_total": 21.75,
+  "proj_max": 2.04,
+  "team_total": 15.5,
+  "opp_total": 22.0,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -37854,8 +37852,8 @@
    "fantasypros": "name_team"
   },
   "gsis_id": "00-0037304",
-  "floor": 0.46,
-  "sigma": 0.54,
+  "floor": 0.48,
+  "sigma": 0.56,
   "cv": 0.55,
   "hist_games": 0,
   "hist_mean": null,
@@ -38487,8 +38485,8 @@
   "td_pts": 0.08,
   "proj_min": 0.24,
   "proj_max": 1.51,
-  "team_total": 15.75,
-  "opp_total": 21.75,
+  "team_total": 15.5,
+  "opp_total": 22.0,
   "match": {
    "sleeper": "id",
    "espn": "id",
@@ -40288,8 +40286,8 @@
   "td_pts": 0.4,
   "proj_min": 0.65,
   "proj_max": 0.89,
-  "team_total": 21.75,
-  "opp_total": 15.75,
+  "team_total": 22.0,
+  "opp_total": 15.5,
   "match": {
    "cbs": "name",
    "fantasypros": "name"
@@ -40955,8 +40953,8 @@
   "td_pts": 0.4,
   "proj_min": 0.6,
   "proj_max": 0.8,
-  "team_total": 15.75,
-  "opp_total": 21.75,
+  "team_total": 15.5,
+  "opp_total": 22.0,
   "match": {
    "cbs": "name",
    "fantasypros": "name"
@@ -41557,12 +41555,12 @@
   "kickoff": null,
   "late": false,
   "salary": 3000,
-  "status": "Q",
+  "status": "ACTIVE",
   "status_detail": {
-   "draftkings": "Q",
+   "draftkings": "ACTIVE",
    "sleeper": "ACTIVE"
   },
-  "status_conflict": true,
+  "status_conflict": false,
   "projections": {
    "sleeper": 0.6,
    "espn": 0.91,
@@ -41816,12 +41814,12 @@
   "kickoff": null,
   "late": false,
   "salary": 3000,
-  "status": "Q",
+  "status": "ACTIVE",
   "status_detail": {
-   "draftkings": "Q",
+   "draftkings": "ACTIVE",
    "sleeper": "ACTIVE"
   },
-  "status_conflict": true,
+  "status_conflict": false,
   "projections": {
    "sleeper": 0.48,
    "espn": 1.11,
@@ -42317,8 +42315,8 @@
   "td_pts": 0.0,
   "proj_min": 0.12,
   "proj_max": 1.26,
-  "team_total": 21.75,
-  "opp_total": 15.75,
+  "team_total": 22.0,
+  "opp_total": 15.5,
   "match": {
    "sleeper": "id",
    "cbs": "name",
@@ -42908,9 +42906,9 @@
   "kickoff": null,
   "late": false,
   "salary": 3000,
-  "status": "O",
+  "status": "D",
   "status_detail": {
-   "draftkings": "O",
+   "draftkings": "ACTIVE",
    "sleeper": "D"
   },
   "status_conflict": true,
@@ -43524,12 +43522,12 @@
   "kickoff": null,
   "late": false,
   "salary": 4100,
-  "status": "O",
+  "status": "ACTIVE",
   "status_detail": {
-   "draftkings": "O",
+   "draftkings": "ACTIVE",
    "sleeper": "ACTIVE"
   },
-  "status_conflict": true,
+  "status_conflict": false,
   "projections": {
    "fantasypros": 0.44
   },
@@ -43771,12 +43769,12 @@
   "kickoff": null,
   "late": false,
   "salary": 4200,
-  "status": "O",
+  "status": "ACTIVE",
   "status_detail": {
-   "draftkings": "O",
+   "draftkings": "ACTIVE",
    "sleeper": "ACTIVE"
   },
-  "status_conflict": true,
+  "status_conflict": false,
   "projections": {
    "fantasypros": 0.39
   },
@@ -43944,8 +43942,8 @@
   "td_pts": 0.24,
   "proj_min": 0.22,
   "proj_max": 0.89,
-  "team_total": 15.75,
-  "opp_total": 21.75,
+  "team_total": 15.5,
+  "opp_total": 22.0,
   "match": {
    "sleeper": "id",
    "cbs": "name",
@@ -44988,12 +44986,12 @@
   "kickoff": null,
   "late": false,
   "salary": 4000,
-  "status": "O",
+  "status": "ACTIVE",
   "status_detail": {
-   "draftkings": "O",
+   "draftkings": "ACTIVE",
    "sleeper": "ACTIVE"
   },
-  "status_conflict": true,
+  "status_conflict": false,
   "projections": {
    "fantasypros": 0.3
   },
@@ -45966,10 +45964,10 @@
   "salary": 2500,
   "status": "O",
   "status_detail": {
-   "draftkings": "O",
+   "draftkings": "ACTIVE",
    "sleeper": "O"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {
    "cbs": 1.2,
    "fantasypros": 0.0
@@ -47040,118 +47038,6 @@
    "games_20": 0
   },
   "matchup": null
- },
- {
-  "id": "45084649",
-  "name": "Dont'e Thornton Jr.",
-  "pos": "WR",
-  "team": "LV",
-  "opp": "CLE",
-  "home": false,
-  "game": "LV@CLE",
-  "kickoff": "2026-11-30T01:20:00Z",
-  "late": true,
-  "salary": 3000,
-  "status": "ACTIVE",
-  "status_detail": {
-   "draftkings": "ACTIVE",
-   "sleeper": "ACTIVE"
-  },
-  "status_conflict": false,
-  "projections": {
-   "sleeper": 0.35,
-   "fantasypros": 0.0
-  },
-  "n_sources": 2,
-  "missing_sources": [
-   "cbs",
-   "espn"
-  ],
-  "proj": 0.17,
-  "proj_sd": 0.17,
-  "td_pts": 0.06,
-  "proj_min": 0.0,
-  "proj_max": 0.35,
-  "team_total": 15.75,
-  "opp_total": 21.75,
-  "match": {
-   "sleeper": "id",
-   "fantasypros": "name"
-  },
-  "gsis_id": "00-0040581",
-  "floor": 0.07,
-  "sigma": 0.11,
-  "cv": 0.62,
-  "hist_games": 0,
-  "hist_mean": 2.14,
-  "in_pool": false,
-  "log": [
-   {
-    "week": 11,
-    "opp": "DEN",
-    "actual": 0.0,
-    "proj": 0.39,
-    "line": {},
-    "dnp": true
-   },
-   {
-    "week": 10,
-    "opp": "SEA",
-    "actual": 0.0,
-    "proj": 0.42,
-    "line": {},
-    "dnp": true
-   },
-   {
-    "week": 9,
-    "opp": "SF",
-    "actual": 0.0,
-    "proj": 0.0,
-    "line": {},
-    "dnp": true
-   },
-   {
-    "week": 6,
-    "opp": "BUF",
-    "actual": 0.0,
-    "proj": 2.93,
-    "line": {},
-    "dnp": true
-   },
-   {
-    "week": 5,
-    "opp": "NE",
-    "actual": 0.0,
-    "proj": 0.0,
-    "line": {},
-    "dnp": true
-   },
-   {
-    "week": 4,
-    "opp": "KC",
-    "actual": 0.0,
-    "proj": 0.0,
-    "line": {},
-    "dnp": true
-   },
-   {
-    "week": 3,
-    "opp": "NO",
-    "actual": 0.0,
-    "proj": 0.0,
-    "line": {},
-    "dnp": true
-   }
-  ],
-  "season_stats": null,
-  "matchup": {
-   "kind": "defense",
-   "allowed": 31.9,
-   "rank": 20,
-   "pos_avg": 32.8,
-   "games": 10,
-   "teams": 32
-  }
  },
  {
   "id": "45083968",
@@ -48322,8 +48208,8 @@
   "td_pts": 0.0,
   "proj_min": 0.0,
   "proj_max": 0.12,
-  "team_total": 21.75,
-  "opp_total": 15.75,
+  "team_total": 22.0,
+  "opp_total": 15.5,
   "match": {
    "sleeper": "id",
    "fantasypros": "name"
@@ -49090,8 +48976,8 @@
   "td_pts": 0.0,
   "proj_min": 0.02,
   "proj_max": 0.02,
-  "team_total": 15.75,
-  "opp_total": 21.75,
+  "team_total": 15.5,
+  "opp_total": 22.0,
   "match": {
    "sleeper": "id",
    "fantasypros": "name"
@@ -49211,10 +49097,10 @@
   "salary": 5600,
   "status": "IR",
   "status_detail": {
-   "draftkings": "IR",
+   "draftkings": "ACTIVE",
    "sleeper": "IR"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {},
   "n_sources": 0,
   "missing_sources": [
@@ -49414,9 +49300,9 @@
   "kickoff": null,
   "late": false,
   "salary": 4000,
-  "status": "IR",
+  "status": "ACTIVE",
   "status_detail": {
-   "draftkings": "IR"
+   "draftkings": "ACTIVE"
   },
   "status_conflict": false,
   "projections": {
@@ -49863,12 +49749,12 @@
   "kickoff": null,
   "late": false,
   "salary": 4000,
-  "status": "O",
+  "status": "ACTIVE",
   "status_detail": {
-   "draftkings": "O",
+   "draftkings": "ACTIVE",
    "sleeper": "ACTIVE"
   },
-  "status_conflict": true,
+  "status_conflict": false,
   "projections": {},
   "n_sources": 0,
   "missing_sources": [
@@ -50422,8 +50308,8 @@
   "td_pts": null,
   "proj_min": null,
   "proj_max": null,
-  "team_total": 15.75,
-  "opp_total": 21.75,
+  "team_total": 15.5,
+  "opp_total": 22.0,
   "match": {},
   "gsis_id": "00-0034955",
   "floor": null,
@@ -50734,10 +50620,10 @@
   "salary": 6900,
   "status": "O",
   "status_detail": {
-   "draftkings": "O",
+   "draftkings": "ACTIVE",
    "sleeper": "O"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {},
   "n_sources": 0,
   "missing_sources": [
@@ -51075,10 +50961,10 @@
   "salary": 4700,
   "status": "O",
   "status_detail": {
-   "draftkings": "O",
+   "draftkings": "ACTIVE",
    "sleeper": "O"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {},
   "n_sources": 0,
   "missing_sources": [
@@ -51807,10 +51693,10 @@
   "salary": 3000,
   "status": "IR",
   "status_detail": {
-   "draftkings": "IR",
+   "draftkings": "ACTIVE",
    "sleeper": "IR"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {
    "fantasypros": 0.0
   },
@@ -51920,8 +51806,8 @@
   "td_pts": null,
   "proj_min": null,
   "proj_max": null,
-  "team_total": 15.75,
-  "opp_total": 21.75,
+  "team_total": 15.5,
+  "opp_total": 22.0,
   "match": {},
   "gsis_id": "00-0035891",
   "floor": null,
@@ -52597,10 +52483,10 @@
   "salary": 3000,
   "status": "IR",
   "status_detail": {
-   "draftkings": "IR",
+   "draftkings": "ACTIVE",
    "sleeper": "IR"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {
    "fantasypros": 0.0
   },
@@ -52769,8 +52655,8 @@
   "td_pts": null,
   "proj_min": 0.0,
   "proj_max": 0.0,
-  "team_total": 15.75,
-  "opp_total": 21.75,
+  "team_total": 15.5,
+  "opp_total": 22.0,
   "match": {
    "fantasypros": "name"
   },
@@ -53001,12 +52887,12 @@
   "kickoff": "2026-11-30T01:20:00Z",
   "late": true,
   "salary": 4000,
-  "status": "ACTIVE",
+  "status": "O",
   "status_detail": {
-   "draftkings": "ACTIVE",
+   "draftkings": "O",
    "sleeper": "ACTIVE"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {},
   "n_sources": 0,
   "missing_sources": [
@@ -53020,8 +52906,8 @@
   "td_pts": null,
   "proj_min": null,
   "proj_max": null,
-  "team_total": 21.75,
-  "opp_total": 15.75,
+  "team_total": 22.0,
+  "opp_total": 15.5,
   "match": {},
   "gsis_id": "00-0040704",
   "floor": null,
@@ -53030,6 +52916,117 @@
   "hist_games": 0,
   "hist_mean": null,
   "in_pool": false
+ },
+ {
+  "id": "45084649",
+  "name": "Dont'e Thornton Jr.",
+  "pos": "WR",
+  "team": "LV",
+  "opp": "CLE",
+  "home": false,
+  "game": "LV@CLE",
+  "kickoff": "2026-11-30T01:20:00Z",
+  "late": true,
+  "salary": 3000,
+  "status": "O",
+  "status_detail": {
+   "draftkings": "O",
+   "sleeper": "ACTIVE"
+  },
+  "status_conflict": true,
+  "projections": {
+   "fantasypros": 0.0
+  },
+  "n_sources": 1,
+  "missing_sources": [
+   "cbs",
+   "espn",
+   "sleeper"
+  ],
+  "proj": 0.0,
+  "proj_sd": null,
+  "td_pts": null,
+  "proj_min": 0.0,
+  "proj_max": 0.0,
+  "team_total": 15.5,
+  "opp_total": 22.0,
+  "match": {
+   "fantasypros": "name"
+  },
+  "gsis_id": "00-0040581",
+  "floor": 0.0,
+  "sigma": 0.0,
+  "cv": 0.62,
+  "hist_games": 0,
+  "hist_mean": 2.14,
+  "in_pool": false,
+  "log": [
+   {
+    "week": 11,
+    "opp": "DEN",
+    "actual": 0.0,
+    "proj": 0.39,
+    "line": {},
+    "dnp": true
+   },
+   {
+    "week": 10,
+    "opp": "SEA",
+    "actual": 0.0,
+    "proj": 0.42,
+    "line": {},
+    "dnp": true
+   },
+   {
+    "week": 9,
+    "opp": "SF",
+    "actual": 0.0,
+    "proj": 0.0,
+    "line": {},
+    "dnp": true
+   },
+   {
+    "week": 6,
+    "opp": "BUF",
+    "actual": 0.0,
+    "proj": 2.93,
+    "line": {},
+    "dnp": true
+   },
+   {
+    "week": 5,
+    "opp": "NE",
+    "actual": 0.0,
+    "proj": 0.0,
+    "line": {},
+    "dnp": true
+   },
+   {
+    "week": 4,
+    "opp": "KC",
+    "actual": 0.0,
+    "proj": 0.0,
+    "line": {},
+    "dnp": true
+   },
+   {
+    "week": 3,
+    "opp": "NO",
+    "actual": 0.0,
+    "proj": 0.0,
+    "line": {},
+    "dnp": true
+   }
+  ],
+  "season_stats": null,
+  "matchup": {
+   "kind": "defense",
+   "allowed": 31.9,
+   "rank": 20,
+   "pos_avg": 32.8,
+   "games": 10,
+   "teams": 32
+  }
  },
  {
   "id": "45084609",
@@ -53085,10 +53082,10 @@
   "salary": 4000,
   "status": "O",
   "status_detail": {
-   "draftkings": "O",
+   "draftkings": "ACTIVE",
    "sleeper": "O"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {},
   "n_sources": 0,
   "missing_sources": [
@@ -53167,10 +53164,10 @@
   "salary": 3000,
   "status": "IR",
   "status_detail": {
-   "draftkings": "IR",
+   "draftkings": "ACTIVE",
    "sleeper": "IR"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {
    "fantasypros": 0.0
   },
@@ -53427,10 +53424,10 @@
   "salary": 2500,
   "status": "IR",
   "status_detail": {
-   "draftkings": "IR",
+   "draftkings": "ACTIVE",
    "sleeper": "IR"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {},
   "n_sources": 0,
   "missing_sources": [
@@ -53811,10 +53808,10 @@
   "salary": 4000,
   "status": "IR",
   "status_detail": {
-   "draftkings": "IR",
+   "draftkings": "ACTIVE",
    "sleeper": "IR"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {
    "fantasypros": 0.0
   },
@@ -53979,10 +53976,10 @@
   "salary": 4000,
   "status": "IR",
   "status_detail": {
-   "draftkings": "IR",
+   "draftkings": "ACTIVE",
    "sleeper": "IR"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {
    "fantasypros": 0.0
   },
@@ -54373,8 +54370,8 @@
   "td_pts": null,
   "proj_min": null,
   "proj_max": null,
-  "team_total": 21.75,
-  "opp_total": 15.75,
+  "team_total": 22.0,
+  "opp_total": 15.5,
   "match": {},
   "gsis_id": "00-0037617",
   "floor": null,
@@ -54918,10 +54915,10 @@
   "salary": 3000,
   "status": "IR",
   "status_detail": {
-   "draftkings": "IR",
+   "draftkings": "ACTIVE",
    "sleeper": "IR"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {},
   "n_sources": 0,
   "missing_sources": [
@@ -55000,10 +54997,10 @@
   "salary": 2500,
   "status": "IR",
   "status_detail": {
-   "draftkings": "IR",
+   "draftkings": "ACTIVE",
    "sleeper": "IR"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {},
   "n_sources": 0,
   "missing_sources": [
@@ -55041,10 +55038,10 @@
   "salary": 3000,
   "status": "IR",
   "status_detail": {
-   "draftkings": "IR",
+   "draftkings": "ACTIVE",
    "sleeper": "IR"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {},
   "n_sources": 0,
   "missing_sources": [
@@ -55121,12 +55118,12 @@
   "kickoff": null,
   "late": false,
   "salary": 4000,
-  "status": "O",
+  "status": "ACTIVE",
   "status_detail": {
-   "draftkings": "O",
+   "draftkings": "ACTIVE",
    "sleeper": "ACTIVE"
   },
-  "status_conflict": true,
+  "status_conflict": false,
   "projections": {},
   "n_sources": 0,
   "missing_sources": [
@@ -55439,10 +55436,10 @@
   "salary": 4200,
   "status": "IR",
   "status_detail": {
-   "draftkings": "IR",
+   "draftkings": "ACTIVE",
    "sleeper": "IR"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {
    "fantasypros": 0.0
   },
@@ -55803,10 +55800,10 @@
   "salary": 3000,
   "status": "IR",
   "status_detail": {
-   "draftkings": "IR",
+   "draftkings": "ACTIVE",
    "sleeper": "IR"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {
    "fantasypros": 0.0
   },
@@ -55970,10 +55967,10 @@
   "salary": 4000,
   "status": "IR",
   "status_detail": {
-   "draftkings": "IR",
+   "draftkings": "ACTIVE",
    "sleeper": "IR"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {},
   "n_sources": 0,
   "missing_sources": [
@@ -56011,10 +56008,10 @@
   "salary": 4000,
   "status": "IR",
   "status_detail": {
-   "draftkings": "IR",
+   "draftkings": "ACTIVE",
    "sleeper": "IR"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {},
   "n_sources": 0,
   "missing_sources": [
@@ -56070,8 +56067,8 @@
   "td_pts": null,
   "proj_min": 0.0,
   "proj_max": 0.0,
-  "team_total": 21.75,
-  "opp_total": 15.75,
+  "team_total": 22.0,
+  "opp_total": 15.5,
   "match": {
    "fantasypros": "name"
   },
@@ -56698,10 +56695,10 @@
   "salary": 2500,
   "status": "IR",
   "status_detail": {
-   "draftkings": "IR",
+   "draftkings": "ACTIVE",
    "sleeper": "IR"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {
    "fantasypros": 0.0
   },
@@ -56786,10 +56783,10 @@
   "salary": 5300,
   "status": "O",
   "status_detail": {
-   "draftkings": "O",
+   "draftkings": "ACTIVE",
    "sleeper": "O"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {},
   "n_sources": 0,
   "missing_sources": [
@@ -57228,10 +57225,10 @@
   "salary": 4100,
   "status": "O",
   "status_detail": {
-   "draftkings": "O",
+   "draftkings": "ACTIVE",
    "sleeper": "O"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {},
   "n_sources": 0,
   "missing_sources": [
@@ -57351,10 +57348,10 @@
   "salary": 3000,
   "status": "IR",
   "status_detail": {
-   "draftkings": "IR",
+   "draftkings": "ACTIVE",
    "sleeper": "IR"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {},
   "n_sources": 0,
   "missing_sources": [
@@ -58514,8 +58511,8 @@
   "td_pts": null,
   "proj_min": null,
   "proj_max": null,
-  "team_total": 21.75,
-  "opp_total": 15.75,
+  "team_total": 22.0,
+  "opp_total": 15.5,
   "match": {},
   "gsis_id": "00-0031595",
   "floor": null,
@@ -58538,10 +58535,10 @@
   "salary": 3000,
   "status": "IR",
   "status_detail": {
-   "draftkings": "IR",
+   "draftkings": "ACTIVE",
    "sleeper": "IR"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {},
   "n_sources": 0,
   "missing_sources": [
@@ -58773,10 +58770,10 @@
   "salary": 4000,
   "status": "IR",
   "status_detail": {
-   "draftkings": "IR",
+   "draftkings": "ACTIVE",
    "sleeper": "IR"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {},
   "n_sources": 0,
   "missing_sources": [
@@ -59228,8 +59225,8 @@
   "td_pts": null,
   "proj_min": null,
   "proj_max": null,
-  "team_total": 15.75,
-  "opp_total": 21.75,
+  "team_total": 15.5,
+  "opp_total": 22.0,
   "match": {},
   "gsis_id": "00-0038458",
   "floor": null,
@@ -59310,8 +59307,8 @@
   "td_pts": null,
   "proj_min": null,
   "proj_max": null,
-  "team_total": 15.75,
-  "opp_total": 21.75,
+  "team_total": 15.5,
+  "opp_total": 22.0,
   "match": {},
   "gsis_id": null,
   "floor": null,
@@ -59457,10 +59454,10 @@
   "salary": 3000,
   "status": "IR",
   "status_detail": {
-   "draftkings": "IR",
+   "draftkings": "ACTIVE",
    "sleeper": "IR"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {},
   "n_sources": 0,
   "missing_sources": [
@@ -59539,10 +59536,10 @@
   "salary": 4000,
   "status": "IR",
   "status_detail": {
-   "draftkings": "IR",
+   "draftkings": "ACTIVE",
    "sleeper": "IR"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {},
   "n_sources": 0,
   "missing_sources": [
@@ -59597,8 +59594,8 @@
   "td_pts": null,
   "proj_min": null,
   "proj_max": null,
-  "team_total": 15.75,
-  "opp_total": 21.75,
+  "team_total": 15.5,
+  "opp_total": 22.0,
   "match": {},
   "gsis_id": "00-0040998",
   "floor": null,
@@ -59621,10 +59618,10 @@
   "salary": 4600,
   "status": "IR",
   "status_detail": {
-   "draftkings": "IR",
+   "draftkings": "ACTIVE",
    "sleeper": "IR"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {},
   "n_sources": 0,
   "missing_sources": [
@@ -60482,12 +60479,12 @@
   "kickoff": "2026-11-30T01:20:00Z",
   "late": true,
   "salary": 4000,
-  "status": "ACTIVE",
+  "status": "O",
   "status_detail": {
-   "draftkings": "ACTIVE",
+   "draftkings": "O",
    "sleeper": "ACTIVE"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {},
   "n_sources": 0,
   "missing_sources": [
@@ -60501,8 +60498,8 @@
   "td_pts": null,
   "proj_min": null,
   "proj_max": null,
-  "team_total": 21.75,
-  "opp_total": 15.75,
+  "team_total": 22.0,
+  "opp_total": 15.5,
   "match": {},
   "gsis_id": "00-0041092",
   "floor": null,
@@ -60613,10 +60610,10 @@
   "salary": 3000,
   "status": "IR",
   "status_detail": {
-   "draftkings": "IR",
+   "draftkings": "ACTIVE",
    "sleeper": "IR"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {},
   "n_sources": 0,
   "missing_sources": [
@@ -60868,10 +60865,10 @@
   "salary": 4000,
   "status": "IR",
   "status_detail": {
-   "draftkings": "IR",
+   "draftkings": "ACTIVE",
    "sleeper": "IR"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {
    "fantasypros": 0.0
   },
@@ -61061,10 +61058,10 @@
   "salary": 4000,
   "status": "IR",
   "status_detail": {
-   "draftkings": "IR",
+   "draftkings": "ACTIVE",
    "sleeper": "IR"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {},
   "n_sources": 0,
   "missing_sources": [
@@ -61102,10 +61099,10 @@
   "salary": 4000,
   "status": "IR",
   "status_detail": {
-   "draftkings": "IR",
+   "draftkings": "ACTIVE",
    "sleeper": "IR"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {
    "fantasypros": 0.0
   },
@@ -61996,8 +61993,8 @@
   "td_pts": null,
   "proj_min": null,
   "proj_max": null,
-  "team_total": 21.75,
-  "opp_total": 15.75,
+  "team_total": 22.0,
+  "opp_total": 15.5,
   "match": {},
   "gsis_id": null,
   "floor": null,
