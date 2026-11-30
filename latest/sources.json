@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T01:37:54Z",
+ "generated_at": "2026-11-30T23:05:24Z",
  "sources": [
   {
    "name": "draftkings_csv",
@@ -22,7 +22,7 @@
    "kind": "salaries",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-11-30T01:37:54Z",
+   "fetched_at": "2026-11-30T23:05:24Z",
    "rows": 576,
    "coverage": null,
    "error": null,
@@ -38,7 +38,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-11-30T01:37:54Z",
+   "fetched_at": "2026-11-30T23:05:24Z",
    "rows": 4225,
    "coverage": null,
    "error": null,
@@ -51,7 +51,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-11-30T01:37:54Z",
+   "fetched_at": "2026-11-30T23:05:24Z",
    "rows": 272,
    "coverage": null,
    "error": null,
@@ -64,9 +64,9 @@
    "kind": "projections",
    "access": "Undocumented public endpoint",
    "status": "ok",
-   "fetched_at": "2026-11-30T01:37:54Z",
-   "rows": 434,
-   "coverage": 0.888,
+   "fetched_at": "2026-11-30T23:05:24Z",
+   "rows": 431,
+   "coverage": 0.876,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -77,9 +77,9 @@
    "kind": "projections",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-11-30T01:37:54Z",
+   "fetched_at": "2026-11-30T23:05:24Z",
    "rows": 340,
-   "coverage": 0.876,
+   "coverage": 0.862,
    "error": null,
    "stale_hours": null,
    "notes": [
@@ -93,9 +93,9 @@
    "kind": "projections",
    "access": "Scraped HTML",
    "status": "ok",
-   "fetched_at": "2026-11-30T01:37:54Z",
+   "fetched_at": "2026-11-30T23:05:24Z",
    "rows": 361,
-   "coverage": 0.884,
+   "coverage": 0.87,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -106,7 +106,7 @@
    "kind": "projections",
    "access": "Derived from nflverse lines",
    "status": "ok",
-   "fetched_at": "2026-11-30T01:37:54Z",
+   "fetched_at": "2026-11-30T23:05:24Z",
    "rows": 22,
    "coverage": 1.0,
    "error": null,
@@ -236,9 +236,9 @@
    "kind": "projections",
    "access": "Uploaded CSV",
    "status": "ok",
-   "fetched_at": "2026-11-30T01:37:54Z",
+   "fetched_at": "2026-11-30T23:05:24Z",
    "rows": 574,
-   "coverage": 0.93,
+   "coverage": 0.931,
    "error": null,
    "stale_hours": null,
    "notes": [
@@ -251,14 +251,12 @@
    "kind": "status",
    "access": "Documented public API (unofficial)",
    "status": "ok",
-   "fetched_at": "2026-11-29T14:28:27Z",
-   "rows": 838,
+   "fetched_at": "2026-11-30T23:05:24Z",
+   "rows": 839,
    "coverage": null,
    "error": null,
    "stale_hours": null,
-   "notes": [
-    "reused download from 11.2h ago (refreshed every 20h)"
-   ]
+   "notes": []
   },
   {
    "name": "nflverse_stats",
@@ -266,8 +264,8 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-11-30T01:37:54Z",
-   "rows": 9938,
+   "fetched_at": "2026-11-30T23:05:24Z",
+   "rows": 10024,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -279,8 +277,8 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-11-30T01:37:54Z",
-   "rows": 348,
+   "fetched_at": "2026-11-30T23:05:24Z",
+   "rows": 356,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -323,7 +321,7 @@
      "name": "Kenneth Gainwell",
      "pos": "RB",
      "team": "TB",
-     "points": 8.97
+     "points": 8.99
     },
     {
      "name": "Hayden Rucci",
