@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T07:31:33Z",
+ "generated_at": "2026-12-03T12:15:08Z",
  "sources": [
   {
    "name": "draftkings_csv",
@@ -22,8 +22,8 @@
    "kind": "salaries",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-02T07:31:33Z",
-   "rows": 672,
+   "fetched_at": "2026-12-03T12:15:08Z",
+   "rows": 676,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -38,7 +38,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-02T07:31:33Z",
+   "fetched_at": "2026-12-03T12:15:08Z",
    "rows": 4225,
    "coverage": null,
    "error": null,
@@ -51,7 +51,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-02T07:31:33Z",
+   "fetched_at": "2026-12-03T12:15:08Z",
    "rows": 272,
    "coverage": null,
    "error": null,
@@ -64,8 +64,8 @@
    "kind": "projections",
    "access": "Undocumented public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-02T07:31:33Z",
-   "rows": 397,
+   "fetched_at": "2026-12-03T12:15:08Z",
+   "rows": 395,
    "coverage": 0.961,
    "error": null,
    "stale_hours": null,
@@ -77,9 +77,9 @@
    "kind": "projections",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-02T07:31:33Z",
+   "fetched_at": "2026-12-03T12:15:08Z",
    "rows": 300,
-   "coverage": 0.961,
+   "coverage": 0.948,
    "error": null,
    "stale_hours": null,
    "notes": [
@@ -93,8 +93,8 @@
    "kind": "projections",
    "access": "Scraped HTML",
    "status": "ok",
-   "fetched_at": "2026-12-02T07:31:33Z",
-   "rows": 356,
+   "fetched_at": "2026-12-03T12:15:08Z",
+   "rows": 358,
    "coverage": 0.987,
    "error": null,
    "stale_hours": null,
@@ -106,7 +106,7 @@
    "kind": "projections",
    "access": "Derived from nflverse lines",
    "status": "ok",
-   "fetched_at": "2026-12-02T07:31:33Z",
+   "fetched_at": "2026-12-03T12:15:08Z",
    "rows": 26,
    "coverage": 1.0,
    "error": null,
@@ -236,8 +236,8 @@
    "kind": "status",
    "access": "Documented public API (unofficial)",
    "status": "ok",
-   "fetched_at": "2026-12-02T07:31:33Z",
-   "rows": 840,
+   "fetched_at": "2026-12-03T12:15:08Z",
+   "rows": 843,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -249,7 +249,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-02T07:31:33Z",
+   "fetched_at": "2026-12-03T12:15:08Z",
    "rows": 10046,
    "coverage": null,
    "error": null,
@@ -262,7 +262,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-02T07:31:33Z",
+   "fetched_at": "2026-12-03T12:15:08Z",
    "rows": 358,
    "coverage": null,
    "error": null,
@@ -307,13 +307,13 @@
      "name": "Kenneth Gainwell",
      "pos": "RB",
      "team": "TB",
-     "points": 8.09
+     "points": 8.06
     },
     {
      "name": "Christopher Brooks",
      "pos": "RB",
      "team": "GB",
-     "points": 2.69
+     "points": 2.65
     },
     {
      "name": "Nicholas Singleton",
@@ -326,11 +326,24 @@
      "pos": "RB",
      "team": "HOU",
      "points": 1.08
+    },
+    {
+     "name": "AJ Dillon",
+     "pos": "RB",
+     "team": "CAR",
+     "points": 0.63
     }
    ],
    "vegas_dst": []
   },
-  "no_projection": [],
+  "no_projection": [
+   {
+    "name": "J.K. Dobbins",
+    "pos": "RB",
+    "team": "DEN",
+    "salary": 4500
+   }
+  ],
   "calibration": {}
  },
  "notes": []
