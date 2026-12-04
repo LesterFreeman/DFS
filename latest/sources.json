@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T12:15:08Z",
+ "generated_at": "2026-12-04T18:39:35Z",
  "sources": [
   {
    "name": "draftkings_csv",
@@ -22,8 +22,8 @@
    "kind": "salaries",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-03T12:15:08Z",
-   "rows": 676,
+   "fetched_at": "2026-12-04T18:39:35Z",
+   "rows": 683,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -38,7 +38,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-03T12:15:08Z",
+   "fetched_at": "2026-12-04T18:39:35Z",
    "rows": 4225,
    "coverage": null,
    "error": null,
@@ -51,7 +51,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-03T12:15:08Z",
+   "fetched_at": "2026-12-04T18:39:35Z",
    "rows": 272,
    "coverage": null,
    "error": null,
@@ -64,8 +64,8 @@
    "kind": "projections",
    "access": "Undocumented public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-03T12:15:08Z",
-   "rows": 395,
+   "fetched_at": "2026-12-04T18:39:35Z",
+   "rows": 392,
    "coverage": 0.961,
    "error": null,
    "stale_hours": null,
@@ -77,9 +77,9 @@
    "kind": "projections",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-03T12:15:08Z",
+   "fetched_at": "2026-12-04T18:39:35Z",
    "rows": 300,
-   "coverage": 0.948,
+   "coverage": 0.928,
    "error": null,
    "stale_hours": null,
    "notes": [
@@ -93,8 +93,8 @@
    "kind": "projections",
    "access": "Scraped HTML",
    "status": "ok",
-   "fetched_at": "2026-12-03T12:15:08Z",
-   "rows": 358,
+   "fetched_at": "2026-12-04T18:39:35Z",
+   "rows": 354,
    "coverage": 0.987,
    "error": null,
    "stale_hours": null,
@@ -106,7 +106,7 @@
    "kind": "projections",
    "access": "Derived from nflverse lines",
    "status": "ok",
-   "fetched_at": "2026-12-03T12:15:08Z",
+   "fetched_at": "2026-12-04T18:39:35Z",
    "rows": 26,
    "coverage": 1.0,
    "error": null,
@@ -236,8 +236,8 @@
    "kind": "status",
    "access": "Documented public API (unofficial)",
    "status": "ok",
-   "fetched_at": "2026-12-03T12:15:08Z",
-   "rows": 843,
+   "fetched_at": "2026-12-04T18:39:35Z",
+   "rows": 841,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -249,8 +249,8 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-03T12:15:08Z",
-   "rows": 10046,
+   "fetched_at": "2026-12-04T18:39:35Z",
+   "rows": 10068,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -262,8 +262,8 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-03T12:15:08Z",
-   "rows": 358,
+   "fetched_at": "2026-12-04T18:39:35Z",
+   "rows": 360,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -291,7 +291,7 @@
      "name": "Nicholas Singleton",
      "pos": "RB",
      "team": "TEN",
-     "points": 1.84
+     "points": 1.77
     }
    ],
    "espn": [
@@ -304,12 +304,6 @@
    ],
    "cbs": [
     {
-     "name": "Kenneth Gainwell",
-     "pos": "RB",
-     "team": "TB",
-     "points": 8.06
-    },
-    {
      "name": "Christopher Brooks",
      "pos": "RB",
      "team": "GB",
@@ -319,19 +313,7 @@
      "name": "Nicholas Singleton",
      "pos": "RB",
      "team": "TEN",
-     "points": 1.41
-    },
-    {
-     "name": "Dare Ogunbowale",
-     "pos": "RB",
-     "team": "HOU",
-     "points": 1.08
-    },
-    {
-     "name": "AJ Dillon",
-     "pos": "RB",
-     "team": "CAR",
-     "points": 0.63
+     "points": 0.81
     }
    ],
    "vegas_dst": []

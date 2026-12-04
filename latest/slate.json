@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T12:15:08Z",
+ "generated_at": "2026-12-04T18:39:35Z",
  "sample": false,
  "season": 2026,
  "week": 13,
@@ -27,10 +27,10 @@
    "home": "ATL",
    "kickoff": "2026-12-06T18:00:00Z",
    "total": 54.5,
-   "spread": -4.5,
+   "spread": -5.5,
    "implied": {
-    "ATL": 25.0,
-    "DET": 29.5
+    "ATL": 24.5,
+    "DET": 30.0
    }
   },
   {
@@ -50,11 +50,11 @@
    "away": "JAX",
    "home": "CHI",
    "kickoff": "2026-12-06T18:00:00Z",
-   "total": 45.5,
+   "total": 44.5,
    "spread": 3.0,
    "implied": {
-    "CHI": 24.25,
-    "JAX": 21.25
+    "CHI": 23.75,
+    "JAX": 20.75
    }
   },
   {
@@ -62,11 +62,11 @@
    "away": "LAC",
    "home": "TB",
    "kickoff": "2026-12-06T18:00:00Z",
-   "total": 40.5,
-   "spread": 6.5,
+   "total": 41.5,
+   "spread": 6.0,
    "implied": {
-    "TB": 23.5,
-    "LAC": 17.0
+    "TB": 23.75,
+    "LAC": 17.75
    }
   },
   {
@@ -75,10 +75,10 @@
    "home": "NYG",
    "kickoff": "2026-12-06T18:00:00Z",
    "total": 46.5,
-   "spread": -6.5,
+   "spread": -7.0,
    "implied": {
-    "NYG": 20.0,
-    "SF": 26.5
+    "NYG": 19.75,
+    "SF": 26.75
    }
   },
   {
@@ -86,11 +86,11 @@
    "away": "WAS",
    "home": "TEN",
    "kickoff": "2026-12-06T18:00:00Z",
-   "total": 44.5,
+   "total": 43.5,
    "spread": -3.5,
    "implied": {
-    "TEN": 20.5,
-    "WAS": 24.0
+    "TEN": 20.0,
+    "WAS": 23.5
    }
   },
   {
@@ -110,11 +110,11 @@
    "away": "PHI",
    "home": "ARI",
    "kickoff": "2026-12-06T21:05:00Z",
-   "total": 38.5,
+   "total": 37.5,
    "spread": -4.5,
    "implied": {
-    "ARI": 17.0,
-    "PHI": 21.5
+    "ARI": 16.5,
+    "PHI": 21.0
    }
   },
   {
@@ -122,11 +122,11 @@
    "away": "BUF",
    "home": "NE",
    "kickoff": "2026-12-06T21:25:00Z",
-   "total": 42.5,
-   "spread": -9.5,
+   "total": 44.5,
+   "spread": -8.5,
    "implied": {
-    "NE": 16.5,
-    "BUF": 26.0
+    "NE": 18.0,
+    "BUF": 26.5
    }
   },
   {
@@ -146,11 +146,11 @@
    "away": "HOU",
    "home": "PIT",
    "kickoff": "2026-12-07T01:20:00Z",
-   "total": 38.5,
+   "total": 37.5,
    "spread": -2.5,
    "implied": {
-    "PIT": 18.0,
-    "HOU": 20.5
+    "PIT": 17.5,
+    "HOU": 20.0
    }
   },
   {
