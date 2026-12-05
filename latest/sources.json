@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T18:39:35Z",
+ "generated_at": "2026-12-05T04:08:22Z",
  "sources": [
   {
    "name": "draftkings_csv",
@@ -22,7 +22,7 @@
    "kind": "salaries",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-04T18:39:35Z",
+   "fetched_at": "2026-12-05T04:08:22Z",
    "rows": 683,
    "coverage": null,
    "error": null,
@@ -38,7 +38,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-04T18:39:35Z",
+   "fetched_at": "2026-12-05T04:08:22Z",
    "rows": 4225,
    "coverage": null,
    "error": null,
@@ -51,7 +51,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-04T18:39:35Z",
+   "fetched_at": "2026-12-05T04:08:22Z",
    "rows": 272,
    "coverage": null,
    "error": null,
@@ -64,9 +64,9 @@
    "kind": "projections",
    "access": "Undocumented public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-04T18:39:35Z",
-   "rows": 392,
-   "coverage": 0.961,
+   "fetched_at": "2026-12-05T04:08:22Z",
+   "rows": 383,
+   "coverage": 0.982,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -77,13 +77,13 @@
    "kind": "projections",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-04T18:39:35Z",
-   "rows": 300,
-   "coverage": 0.928,
+   "fetched_at": "2026-12-05T04:08:22Z",
+   "rows": 296,
+   "coverage": 0.958,
    "error": null,
    "stale_hours": null,
    "notes": [
-    "limit 1000 + sort by owned: 1000 players, 300 week-13 projections",
+    "limit 1000 + sort by owned: 1000 players, 296 week-13 projections",
     "using: limit 1000 + sort by owned"
    ]
   },
@@ -93,9 +93,9 @@
    "kind": "projections",
    "access": "Scraped HTML",
    "status": "ok",
-   "fetched_at": "2026-12-04T18:39:35Z",
-   "rows": 354,
-   "coverage": 0.987,
+   "fetched_at": "2026-12-05T04:08:22Z",
+   "rows": 352,
+   "coverage": 0.993,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -106,7 +106,7 @@
    "kind": "projections",
    "access": "Derived from nflverse lines",
    "status": "ok",
-   "fetched_at": "2026-12-04T18:39:35Z",
+   "fetched_at": "2026-12-05T04:08:22Z",
    "rows": 26,
    "coverage": 1.0,
    "error": null,
@@ -241,7 +241,9 @@
    "coverage": null,
    "error": null,
    "stale_hours": null,
-   "notes": []
+   "notes": [
+    "reused download from 9.5h ago (refreshed every 20h)"
+   ]
   },
   {
    "name": "nflverse_stats",
@@ -249,7 +251,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-04T18:39:35Z",
+   "fetched_at": "2026-12-05T04:08:22Z",
    "rows": 10068,
    "coverage": null,
    "error": null,
@@ -262,7 +264,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-04T18:39:35Z",
+   "fetched_at": "2026-12-05T04:08:22Z",
    "rows": 360,
    "coverage": null,
    "error": null,
@@ -291,7 +293,7 @@
      "name": "Nicholas Singleton",
      "pos": "RB",
      "team": "TEN",
-     "points": 1.77
+     "points": 1.91
     }
    ],
    "espn": [
@@ -299,7 +301,7 @@
      "name": "Nicholas Singleton",
      "pos": "RB",
      "team": "TEN",
-     "points": 3.05
+     "points": 3.51
     }
    ],
    "cbs": [
