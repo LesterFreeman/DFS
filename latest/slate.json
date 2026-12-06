@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-06T03:44:24Z",
+ "generated_at": "2026-12-06T13:57:33Z",
  "sample": false,
  "season": 2026,
  "week": 13,
@@ -14,11 +14,11 @@
    "away": "CIN",
    "home": "CLE",
    "kickoff": "2026-12-06T18:00:00Z",
-   "total": 40.5,
+   "total": 39.5,
    "spread": -7.0,
    "implied": {
-    "CLE": 16.75,
-    "CIN": 23.75
+    "CLE": 16.25,
+    "CIN": 23.25
    }
   },
   {
@@ -39,10 +39,10 @@
    "home": "NO",
    "kickoff": "2026-12-06T18:00:00Z",
    "total": 43.5,
-   "spread": -5.5,
+   "spread": -6.0,
    "implied": {
-    "NO": 19.0,
-    "GB": 24.5
+    "NO": 18.75,
+    "GB": 24.75
    }
   },
   {
@@ -50,11 +50,11 @@
    "away": "JAX",
    "home": "CHI",
    "kickoff": "2026-12-06T18:00:00Z",
-   "total": 43.5,
+   "total": 42.5,
    "spread": 3.0,
    "implied": {
-    "CHI": 23.25,
-    "JAX": 20.25
+    "CHI": 22.75,
+    "JAX": 19.75
    }
   },
   {
@@ -75,10 +75,10 @@
    "home": "NYG",
    "kickoff": "2026-12-06T18:00:00Z",
    "total": 47.5,
-   "spread": -7.5,
+   "spread": -7.0,
    "implied": {
-    "NYG": 20.0,
-    "SF": 27.5
+    "NYG": 20.25,
+    "SF": 27.25
    }
   },
   {
@@ -99,10 +99,10 @@
    "home": "DEN",
    "kickoff": "2026-12-06T21:05:00Z",
    "total": 36.5,
-   "spread": 16.5,
+   "spread": 17.5,
    "implied": {
-    "DEN": 26.5,
-    "MIA": 10.0
+    "DEN": 27.0,
+    "MIA": 9.5
    }
   },
   {
@@ -110,11 +110,11 @@
    "away": "PHI",
    "home": "ARI",
    "kickoff": "2026-12-06T21:05:00Z",
-   "total": 37.5,
+   "total": 38.5,
    "spread": -3.5,
    "implied": {
-    "ARI": 17.0,
-    "PHI": 20.5
+    "ARI": 17.5,
+    "PHI": 21.0
    }
   },
   {
@@ -147,10 +147,10 @@
    "home": "PIT",
    "kickoff": "2026-12-07T01:20:00Z",
    "total": 36.5,
-   "spread": -1.5,
+   "spread": -2.5,
    "implied": {
-    "PIT": 17.5,
-    "HOU": 19.0
+    "PIT": 17.0,
+    "HOU": 19.5
    }
   },
   {

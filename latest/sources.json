@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T03:44:24Z",
+ "generated_at": "2026-12-06T13:57:33Z",
  "sources": [
   {
    "name": "draftkings_csv",
@@ -22,7 +22,7 @@
    "kind": "salaries",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-06T03:44:24Z",
+   "fetched_at": "2026-12-06T13:57:33Z",
    "rows": 683,
    "coverage": null,
    "error": null,
@@ -38,7 +38,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-06T03:44:24Z",
+   "fetched_at": "2026-12-06T13:57:33Z",
    "rows": 4225,
    "coverage": null,
    "error": null,
@@ -51,7 +51,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-06T03:44:24Z",
+   "fetched_at": "2026-12-06T13:57:33Z",
    "rows": 272,
    "coverage": null,
    "error": null,
@@ -64,9 +64,9 @@
    "kind": "projections",
    "access": "Undocumented public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-06T03:44:24Z",
+   "fetched_at": "2026-12-06T13:57:33Z",
    "rows": 383,
-   "coverage": 0.982,
+   "coverage": 0.988,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -77,9 +77,9 @@
    "kind": "projections",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-06T03:44:24Z",
+   "fetched_at": "2026-12-06T13:57:33Z",
    "rows": 298,
-   "coverage": 0.965,
+   "coverage": 0.986,
    "error": null,
    "stale_hours": null,
    "notes": [
@@ -93,9 +93,9 @@
    "kind": "projections",
    "access": "Scraped HTML",
    "status": "ok",
-   "fetched_at": "2026-12-06T03:44:24Z",
-   "rows": 349,
-   "coverage": 0.986,
+   "fetched_at": "2026-12-06T13:57:33Z",
+   "rows": 348,
+   "coverage": 0.993,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -106,7 +106,7 @@
    "kind": "projections",
    "access": "Derived from nflverse lines",
    "status": "ok",
-   "fetched_at": "2026-12-06T03:44:24Z",
+   "fetched_at": "2026-12-06T13:57:33Z",
    "rows": 26,
    "coverage": 1.0,
    "error": null,
@@ -231,6 +231,21 @@
    "notes": []
   },
   {
+   "name": "fantasypros",
+   "label": "Fantasypros (uploaded)",
+   "kind": "projections",
+   "access": "Uploaded CSV",
+   "status": "ok",
+   "fetched_at": "2026-12-06T13:57:33Z",
+   "rows": 513,
+   "coverage": 1.0,
+   "error": null,
+   "stale_hours": null,
+   "notes": [
+    "using projections/fantasypros_week13_dst.csv (uploaded Sun Dec 06 13:56Z), projections/fantasypros_week13_flex.csv (uploaded Sun Dec 06 13:56Z), projections/fantasypros_week13_qb.csv (uploaded Sun Dec 06 13:56Z)"
+   ]
+  },
+  {
    "name": "sleeper_status",
    "label": "Sleeper injuries",
    "kind": "status",
@@ -242,7 +257,7 @@
    "error": null,
    "stale_hours": null,
    "notes": [
-    "reused download from 9.1h ago (refreshed every 20h)"
+    "reused download from 19.4h ago (refreshed every 20h)"
    ]
   },
   {
@@ -251,7 +266,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-06T03:44:24Z",
+   "fetched_at": "2026-12-06T13:57:33Z",
    "rows": 10068,
    "coverage": null,
    "error": null,
@@ -264,7 +279,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-06T03:44:24Z",
+   "fetched_at": "2026-12-06T13:57:33Z",
    "rows": 360,
    "coverage": null,
    "error": null,
@@ -318,16 +333,23 @@
      "points": 0.81
     }
    ],
-   "vegas_dst": []
+   "vegas_dst": [],
+   "fantasypros": [
+    {
+     "name": "Nicholas Singleton",
+     "pos": "RB",
+     "team": "TEN",
+     "points": 2.05
+    },
+    {
+     "name": "Jawhar Jordan",
+     "pos": "RB",
+     "team": "HOU",
+     "points": 0.0
+    }
+   ]
   },
-  "no_projection": [
-   {
-    "name": "J.K. Dobbins",
-    "pos": "RB",
-    "team": "DEN",
-    "salary": 4500
-   }
-  ],
+  "no_projection": [],
   "calibration": {}
  },
  "notes": []
