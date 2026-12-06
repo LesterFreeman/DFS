@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T18:29:15Z",
+ "generated_at": "2026-12-06T22:27:46Z",
  "sources": [
   {
    "name": "draftkings_csv",
@@ -22,7 +22,7 @@
    "kind": "salaries",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-06T18:29:15Z",
+   "fetched_at": "2026-12-06T22:27:46Z",
    "rows": 683,
    "coverage": null,
    "error": null,
@@ -38,7 +38,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-06T18:29:15Z",
+   "fetched_at": "2026-12-06T22:27:46Z",
    "rows": 4225,
    "coverage": null,
    "error": null,
@@ -51,7 +51,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-06T18:29:15Z",
+   "fetched_at": "2026-12-06T22:27:46Z",
    "rows": 272,
    "coverage": null,
    "error": null,
@@ -64,9 +64,9 @@
    "kind": "projections",
    "access": "Undocumented public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-06T18:29:15Z",
-   "rows": 389,
-   "coverage": 0.988,
+   "fetched_at": "2026-12-06T22:27:46Z",
+   "rows": 384,
+   "coverage": 0.907,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -77,13 +77,13 @@
    "kind": "projections",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-06T18:29:15Z",
-   "rows": 299,
-   "coverage": 0.993,
+   "fetched_at": "2026-12-06T22:27:46Z",
+   "rows": 300,
+   "coverage": 0.898,
    "error": null,
    "stale_hours": null,
    "notes": [
-    "limit 1000 + sort by owned: 1000 players, 299 week-13 projections",
+    "limit 1000 + sort by owned: 1000 players, 300 week-13 projections",
     "using: limit 1000 + sort by owned"
    ]
   },
@@ -93,9 +93,9 @@
    "kind": "projections",
    "access": "Scraped HTML",
    "status": "ok",
-   "fetched_at": "2026-12-06T18:29:15Z",
-   "rows": 344,
-   "coverage": 0.993,
+   "fetched_at": "2026-12-06T22:27:46Z",
+   "rows": 341,
+   "coverage": 0.898,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -106,7 +106,7 @@
    "kind": "projections",
    "access": "Derived from nflverse lines",
    "status": "ok",
-   "fetched_at": "2026-12-06T18:29:15Z",
+   "fetched_at": "2026-12-06T22:27:46Z",
    "rows": 26,
    "coverage": 1.0,
    "error": null,
@@ -236,9 +236,9 @@
    "kind": "projections",
    "access": "Uploaded CSV",
    "status": "ok",
-   "fetched_at": "2026-12-06T18:29:15Z",
+   "fetched_at": "2026-12-06T22:27:46Z",
    "rows": 513,
-   "coverage": 1.0,
+   "coverage": 0.94,
    "error": null,
    "stale_hours": null,
    "notes": [
@@ -257,7 +257,7 @@
    "error": null,
    "stale_hours": null,
    "notes": [
-    "reused download from 1.1h ago (refreshed every 20h)"
+    "reused download from 5.1h ago (refreshed every 20h)"
    ]
   },
   {
@@ -266,8 +266,8 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-06T18:29:15Z",
-   "rows": 10068,
+   "fetched_at": "2026-12-06T22:27:46Z",
+   "rows": 10231,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -279,8 +279,8 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-06T18:29:15Z",
-   "rows": 360,
+   "fetched_at": "2026-12-06T22:27:46Z",
+   "rows": 374,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -349,10 +349,77 @@
     }
    ]
   },
-  "no_projection": [],
+  "no_projection": [
+   {
+    "name": "Bhayshul Tuten",
+    "pos": "RB",
+    "team": "JAX",
+    "salary": 7300
+   },
+   {
+    "name": "Parker Washington",
+    "pos": "WR",
+    "team": "JAX",
+    "salary": 6900
+   },
+   {
+    "name": "Cam Skattebo",
+    "pos": "RB",
+    "team": "NYG",
+    "salary": 6100
+   },
+   {
+    "name": "Tyler Shough",
+    "pos": "QB",
+    "team": "NO",
+    "salary": 5900
+   },
+   {
+    "name": "Deebo Samuel Sr.",
+    "pos": "WR",
+    "team": "SF",
+    "salary": 5500
+   },
+   {
+    "name": "Deshaun Watson",
+    "pos": "QB",
+    "team": "CLE",
+    "salary": 5200
+   },
+   {
+    "name": "Kenny Gainwell",
+    "pos": "RB",
+    "team": "TB",
+    "salary": 5100
+   },
+   {
+    "name": "Brian Robinson Jr.",
+    "pos": "RB",
+    "team": "ATL",
+    "salary": 5000
+   },
+   {
+    "name": "Antonio Williams",
+    "pos": "WR",
+    "team": "WAS",
+    "salary": 4800
+   },
+   {
+    "name": "Brenton Strange",
+    "pos": "TE",
+    "team": "JAX",
+    "salary": 4200
+   },
+   {
+    "name": "Chimere Dike",
+    "pos": "WR",
+    "team": "TEN",
+    "salary": 4000
+   }
+  ],
   "calibration": {}
  },
  "notes": [
-  "history: kept the pre-kickoff projections of 364 players whose games have started"
+  "history: kept the pre-kickoff projections of 577 players whose games have started"
  ]
 }
