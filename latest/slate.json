@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-06T17:22:28Z",
+ "generated_at": "2026-12-06T18:29:15Z",
  "sample": false,
  "season": 2026,
  "week": 13,
@@ -86,11 +86,11 @@
    "away": "WAS",
    "home": "TEN",
    "kickoff": "2026-12-06T18:00:00Z",
-   "total": 42.5,
+   "total": 41.5,
    "spread": -3.5,
    "implied": {
-    "TEN": 19.5,
-    "WAS": 23.0
+    "TEN": 19.0,
+    "WAS": 22.5
    }
   },
   {

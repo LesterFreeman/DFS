@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T17:22:28Z",
+ "generated_at": "2026-12-06T18:29:15Z",
  "sources": [
   {
    "name": "draftkings_csv",
@@ -22,13 +22,13 @@
    "kind": "salaries",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-06T17:22:28Z",
+   "fetched_at": "2026-12-06T18:29:15Z",
    "rows": 683,
    "coverage": null,
    "error": null,
    "stale_hours": null,
    "notes": [
-    "Sunday-Monday slate (Sun-Mon) (draft group 157399)",
+    "kept this week's slate (Sun-Mon) after kickoff (DraftKings' lobby no longer lists it) (draft group 157399)",
     "draftables API refused; used fallback csv_endpoint"
    ]
   },
@@ -38,7 +38,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-06T17:22:28Z",
+   "fetched_at": "2026-12-06T18:29:15Z",
    "rows": 4225,
    "coverage": null,
    "error": null,
@@ -51,7 +51,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-06T17:22:28Z",
+   "fetched_at": "2026-12-06T18:29:15Z",
    "rows": 272,
    "coverage": null,
    "error": null,
@@ -64,8 +64,8 @@
    "kind": "projections",
    "access": "Undocumented public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-06T17:22:28Z",
-   "rows": 382,
+   "fetched_at": "2026-12-06T18:29:15Z",
+   "rows": 389,
    "coverage": 0.988,
    "error": null,
    "stale_hours": null,
@@ -77,13 +77,13 @@
    "kind": "projections",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-06T17:22:28Z",
-   "rows": 300,
+   "fetched_at": "2026-12-06T18:29:15Z",
+   "rows": 299,
    "coverage": 0.993,
    "error": null,
    "stale_hours": null,
    "notes": [
-    "limit 1000 + sort by owned: 1000 players, 300 week-13 projections",
+    "limit 1000 + sort by owned: 1000 players, 299 week-13 projections",
     "using: limit 1000 + sort by owned"
    ]
   },
@@ -93,7 +93,7 @@
    "kind": "projections",
    "access": "Scraped HTML",
    "status": "ok",
-   "fetched_at": "2026-12-06T17:22:28Z",
+   "fetched_at": "2026-12-06T18:29:15Z",
    "rows": 344,
    "coverage": 0.993,
    "error": null,
@@ -106,7 +106,7 @@
    "kind": "projections",
    "access": "Derived from nflverse lines",
    "status": "ok",
-   "fetched_at": "2026-12-06T17:22:28Z",
+   "fetched_at": "2026-12-06T18:29:15Z",
    "rows": 26,
    "coverage": 1.0,
    "error": null,
@@ -236,7 +236,7 @@
    "kind": "projections",
    "access": "Uploaded CSV",
    "status": "ok",
-   "fetched_at": "2026-12-06T17:22:28Z",
+   "fetched_at": "2026-12-06T18:29:15Z",
    "rows": 513,
    "coverage": 1.0,
    "error": null,
@@ -256,7 +256,9 @@
    "coverage": null,
    "error": null,
    "stale_hours": null,
-   "notes": []
+   "notes": [
+    "reused download from 1.1h ago (refreshed every 20h)"
+   ]
   },
   {
    "name": "nflverse_stats",
@@ -264,7 +266,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-06T17:22:28Z",
+   "fetched_at": "2026-12-06T18:29:15Z",
    "rows": 10068,
    "coverage": null,
    "error": null,
@@ -277,7 +279,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-06T17:22:28Z",
+   "fetched_at": "2026-12-06T18:29:15Z",
    "rows": 360,
    "coverage": null,
    "error": null,
@@ -350,5 +352,7 @@
   "no_projection": [],
   "calibration": {}
  },
- "notes": []
+ "notes": [
+  "history: kept the pre-kickoff projections of 364 players whose games have started"
+ ]
 }
