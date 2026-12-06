@@ -6893,7 +6893,7 @@
   "matchup": {
    "kind": "defense",
    "allowed": 19.8,
-   "rank": 28,
+   "rank": 27,
    "pos_avg": 22.9,
    "games": 11,
    "teams": 32
@@ -36050,7 +36050,7 @@
   "matchup": {
    "kind": "defense",
    "allowed": 19.8,
-   "rank": 28,
+   "rank": 27,
    "pos_avg": 22.9,
    "games": 11,
    "teams": 32
@@ -43784,6 +43784,154 @@
   "matchup": null
  },
  {
+  "id": "45182244",
+  "name": "Brycen Tremayne",
+  "pos": "WR",
+  "team": "CAR",
+  "opp": null,
+  "home": null,
+  "game": null,
+  "kickoff": null,
+  "late": false,
+  "salary": 3200,
+  "status": "ACTIVE",
+  "status_detail": {
+   "draftkings": "ACTIVE",
+   "sleeper": "ACTIVE"
+  },
+  "status_conflict": false,
+  "projections": {
+   "sleeper": 0.53,
+   "espn": 1.52,
+   "cbs": 2.31,
+   "fantasypros": 0.83
+  },
+  "n_sources": 4,
+  "missing_sources": [],
+  "proj": 0.98,
+  "proj_sd": 0.69,
+  "td_pts": 0.06,
+  "proj_min": 0.53,
+  "proj_max": 2.31,
+  "team_total": 19.0,
+  "opp_total": null,
+  "match": {
+   "sleeper": "id",
+   "espn": "id",
+   "cbs": "name",
+   "fantasypros": "name"
+  },
+  "gsis_id": "00-0038840",
+  "floor": 0.43,
+  "sigma": 0.61,
+  "cv": 0.62,
+  "hist_games": 0,
+  "hist_mean": 1.97,
+  "in_pool": false,
+  "log": [
+   {
+    "week": 12,
+    "opp": "TB",
+    "actual": 0.0,
+    "proj": 1.18,
+    "line": {
+     "tgt_share": 0.0
+    },
+    "dnp": false
+   },
+   {
+    "week": 11,
+    "opp": "BAL",
+    "actual": 1.6,
+    "proj": 0.85,
+    "line": {
+     "tgt": 1.0,
+     "rec": 1.0,
+     "rec_yd": 6.0,
+     "tgt_share": 0.033
+    },
+    "dnp": false
+   },
+   {
+    "week": 10,
+    "opp": "NO",
+    "actual": 0.0,
+    "proj": 0.68,
+    "line": {
+     "tgt_share": 0.0
+    },
+    "dnp": false
+   },
+   {
+    "week": 9,
+    "opp": "DEN",
+    "actual": 0.0,
+    "proj": 2.39,
+    "line": {
+     "tgt": 1.0,
+     "tgt_share": 0.027
+    },
+    "dnp": false
+   },
+   {
+    "week": 8,
+    "opp": "GB",
+    "actual": 2.1,
+    "proj": null,
+    "line": {
+     "tgt": 1.0,
+     "rec": 1.0,
+     "rec_yd": 11.0,
+     "tgt_share": 0.029
+    },
+    "dnp": false
+   },
+   {
+    "week": 7,
+    "opp": "TB",
+    "actual": 0.0,
+    "proj": 3.7,
+    "line": {
+     "tgt": 1.0,
+     "tgt_share": 0.034
+    },
+    "dnp": false
+   },
+   {
+    "week": 6,
+    "opp": "PHI",
+    "actual": 0.0,
+    "proj": 3.95,
+    "line": {
+     "tgt_share": 0.0
+    },
+    "dnp": false
+   },
+   {
+    "week": 4,
+    "opp": "DET",
+    "actual": 5.2,
+    "proj": 7.5,
+    "line": {
+     "tgt": 3.0,
+     "rec": 2.0,
+     "rec_yd": 32.0,
+     "tgt_share": 0.077
+    },
+    "dnp": false
+   }
+  ],
+  "season_stats": {
+   "games": 8,
+   "avg": 1.11,
+   "tgt": 0.9,
+   "car": 0,
+   "tgt_share": 0.025,
+   "games_20": 0
+  },
+  "matchup": null
+ },
+ {
   "id": "45182658",
   "name": "James Mitchell",
   "pos": "TE",
@@ -45090,154 +45238,6 @@
    "tgt": 1.0,
    "car": 14.0,
    "tgt_share": 0.04,
-   "games_20": 0
-  },
-  "matchup": null
- },
- {
-  "id": "45182244",
-  "name": "Brycen Tremayne",
-  "pos": "WR",
-  "team": "CAR",
-  "opp": null,
-  "home": null,
-  "game": null,
-  "kickoff": null,
-  "late": false,
-  "salary": 3200,
-  "status": "ACTIVE",
-  "status_detail": {
-   "draftkings": "ACTIVE",
-   "sleeper": "ACTIVE"
-  },
-  "status_conflict": false,
-  "projections": {
-   "sleeper": 0.53,
-   "espn": 1.52,
-   "fantasypros": 0.83
-  },
-  "n_sources": 3,
-  "missing_sources": [
-   "cbs"
-  ],
-  "proj": 0.85,
-  "proj_sd": 0.41,
-  "td_pts": 0.08,
-  "proj_min": 0.53,
-  "proj_max": 1.52,
-  "team_total": 19.0,
-  "opp_total": null,
-  "match": {
-   "sleeper": "id",
-   "espn": "id",
-   "fantasypros": "name"
-  },
-  "gsis_id": "00-0038840",
-  "floor": 0.37,
-  "sigma": 0.53,
-  "cv": 0.62,
-  "hist_games": 0,
-  "hist_mean": 1.97,
-  "in_pool": false,
-  "log": [
-   {
-    "week": 12,
-    "opp": "TB",
-    "actual": 0.0,
-    "proj": 1.18,
-    "line": {
-     "tgt_share": 0.0
-    },
-    "dnp": false
-   },
-   {
-    "week": 11,
-    "opp": "BAL",
-    "actual": 1.6,
-    "proj": 0.85,
-    "line": {
-     "tgt": 1.0,
-     "rec": 1.0,
-     "rec_yd": 6.0,
-     "tgt_share": 0.033
-    },
-    "dnp": false
-   },
-   {
-    "week": 10,
-    "opp": "NO",
-    "actual": 0.0,
-    "proj": 0.68,
-    "line": {
-     "tgt_share": 0.0
-    },
-    "dnp": false
-   },
-   {
-    "week": 9,
-    "opp": "DEN",
-    "actual": 0.0,
-    "proj": 2.39,
-    "line": {
-     "tgt": 1.0,
-     "tgt_share": 0.027
-    },
-    "dnp": false
-   },
-   {
-    "week": 8,
-    "opp": "GB",
-    "actual": 2.1,
-    "proj": null,
-    "line": {
-     "tgt": 1.0,
-     "rec": 1.0,
-     "rec_yd": 11.0,
-     "tgt_share": 0.029
-    },
-    "dnp": false
-   },
-   {
-    "week": 7,
-    "opp": "TB",
-    "actual": 0.0,
-    "proj": 3.7,
-    "line": {
-     "tgt": 1.0,
-     "tgt_share": 0.034
-    },
-    "dnp": false
-   },
-   {
-    "week": 6,
-    "opp": "PHI",
-    "actual": 0.0,
-    "proj": 3.95,
-    "line": {
-     "tgt_share": 0.0
-    },
-    "dnp": false
-   },
-   {
-    "week": 4,
-    "opp": "DET",
-    "actual": 5.2,
-    "proj": 7.5,
-    "line": {
-     "tgt": 3.0,
-     "rec": 2.0,
-     "rec_yd": 32.0,
-     "tgt_share": 0.077
-    },
-    "dnp": false
-   }
-  ],
-  "season_stats": {
-   "games": 8,
-   "avg": 1.11,
-   "tgt": 0.9,
-   "car": 0,
-   "tgt_share": 0.025,
    "games_20": 0
   },
   "matchup": null
@@ -47011,7 +47011,7 @@
   "matchup": {
    "kind": "defense",
    "allowed": 19.8,
-   "rank": 28,
+   "rank": 27,
    "pos_avg": 22.9,
    "games": 11,
    "teams": 32
@@ -54990,12 +54990,12 @@
   "kickoff": null,
   "late": false,
   "salary": 2500,
-  "status": "ACTIVE",
+  "status": "Q",
   "status_detail": {
-   "draftkings": "ACTIVE",
+   "draftkings": "Q",
    "sleeper": "ACTIVE"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {
    "sleeper": 0.06,
    "cbs": 0.75,
@@ -57967,7 +57967,7 @@
   "matchup": {
    "kind": "defense",
    "allowed": 19.8,
-   "rank": 28,
+   "rank": 27,
    "pos_avg": 22.9,
    "games": 11,
    "teams": 32
@@ -64909,7 +64909,7 @@
   "matchup": {
    "kind": "defense",
    "allowed": 19.8,
-   "rank": 28,
+   "rank": 27,
    "pos_avg": 22.9,
    "games": 11,
    "teams": 32
