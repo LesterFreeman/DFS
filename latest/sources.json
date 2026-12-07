@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T00:37:09Z",
+ "generated_at": "2026-12-07T01:29:08Z",
  "sources": [
   {
    "name": "draftkings_csv",
@@ -22,7 +22,7 @@
    "kind": "salaries",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-07T00:37:09Z",
+   "fetched_at": "2026-12-07T01:29:08Z",
    "rows": 683,
    "coverage": null,
    "error": null,
@@ -38,7 +38,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-07T00:37:09Z",
+   "fetched_at": "2026-12-07T01:29:08Z",
    "rows": 4225,
    "coverage": null,
    "error": null,
@@ -51,7 +51,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-07T00:37:09Z",
+   "fetched_at": "2026-12-07T01:29:08Z",
    "rows": 272,
    "coverage": null,
    "error": null,
@@ -64,7 +64,7 @@
    "kind": "projections",
    "access": "Undocumented public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-07T00:37:09Z",
+   "fetched_at": "2026-12-07T01:29:08Z",
    "rows": 382,
    "coverage": 0.883,
    "error": null,
@@ -77,7 +77,7 @@
    "kind": "projections",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-07T00:37:09Z",
+   "fetched_at": "2026-12-07T01:29:08Z",
    "rows": 300,
    "coverage": 0.87,
    "error": null,
@@ -93,8 +93,8 @@
    "kind": "projections",
    "access": "Scraped HTML",
    "status": "ok",
-   "fetched_at": "2026-12-07T00:37:09Z",
-   "rows": 341,
+   "fetched_at": "2026-12-07T01:29:08Z",
+   "rows": 340,
    "coverage": 0.87,
    "error": null,
    "stale_hours": null,
@@ -106,7 +106,7 @@
    "kind": "projections",
    "access": "Derived from nflverse lines",
    "status": "ok",
-   "fetched_at": "2026-12-07T00:37:09Z",
+   "fetched_at": "2026-12-07T01:29:08Z",
    "rows": 26,
    "coverage": 1.0,
    "error": null,
@@ -236,7 +236,7 @@
    "kind": "projections",
    "access": "Uploaded CSV",
    "status": "ok",
-   "fetched_at": "2026-12-07T00:37:09Z",
+   "fetched_at": "2026-12-07T01:29:08Z",
    "rows": 513,
    "coverage": 0.92,
    "error": null,
@@ -257,7 +257,7 @@
    "error": null,
    "stale_hours": null,
    "notes": [
-    "reused download from 7.2h ago (refreshed every 20h)"
+    "reused download from 8.1h ago (refreshed every 20h)"
    ]
   },
   {
@@ -266,8 +266,8 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-07T00:37:09Z",
-   "rows": 10231,
+   "fetched_at": "2026-12-07T01:29:08Z",
+   "rows": 10323,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -279,8 +279,8 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-07T00:37:09Z",
-   "rows": 374,
+   "fetched_at": "2026-12-07T01:29:08Z",
+   "rows": 382,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -444,6 +444,6 @@
   "calibration": {}
  },
  "notes": [
-  "history: kept the pre-kickoff projections of 577 players whose games have started"
+  "history: kept the pre-kickoff projections of 629 players whose games have started"
  ]
 }
