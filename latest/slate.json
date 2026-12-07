@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T01:29:08Z",
+ "generated_at": "2026-12-07T23:32:22Z",
  "sample": false,
  "season": 2026,
  "week": 13,
@@ -159,10 +159,10 @@
    "home": "SEA",
    "kickoff": "2026-12-08T01:15:00Z",
    "total": 51.5,
-   "spread": 7.0,
+   "spread": 6.0,
    "implied": {
-    "SEA": 29.25,
-    "DAL": 22.25
+    "SEA": 28.75,
+    "DAL": 22.75
    }
   }
  ],
