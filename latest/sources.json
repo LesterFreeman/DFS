@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T23:32:22Z",
+ "generated_at": "2026-12-08T21:42:35Z",
  "sources": [
   {
    "name": "draftkings_csv",
@@ -22,13 +22,13 @@
    "kind": "salaries",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-07T23:32:22Z",
-   "rows": 683,
+   "fetched_at": "2026-12-08T21:42:35Z",
+   "rows": 725,
    "coverage": null,
    "error": null,
    "stale_hours": null,
    "notes": [
-    "kept this week's slate (Sun-Mon) after kickoff (DraftKings' lobby no longer lists it) (draft group 157399)",
+    "Sunday-Monday slate (Sun-Mon) (draft group 157850)",
     "draftables API refused; used fallback csv_endpoint"
    ]
   },
@@ -38,7 +38,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-07T23:32:22Z",
+   "fetched_at": "2026-12-08T21:42:35Z",
    "rows": 4225,
    "coverage": null,
    "error": null,
@@ -51,7 +51,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-07T23:32:22Z",
+   "fetched_at": "2026-12-08T21:42:35Z",
    "rows": 272,
    "coverage": null,
    "error": null,
@@ -64,9 +64,9 @@
    "kind": "projections",
    "access": "Undocumented public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-07T23:32:22Z",
-   "rows": 376,
-   "coverage": 0.878,
+   "fetched_at": "2026-12-08T21:42:35Z",
+   "rows": 442,
+   "coverage": 0.984,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -77,13 +77,13 @@
    "kind": "projections",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-07T23:32:22Z",
-   "rows": 300,
-   "coverage": 0.865,
+   "fetched_at": "2026-12-08T21:42:35Z",
+   "rows": 328,
+   "coverage": 0.981,
    "error": null,
    "stale_hours": null,
    "notes": [
-    "limit 1000 + sort by owned: 1000 players, 300 week-13 projections",
+    "limit 1000 + sort by owned: 1000 players, 328 week-14 projections",
     "using: limit 1000 + sort by owned"
    ]
   },
@@ -93,9 +93,9 @@
    "kind": "projections",
    "access": "Scraped HTML",
    "status": "ok",
-   "fetched_at": "2026-12-07T23:32:22Z",
-   "rows": 341,
-   "coverage": 0.865,
+   "fetched_at": "2026-12-08T21:42:35Z",
+   "rows": 361,
+   "coverage": 0.994,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -106,8 +106,8 @@
    "kind": "projections",
    "access": "Derived from nflverse lines",
    "status": "ok",
-   "fetched_at": "2026-12-07T23:32:22Z",
-   "rows": 26,
+   "fetched_at": "2026-12-08T21:42:35Z",
+   "rows": 28,
    "coverage": 1.0,
    "error": null,
    "stale_hours": null,
@@ -231,28 +231,13 @@
    "notes": []
   },
   {
-   "name": "fantasypros",
-   "label": "Fantasypros (uploaded)",
-   "kind": "projections",
-   "access": "Uploaded CSV",
-   "status": "ok",
-   "fetched_at": "2026-12-07T23:32:22Z",
-   "rows": 513,
-   "coverage": 0.915,
-   "error": null,
-   "stale_hours": null,
-   "notes": [
-    "using projections/fantasypros_week13_dst.csv (uploaded Sun Dec 06 13:56Z), projections/fantasypros_week13_flex.csv (uploaded Sun Dec 06 13:56Z), projections/fantasypros_week13_qb.csv (uploaded Sun Dec 06 13:56Z)"
-   ]
-  },
-  {
    "name": "sleeper_status",
    "label": "Sleeper injuries",
    "kind": "status",
    "access": "Documented public API (unofficial)",
    "status": "ok",
-   "fetched_at": "2026-12-07T23:32:22Z",
-   "rows": 844,
+   "fetched_at": "2026-12-08T21:42:35Z",
+   "rows": 848,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -264,8 +249,8 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-07T23:32:22Z",
-   "rows": 10347,
+   "fetched_at": "2026-12-08T21:42:35Z",
+   "rows": 10368,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -277,8 +262,8 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-07T23:32:22Z",
-   "rows": 384,
+   "fetched_at": "2026-12-08T21:42:35Z",
+   "rows": 386,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -294,7 +279,8 @@
     "2026 week 9: graded 194 players, consensus MAE 5.11, bias -0.49, 16% below floor",
     "2026 week 10: graded 185 players, consensus MAE 5.65, bias +0.23, 20% below floor",
     "2026 week 11: graded 174 players, consensus MAE 4.78, bias -0.66, 17% below floor",
-    "2026 week 12: graded 165 players, consensus MAE 5.09, bias +0.3, 17% below floor"
+    "2026 week 12: graded 165 players, consensus MAE 5.09, bias +0.3, 17% below floor",
+    "2026 week 13: graded 187 players, consensus MAE 5.41, bias -0.25, 21% below floor"
    ]
   }
  ],
@@ -306,7 +292,7 @@
      "name": "Nicholas Singleton",
      "pos": "RB",
      "team": "TEN",
-     "points": 1.91
+     "points": 1.07
     }
    ],
    "espn": [
@@ -314,7 +300,7 @@
      "name": "Nicholas Singleton",
      "pos": "RB",
      "team": "TEN",
-     "points": 3.44
+     "points": 2.42
     }
    ],
    "cbs": [
@@ -322,132 +308,13 @@
      "name": "Christopher Brooks",
      "pos": "RB",
      "team": "GB",
-     "points": 2.64
-    },
-    {
-     "name": "Nicholas Singleton",
-     "pos": "RB",
-     "team": "TEN",
-     "points": 0.78
+     "points": 2.59
     }
    ],
-   "vegas_dst": [],
-   "fantasypros": [
-    {
-     "name": "Nicholas Singleton",
-     "pos": "RB",
-     "team": "TEN",
-     "points": 2.05
-    },
-    {
-     "name": "Jawhar Jordan",
-     "pos": "RB",
-     "team": "HOU",
-     "points": 0.0
-    }
-   ]
+   "vegas_dst": []
   },
-  "no_projection": [
-   {
-    "name": "Bhayshul Tuten",
-    "pos": "RB",
-    "team": "JAX",
-    "salary": 7300
-   },
-   {
-    "name": "Parker Washington",
-    "pos": "WR",
-    "team": "JAX",
-    "salary": 6900
-   },
-   {
-    "name": "Cam Skattebo",
-    "pos": "RB",
-    "team": "NYG",
-    "salary": 6100
-   },
-   {
-    "name": "Tyler Shough",
-    "pos": "QB",
-    "team": "NO",
-    "salary": 5900
-   },
-   {
-    "name": "Deebo Samuel Sr.",
-    "pos": "WR",
-    "team": "SF",
-    "salary": 5500
-   },
-   {
-    "name": "Jeremiyah Love",
-    "pos": "RB",
-    "team": "ARI",
-    "salary": 5300
-   },
-   {
-    "name": "Deshaun Watson",
-    "pos": "QB",
-    "team": "CLE",
-    "salary": 5200
-   },
-   {
-    "name": "Kenny Gainwell",
-    "pos": "RB",
-    "team": "TB",
-    "salary": 5100
-   },
-   {
-    "name": "Brian Robinson Jr.",
-    "pos": "RB",
-    "team": "ATL",
-    "salary": 5000
-   },
-   {
-    "name": "Antonio Williams",
-    "pos": "WR",
-    "team": "WAS",
-    "salary": 4800
-   },
-   {
-    "name": "J.K. Dobbins",
-    "pos": "RB",
-    "team": "DEN",
-    "salary": 4500
-   },
-   {
-    "name": "Malik Washington",
-    "pos": "WR",
-    "team": "MIA",
-    "salary": 4400
-   },
-   {
-    "name": "Brenton Strange",
-    "pos": "TE",
-    "team": "JAX",
-    "salary": 4200
-   },
-   {
-    "name": "Dallas Goedert",
-    "pos": "TE",
-    "team": "PHI",
-    "salary": 4100
-   },
-   {
-    "name": "Kayshon Boutte",
-    "pos": "WR",
-    "team": "HOU",
-    "salary": 4000
-   },
-   {
-    "name": "Chimere Dike",
-    "pos": "WR",
-    "team": "TEN",
-    "salary": 4000
-   }
-  ],
+  "no_projection": [],
   "calibration": {}
  },
- "notes": [
-  "history: kept the pre-kickoff projections of 629 players whose games have started"
- ]
+ "notes": []
 }
