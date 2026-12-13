@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T09:55:28Z",
+ "generated_at": "2026-12-13T14:43:37Z",
  "sources": [
   {
    "name": "draftkings_csv",
@@ -22,7 +22,7 @@
    "kind": "salaries",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-13T09:55:28Z",
+   "fetched_at": "2026-12-13T14:43:37Z",
    "rows": 733,
    "coverage": null,
    "error": null,
@@ -38,7 +38,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-13T09:55:28Z",
+   "fetched_at": "2026-12-13T14:43:37Z",
    "rows": 4228,
    "coverage": null,
    "error": null,
@@ -51,7 +51,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-13T09:55:28Z",
+   "fetched_at": "2026-12-13T14:43:37Z",
    "rows": 272,
    "coverage": null,
    "error": null,
@@ -64,9 +64,9 @@
    "kind": "projections",
    "access": "Undocumented public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-13T09:55:28Z",
-   "rows": 428,
-   "coverage": 0.989,
+   "fetched_at": "2026-12-13T14:43:37Z",
+   "rows": 437,
+   "coverage": 0.979,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -77,9 +77,9 @@
    "kind": "projections",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-13T09:55:28Z",
+   "fetched_at": "2026-12-13T14:43:37Z",
    "rows": 325,
-   "coverage": 0.981,
+   "coverage": 0.969,
    "error": null,
    "stale_hours": null,
    "notes": [
@@ -93,9 +93,9 @@
    "kind": "projections",
    "access": "Scraped HTML",
    "status": "ok",
-   "fetched_at": "2026-12-13T09:55:28Z",
-   "rows": 361,
-   "coverage": 0.994,
+   "fetched_at": "2026-12-13T14:43:37Z",
+   "rows": 362,
+   "coverage": 0.975,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -106,7 +106,7 @@
    "kind": "projections",
    "access": "Derived from nflverse lines",
    "status": "ok",
-   "fetched_at": "2026-12-13T09:55:28Z",
+   "fetched_at": "2026-12-13T14:43:37Z",
    "rows": 28,
    "coverage": 1.0,
    "error": null,
@@ -231,6 +231,21 @@
    "notes": []
   },
   {
+   "name": "fantasypros",
+   "label": "Fantasypros (uploaded)",
+   "kind": "projections",
+   "access": "Uploaded CSV",
+   "status": "ok",
+   "fetched_at": "2026-12-13T14:43:37Z",
+   "rows": 567,
+   "coverage": 1.0,
+   "error": null,
+   "stale_hours": null,
+   "notes": [
+    "using projections/fantasypros_week14_dst.csv (uploaded Sun Dec 13 14:42Z), projections/fantasypros_week14_flex.csv (uploaded Sun Dec 13 14:42Z), projections/fantasypros_week14_qb.csv (uploaded Sun Dec 13 14:42Z)"
+   ]
+  },
+  {
    "name": "sleeper_status",
    "label": "Sleeper injuries",
    "kind": "status",
@@ -242,7 +257,7 @@
    "error": null,
    "stale_hours": null,
    "notes": [
-    "reused download from 8.2h ago (refreshed every 20h)"
+    "reused download from 13.0h ago (refreshed every 20h)"
    ]
   },
   {
@@ -251,7 +266,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-13T09:55:28Z",
+   "fetched_at": "2026-12-13T14:43:37Z",
    "rows": 10389,
    "coverage": null,
    "error": null,
@@ -264,7 +279,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-13T09:55:28Z",
+   "fetched_at": "2026-12-13T14:43:37Z",
    "rows": 388,
    "coverage": null,
    "error": null,
@@ -310,10 +325,36 @@
      "name": "Christopher Brooks",
      "pos": "RB",
      "team": "GB",
-     "points": 2.6
+     "points": 2.59
+    },
+    {
+     "name": "Nicholas Singleton",
+     "pos": "RB",
+     "team": "TEN",
+     "points": 0.78
     }
    ],
-   "vegas_dst": []
+   "vegas_dst": [],
+   "fantasypros": [
+    {
+     "name": "Nicholas Singleton",
+     "pos": "RB",
+     "team": "TEN",
+     "points": 1.65
+    },
+    {
+     "name": "LaJohntay Wester",
+     "pos": "WR",
+     "team": "NYG",
+     "points": 0.0
+    },
+    {
+     "name": "Ihmir Smith-Marsette",
+     "pos": "WR",
+     "team": "BAL",
+     "points": 0.0
+    }
+   ]
   },
   "no_projection": [],
   "calibration": {}
