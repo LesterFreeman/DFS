@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-13T14:43:37Z",
+ "generated_at": "2026-12-13T17:24:58Z",
  "sample": false,
  "season": 2026,
  "week": 14,
@@ -86,11 +86,11 @@
    "away": "NO",
    "home": "CAR",
    "kickoff": "2026-12-13T18:00:00Z",
-   "total": 44.5,
+   "total": 45.5,
    "spread": 5.5,
    "implied": {
-    "CAR": 25.0,
-    "NO": 19.5
+    "CAR": 25.5,
+    "NO": 20.0
    }
   },
   {
