@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-12T12:13:06Z",
+ "generated_at": "2026-12-13T01:46:22Z",
  "sample": false,
  "season": 2026,
  "week": 14,
@@ -27,10 +27,10 @@
    "home": "MIA",
    "kickoff": "2026-12-13T18:00:00Z",
    "total": 40.5,
-   "spread": -15.5,
+   "spread": -17.5,
    "implied": {
-    "MIA": 12.5,
-    "CHI": 28.0
+    "MIA": 11.5,
+    "CHI": 29.0
    }
   },
   {
@@ -111,10 +111,10 @@
    "home": "DET",
    "kickoff": "2026-12-13T18:00:00Z",
    "total": 53.5,
-   "spread": 10.0,
+   "spread": 9.5,
    "implied": {
-    "DET": 31.75,
-    "TEN": 21.75
+    "DET": 31.5,
+    "TEN": 22.0
    }
   },
   {
@@ -170,11 +170,11 @@
    "away": "PIT",
    "home": "JAX",
    "kickoff": "2026-12-15T01:15:00Z",
-   "total": 38.5,
+   "total": 37.5,
    "spread": 6.5,
    "implied": {
-    "JAX": 22.5,
-    "PIT": 16.0
+    "JAX": 22.0,
+    "PIT": 15.5
    }
   }
  ],
