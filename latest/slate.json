@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T01:32:10Z",
+ "generated_at": "2026-12-14T05:51:31Z",
  "sample": false,
  "season": 2026,
  "week": 14,
@@ -171,10 +171,10 @@
    "home": "JAX",
    "kickoff": "2026-12-15T01:15:00Z",
    "total": 37.5,
-   "spread": 6.5,
+   "spread": 6.0,
    "implied": {
-    "JAX": 22.0,
-    "PIT": 15.5
+    "JAX": 21.75,
+    "PIT": 15.75
    }
   }
  ],
