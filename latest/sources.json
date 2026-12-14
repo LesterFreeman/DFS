@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T17:24:58Z",
+ "generated_at": "2026-12-14T01:32:10Z",
  "sources": [
   {
    "name": "draftkings_csv",
@@ -22,13 +22,13 @@
    "kind": "salaries",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-13T17:24:58Z",
+   "fetched_at": "2026-12-14T01:32:10Z",
    "rows": 733,
    "coverage": null,
    "error": null,
    "stale_hours": null,
    "notes": [
-    "Sunday-Monday slate (Sun-Mon) (draft group 157850)",
+    "kept this week's slate (Sun-Mon) after kickoff (DraftKings' lobby no longer lists it) (draft group 157850)",
     "draftables API refused; used fallback csv_endpoint"
    ]
   },
@@ -38,7 +38,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-13T17:24:58Z",
+   "fetched_at": "2026-12-14T01:32:10Z",
    "rows": 4228,
    "coverage": null,
    "error": null,
@@ -51,7 +51,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-13T17:24:58Z",
+   "fetched_at": "2026-12-14T01:32:10Z",
    "rows": 272,
    "coverage": null,
    "error": null,
@@ -64,9 +64,9 @@
    "kind": "projections",
    "access": "Undocumented public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-13T17:24:58Z",
-   "rows": 424,
-   "coverage": 0.995,
+   "fetched_at": "2026-12-14T01:32:10Z",
+   "rows": 414,
+   "coverage": 0.914,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -77,13 +77,13 @@
    "kind": "projections",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-13T17:24:58Z",
-   "rows": 325,
-   "coverage": 0.987,
+   "fetched_at": "2026-12-14T01:32:10Z",
+   "rows": 324,
+   "coverage": 0.894,
    "error": null,
    "stale_hours": null,
    "notes": [
-    "limit 1000 + sort by owned: 1000 players, 325 week-14 projections",
+    "limit 1000 + sort by owned: 1000 players, 324 week-14 projections",
     "using: limit 1000 + sort by owned"
    ]
   },
@@ -93,9 +93,9 @@
    "kind": "projections",
    "access": "Scraped HTML",
    "status": "ok",
-   "fetched_at": "2026-12-13T17:24:58Z",
-   "rows": 360,
-   "coverage": 0.994,
+   "fetched_at": "2026-12-14T01:32:10Z",
+   "rows": 359,
+   "coverage": 0.9,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -106,7 +106,7 @@
    "kind": "projections",
    "access": "Derived from nflverse lines",
    "status": "ok",
-   "fetched_at": "2026-12-13T17:24:58Z",
+   "fetched_at": "2026-12-14T01:32:10Z",
    "rows": 28,
    "coverage": 1.0,
    "error": null,
@@ -236,9 +236,9 @@
    "kind": "projections",
    "access": "Uploaded CSV",
    "status": "ok",
-   "fetched_at": "2026-12-13T17:24:58Z",
+   "fetched_at": "2026-12-14T01:32:10Z",
    "rows": 567,
-   "coverage": 1.0,
+   "coverage": 0.99,
    "error": null,
    "stale_hours": null,
    "notes": [
@@ -251,14 +251,12 @@
    "kind": "status",
    "access": "Documented public API (unofficial)",
    "status": "ok",
-   "fetched_at": "2026-12-13T01:46:22Z",
-   "rows": 850,
+   "fetched_at": "2026-12-14T01:32:10Z",
+   "rows": 848,
    "coverage": null,
    "error": null,
    "stale_hours": null,
-   "notes": [
-    "reused download from 15.6h ago (refreshed every 20h)"
-   ]
+   "notes": []
   },
   {
    "name": "nflverse_stats",
@@ -266,8 +264,8 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-13T17:24:58Z",
-   "rows": 10389,
+   "fetched_at": "2026-12-14T01:32:10Z",
+   "rows": 10666,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -279,8 +277,8 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-13T17:24:58Z",
-   "rows": 388,
+   "fetched_at": "2026-12-14T01:32:10Z",
+   "rows": 412,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -356,8 +354,23 @@
     }
    ]
   },
-  "no_projection": [],
+  "no_projection": [
+   {
+    "name": "David Montgomery",
+    "pos": "RB",
+    "team": "HOU",
+    "salary": 5600
+   },
+   {
+    "name": "Quinshon Judkins",
+    "pos": "RB",
+    "team": "CLE",
+    "salary": 5200
+   }
+  ],
   "calibration": {}
  },
- "notes": []
+ "notes": [
+  "history: kept the pre-kickoff projections of 683 players whose games have started"
+ ]
 }

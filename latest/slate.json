@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-13T17:24:58Z",
+ "generated_at": "2026-12-14T01:32:10Z",
  "sample": false,
  "season": 2026,
  "week": 14,
  "week_source": "schedule",
- "slate_date": "2026-12-13",
+ "slate_date": "2026-12-14",
  "draft_group_id": 157850,
  "slate_label": "(Sun-Mon)",
  "games": [
@@ -15,10 +15,10 @@
    "home": "CLE",
    "kickoff": "2026-12-13T18:00:00Z",
    "total": 37.5,
-   "spread": 3.0,
+   "spread": 3.5,
    "implied": {
-    "CLE": 20.25,
-    "ATL": 17.25
+    "CLE": 20.5,
+    "ATL": 17.0
    }
   },
   {
@@ -50,11 +50,11 @@
    "away": "HOU",
    "home": "WAS",
    "kickoff": "2026-12-13T18:00:00Z",
-   "total": 45.5,
+   "total": 44.5,
    "spread": -3.0,
    "implied": {
-    "WAS": 21.25,
-    "HOU": 24.25
+    "WAS": 20.75,
+    "HOU": 23.75
    }
   },
   {
@@ -87,10 +87,10 @@
    "home": "CAR",
    "kickoff": "2026-12-13T18:00:00Z",
    "total": 45.5,
-   "spread": 5.5,
+   "spread": 6.0,
    "implied": {
-    "CAR": 25.5,
-    "NO": 20.0
+    "CAR": 25.75,
+    "NO": 19.75
    }
   },
   {
@@ -135,10 +135,10 @@
    "home": "SF",
    "kickoff": "2026-12-13T21:25:00Z",
    "total": 46.5,
-   "spread": 5.5,
+   "spread": 4.5,
    "implied": {
-    "SF": 26.0,
-    "LAR": 20.5
+    "SF": 25.5,
+    "LAR": 21.0
    }
   },
   {
