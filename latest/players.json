@@ -63545,11 +63545,11 @@
   "status_conflict": false,
   "projections": {
    "sleeper": 0.08,
+   "cbs": 0.03,
    "fantasypros": 0.02
   },
-  "n_sources": 2,
+  "n_sources": 3,
   "missing_sources": [
-   "cbs",
    "espn"
   ],
   "proj": 0.05,
@@ -63561,6 +63561,7 @@
   "opp_total": 21.75,
   "match": {
    "sleeper": "name",
+   "cbs": "name_team",
    "fantasypros": "name_team"
   },
   "gsis_id": "00-0041398",
