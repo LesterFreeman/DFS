@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T08:45:05Z",
+ "generated_at": "2026-12-15T07:17:11Z",
  "sources": [
   {
    "name": "draftkings_csv",
@@ -22,7 +22,7 @@
    "kind": "salaries",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-14T08:45:05Z",
+   "fetched_at": "2026-12-15T07:17:11Z",
    "rows": 733,
    "coverage": null,
    "error": null,
@@ -38,7 +38,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-14T08:45:05Z",
+   "fetched_at": "2026-12-15T07:17:11Z",
    "rows": 4228,
    "coverage": null,
    "error": null,
@@ -51,7 +51,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-14T08:45:05Z",
+   "fetched_at": "2026-12-15T07:17:11Z",
    "rows": 272,
    "coverage": null,
    "error": null,
@@ -64,9 +64,9 @@
    "kind": "projections",
    "access": "Undocumented public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-14T08:45:05Z",
-   "rows": 414,
-   "coverage": 0.914,
+   "fetched_at": "2026-12-15T07:17:11Z",
+   "rows": 477,
+   "coverage": 0.96,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -77,13 +77,13 @@
    "kind": "projections",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-14T08:45:05Z",
-   "rows": 324,
-   "coverage": 0.894,
+   "fetched_at": "2026-12-15T07:17:11Z",
+   "rows": 347,
+   "coverage": 0.936,
    "error": null,
    "stale_hours": null,
    "notes": [
-    "limit 1000 + sort by owned: 1000 players, 324 week-14 projections",
+    "limit 1000 + sort by owned: 1000 players, 347 week-15 projections",
     "using: limit 1000 + sort by owned"
    ]
   },
@@ -93,9 +93,9 @@
    "kind": "projections",
    "access": "Scraped HTML",
    "status": "ok",
-   "fetched_at": "2026-12-14T08:45:05Z",
-   "rows": 358,
-   "coverage": 0.9,
+   "fetched_at": "2026-12-15T07:17:11Z",
+   "rows": 364,
+   "coverage": 0.947,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -106,9 +106,9 @@
    "kind": "projections",
    "access": "Derived from nflverse lines",
    "status": "ok",
-   "fetched_at": "2026-12-14T08:45:05Z",
+   "fetched_at": "2026-12-15T07:17:11Z",
    "rows": 28,
-   "coverage": 1.0,
+   "coverage": 0.929,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -231,34 +231,17 @@
    "notes": []
   },
   {
-   "name": "fantasypros",
-   "label": "Fantasypros (uploaded)",
-   "kind": "projections",
-   "access": "Uploaded CSV",
-   "status": "ok",
-   "fetched_at": "2026-12-14T08:45:05Z",
-   "rows": 567,
-   "coverage": 0.99,
-   "error": null,
-   "stale_hours": null,
-   "notes": [
-    "using projections/fantasypros_week14_dst.csv (uploaded Sun Dec 13 14:42Z), projections/fantasypros_week14_flex.csv (uploaded Sun Dec 13 14:42Z), projections/fantasypros_week14_qb.csv (uploaded Sun Dec 13 14:42Z)"
-   ]
-  },
-  {
    "name": "sleeper_status",
    "label": "Sleeper injuries",
    "kind": "status",
    "access": "Documented public API (unofficial)",
    "status": "ok",
-   "fetched_at": "2026-12-14T01:32:10Z",
-   "rows": 848,
+   "fetched_at": "2026-12-15T07:17:11Z",
+   "rows": 850,
    "coverage": null,
    "error": null,
    "stale_hours": null,
-   "notes": [
-    "reused download from 7.2h ago (refreshed every 20h)"
-   ]
+   "notes": []
   },
   {
    "name": "nflverse_stats",
@@ -266,8 +249,8 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-14T08:45:05Z",
-   "rows": 10690,
+   "fetched_at": "2026-12-15T07:17:11Z",
+   "rows": 10712,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -279,8 +262,8 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-14T08:45:05Z",
-   "rows": 414,
+   "fetched_at": "2026-12-15T07:17:11Z",
+   "rows": 416,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -297,7 +280,8 @@
     "2026 week 10: graded 185 players, consensus MAE 5.65, bias +0.23, 20% below floor",
     "2026 week 11: graded 174 players, consensus MAE 4.78, bias -0.66, 17% below floor",
     "2026 week 12: graded 165 players, consensus MAE 5.09, bias +0.3, 17% below floor",
-    "2026 week 13: graded 187 players, consensus MAE 5.41, bias -0.25, 21% below floor"
+    "2026 week 13: graded 187 players, consensus MAE 5.41, bias -0.25, 21% below floor",
+    "2026 week 14: graded 210 players, consensus MAE 5.61, bias +0.81, 16% below floor"
    ]
   }
  ],
@@ -309,7 +293,7 @@
      "name": "Nicholas Singleton",
      "pos": "RB",
      "team": "TEN",
-     "points": 0.99
+     "points": 2.05
     }
    ],
    "espn": [
@@ -317,7 +301,7 @@
      "name": "Nicholas Singleton",
      "pos": "RB",
      "team": "TEN",
-     "points": 2.42
+     "points": 2.9
     }
    ],
    "cbs": [
@@ -325,38 +309,30 @@
      "name": "Christopher Brooks",
      "pos": "RB",
      "team": "GB",
-     "points": 2.59
+     "points": 3.2
+    },
+    {
+     "name": "Greg Desrosiers Jr.",
+     "pos": "RB",
+     "team": "LAC",
+     "points": 1.76
     },
     {
      "name": "Nicholas Singleton",
      "pos": "RB",
      "team": "TEN",
-     "points": 0.78
+     "points": 1.47
     }
    ],
-   "vegas_dst": [],
-   "fantasypros": [
-    {
-     "name": "Nicholas Singleton",
-     "pos": "RB",
-     "team": "TEN",
-     "points": 1.65
-    },
-    {
-     "name": "LaJohntay Wester",
-     "pos": "WR",
-     "team": "NYG",
-     "points": 0.0
-    },
-    {
-     "name": "Ihmir Smith-Marsette",
-     "pos": "WR",
-     "team": "BAL",
-     "points": 0.0
-    }
-   ]
+   "vegas_dst": []
   },
   "no_projection": [
+   {
+    "name": "Tyler Shough",
+    "pos": "QB",
+    "team": "NO",
+    "salary": 5600
+   },
    {
     "name": "David Montgomery",
     "pos": "RB",
@@ -364,15 +340,19 @@
     "salary": 5600
    },
    {
-    "name": "Quinshon Judkins",
-    "pos": "RB",
-    "team": "CLE",
-    "salary": 5200
+    "name": "Antonio Williams",
+    "pos": "WR",
+    "team": "WAS",
+    "salary": 4800
+   },
+   {
+    "name": "Tucker Kraft",
+    "pos": "TE",
+    "team": "GB",
+    "salary": 4400
    }
   ],
   "calibration": {}
  },
- "notes": [
-  "history: kept the pre-kickoff projections of 683 players whose games have started"
- ]
+ "notes": []
 }
