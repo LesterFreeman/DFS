@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T07:17:11Z",
+ "generated_at": "2026-12-16T04:38:17Z",
  "sources": [
   {
    "name": "draftkings_csv",
@@ -21,16 +21,13 @@
    "label": "DraftKings salaries",
    "kind": "salaries",
    "access": "Unofficial public endpoint",
-   "status": "ok",
+   "status": "stale",
    "fetched_at": "2026-12-15T07:17:11Z",
    "rows": 733,
    "coverage": null,
-   "error": null,
-   "stale_hours": null,
-   "notes": [
-    "kept this week's slate (Sun-Mon) after kickoff (DraftKings' lobby no longer lists it) (draft group 157850)",
-    "draftables API refused; used fallback csv_endpoint"
-   ]
+   "error": "HTTPError: 403 Forbidden: '<HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1> You don\\'t have permission to access \"http&#58;&#47;&#47;www&#46;draftkings&#46;co'",
+   "stale_hours": 21.4,
+   "notes": []
   },
   {
    "name": "nflverse_ids",
@@ -38,7 +35,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-15T07:17:11Z",
+   "fetched_at": "2026-12-16T04:38:17Z",
    "rows": 4228,
    "coverage": null,
    "error": null,
@@ -51,7 +48,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-15T07:17:11Z",
+   "fetched_at": "2026-12-16T04:38:17Z",
    "rows": 272,
    "coverage": null,
    "error": null,
@@ -64,9 +61,9 @@
    "kind": "projections",
    "access": "Undocumented public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-15T07:17:11Z",
-   "rows": 477,
-   "coverage": 0.96,
+   "fetched_at": "2026-12-16T04:38:17Z",
+   "rows": 468,
+   "coverage": 0.965,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -77,13 +74,13 @@
    "kind": "projections",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-15T07:17:11Z",
-   "rows": 347,
-   "coverage": 0.936,
+   "fetched_at": "2026-12-16T04:38:17Z",
+   "rows": 344,
+   "coverage": 0.93,
    "error": null,
    "stale_hours": null,
    "notes": [
-    "limit 1000 + sort by owned: 1000 players, 347 week-15 projections",
+    "limit 1000 + sort by owned: 1000 players, 344 week-15 projections",
     "using: limit 1000 + sort by owned"
    ]
   },
@@ -93,9 +90,9 @@
    "kind": "projections",
    "access": "Scraped HTML",
    "status": "ok",
-   "fetched_at": "2026-12-15T07:17:11Z",
+   "fetched_at": "2026-12-16T04:38:17Z",
    "rows": 364,
-   "coverage": 0.947,
+   "coverage": 0.936,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -106,7 +103,7 @@
    "kind": "projections",
    "access": "Derived from nflverse lines",
    "status": "ok",
-   "fetched_at": "2026-12-15T07:17:11Z",
+   "fetched_at": "2026-12-16T04:38:17Z",
    "rows": 28,
    "coverage": 0.929,
    "error": null,
@@ -236,8 +233,8 @@
    "kind": "status",
    "access": "Documented public API (unofficial)",
    "status": "ok",
-   "fetched_at": "2026-12-15T07:17:11Z",
-   "rows": 850,
+   "fetched_at": "2026-12-16T04:38:17Z",
+   "rows": 854,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -249,7 +246,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-15T07:17:11Z",
+   "fetched_at": "2026-12-16T04:38:17Z",
    "rows": 10712,
    "coverage": null,
    "error": null,
@@ -262,7 +259,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-15T07:17:11Z",
+   "fetched_at": "2026-12-16T04:38:17Z",
    "rows": 416,
    "coverage": null,
    "error": null,
@@ -285,7 +282,9 @@
    ]
   }
  ],
- "failed": [],
+ "failed": [
+  "draftkings"
+ ],
  "match_report": {
   "unmatched": {
    "sleeper": [
@@ -293,7 +292,7 @@
      "name": "Nicholas Singleton",
      "pos": "RB",
      "team": "TEN",
-     "points": 2.05
+     "points": 2.17
     }
    ],
    "espn": [
@@ -301,7 +300,7 @@
      "name": "Nicholas Singleton",
      "pos": "RB",
      "team": "TEN",
-     "points": 2.9
+     "points": 2.87
     }
    ],
    "cbs": [
@@ -309,19 +308,19 @@
      "name": "Christopher Brooks",
      "pos": "RB",
      "team": "GB",
-     "points": 3.2
+     "points": 3.12
     },
     {
      "name": "Greg Desrosiers Jr.",
      "pos": "RB",
      "team": "LAC",
-     "points": 1.76
+     "points": 1.95
     },
     {
      "name": "Nicholas Singleton",
      "pos": "RB",
      "team": "TEN",
-     "points": 1.47
+     "points": 1.44
     }
    ],
    "vegas_dst": []
@@ -340,10 +339,10 @@
     "salary": 5600
    },
    {
-    "name": "Antonio Williams",
-    "pos": "WR",
-    "team": "WAS",
-    "salary": 4800
+    "name": "Colston Loveland",
+    "pos": "TE",
+    "team": "CHI",
+    "salary": 5000
    },
    {
     "name": "Tucker Kraft",
@@ -354,5 +353,7 @@
   ],
   "calibration": {}
  },
- "notes": []
+ "notes": [
+  "history: week 15 snapshot belongs to draft group 157850, which has started; not overwritten with draft group None"
+ ]
 }
