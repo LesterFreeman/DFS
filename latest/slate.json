@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T04:38:17Z",
+ "generated_at": "2026-12-16T19:45:48Z",
  "sample": false,
  "season": 2026,
  "week": 15,
  "week_source": "sleeper_state",
- "slate_date": "2026-12-15",
+ "slate_date": "2026-12-16",
  "draft_group_id": null,
  "slate_label": "Uploaded CSV",
  "games": [],

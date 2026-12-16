@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T04:38:17Z",
+ "generated_at": "2026-12-16T19:45:48Z",
  "sources": [
   {
    "name": "draftkings_csv",
@@ -26,7 +26,7 @@
    "rows": 733,
    "coverage": null,
    "error": "HTTPError: 403 Forbidden: '<HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1> You don\\'t have permission to access \"http&#58;&#47;&#47;www&#46;draftkings&#46;co'",
-   "stale_hours": 21.4,
+   "stale_hours": 36.5,
    "notes": []
   },
   {
@@ -35,7 +35,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-16T04:38:17Z",
+   "fetched_at": "2026-12-16T19:45:48Z",
    "rows": 4228,
    "coverage": null,
    "error": null,
@@ -48,7 +48,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-16T04:38:17Z",
+   "fetched_at": "2026-12-16T19:45:48Z",
    "rows": 272,
    "coverage": null,
    "error": null,
@@ -61,9 +61,9 @@
    "kind": "projections",
    "access": "Undocumented public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-16T04:38:17Z",
-   "rows": 468,
-   "coverage": 0.965,
+   "fetched_at": "2026-12-16T19:45:48Z",
+   "rows": 467,
+   "coverage": 0.96,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -74,13 +74,13 @@
    "kind": "projections",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-16T04:38:17Z",
-   "rows": 344,
-   "coverage": 0.93,
+   "fetched_at": "2026-12-16T19:45:48Z",
+   "rows": 345,
+   "coverage": 0.924,
    "error": null,
    "stale_hours": null,
    "notes": [
-    "limit 1000 + sort by owned: 1000 players, 344 week-15 projections",
+    "limit 1000 + sort by owned: 1000 players, 345 week-15 projections",
     "using: limit 1000 + sort by owned"
    ]
   },
@@ -90,8 +90,8 @@
    "kind": "projections",
    "access": "Scraped HTML",
    "status": "ok",
-   "fetched_at": "2026-12-16T04:38:17Z",
-   "rows": 364,
+   "fetched_at": "2026-12-16T19:45:48Z",
+   "rows": 365,
    "coverage": 0.936,
    "error": null,
    "stale_hours": null,
@@ -103,7 +103,7 @@
    "kind": "projections",
    "access": "Derived from nflverse lines",
    "status": "ok",
-   "fetched_at": "2026-12-16T04:38:17Z",
+   "fetched_at": "2026-12-16T19:45:48Z",
    "rows": 28,
    "coverage": 0.929,
    "error": null,
@@ -238,7 +238,9 @@
    "coverage": null,
    "error": null,
    "stale_hours": null,
-   "notes": []
+   "notes": [
+    "reused download from 15.1h ago (refreshed every 20h)"
+   ]
   },
   {
    "name": "nflverse_stats",
@@ -246,7 +248,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-16T04:38:17Z",
+   "fetched_at": "2026-12-16T19:45:48Z",
    "rows": 10712,
    "coverage": null,
    "error": null,
@@ -259,7 +261,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-16T04:38:17Z",
+   "fetched_at": "2026-12-16T19:45:48Z",
    "rows": 416,
    "coverage": null,
    "error": null,
@@ -292,7 +294,7 @@
      "name": "Nicholas Singleton",
      "pos": "RB",
      "team": "TEN",
-     "points": 2.17
+     "points": 2.11
     }
    ],
    "espn": [
@@ -308,7 +310,7 @@
      "name": "Christopher Brooks",
      "pos": "RB",
      "team": "GB",
-     "points": 3.12
+     "points": 3.13
     },
     {
      "name": "Greg Desrosiers Jr.",
