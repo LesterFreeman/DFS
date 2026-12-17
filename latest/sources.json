@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T19:45:48Z",
+ "generated_at": "2026-12-17T16:14:51Z",
  "sources": [
   {
    "name": "draftkings_csv",
@@ -26,7 +26,7 @@
    "rows": 733,
    "coverage": null,
    "error": "HTTPError: 403 Forbidden: '<HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1> You don\\'t have permission to access \"http&#58;&#47;&#47;www&#46;draftkings&#46;co'",
-   "stale_hours": 36.5,
+   "stale_hours": 57.0,
    "notes": []
   },
   {
@@ -35,7 +35,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-16T19:45:48Z",
+   "fetched_at": "2026-12-17T16:14:51Z",
    "rows": 4228,
    "coverage": null,
    "error": null,
@@ -48,7 +48,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-16T19:45:48Z",
+   "fetched_at": "2026-12-17T16:14:51Z",
    "rows": 272,
    "coverage": null,
    "error": null,
@@ -61,8 +61,8 @@
    "kind": "projections",
    "access": "Undocumented public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-16T19:45:48Z",
-   "rows": 467,
+   "fetched_at": "2026-12-17T16:14:51Z",
+   "rows": 466,
    "coverage": 0.96,
    "error": null,
    "stale_hours": null,
@@ -74,9 +74,9 @@
    "kind": "projections",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-16T19:45:48Z",
+   "fetched_at": "2026-12-17T16:14:51Z",
    "rows": 345,
-   "coverage": 0.924,
+   "coverage": 0.918,
    "error": null,
    "stale_hours": null,
    "notes": [
@@ -90,9 +90,9 @@
    "kind": "projections",
    "access": "Scraped HTML",
    "status": "ok",
-   "fetched_at": "2026-12-16T19:45:48Z",
+   "fetched_at": "2026-12-17T16:14:51Z",
    "rows": 365,
-   "coverage": 0.936,
+   "coverage": 0.924,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -103,7 +103,7 @@
    "kind": "projections",
    "access": "Derived from nflverse lines",
    "status": "ok",
-   "fetched_at": "2026-12-16T19:45:48Z",
+   "fetched_at": "2026-12-17T16:14:51Z",
    "rows": 28,
    "coverage": 0.929,
    "error": null,
@@ -233,14 +233,12 @@
    "kind": "status",
    "access": "Documented public API (unofficial)",
    "status": "ok",
-   "fetched_at": "2026-12-16T04:38:17Z",
+   "fetched_at": "2026-12-17T16:14:51Z",
    "rows": 854,
    "coverage": null,
    "error": null,
    "stale_hours": null,
-   "notes": [
-    "reused download from 15.1h ago (refreshed every 20h)"
-   ]
+   "notes": []
   },
   {
    "name": "nflverse_stats",
@@ -248,7 +246,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-16T19:45:48Z",
+   "fetched_at": "2026-12-17T16:14:51Z",
    "rows": 10712,
    "coverage": null,
    "error": null,
@@ -261,7 +259,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-16T19:45:48Z",
+   "fetched_at": "2026-12-17T16:14:51Z",
    "rows": 416,
    "coverage": null,
    "error": null,
@@ -294,7 +292,7 @@
      "name": "Nicholas Singleton",
      "pos": "RB",
      "team": "TEN",
-     "points": 2.11
+     "points": 2.15
     }
    ],
    "espn": [
@@ -310,7 +308,13 @@
      "name": "Christopher Brooks",
      "pos": "RB",
      "team": "GB",
-     "points": 3.13
+     "points": 3.11
+    },
+    {
+     "name": "Tanner Arkin",
+     "pos": "TE",
+     "team": "GB",
+     "points": 2.12
     },
     {
      "name": "Greg Desrosiers Jr.",
@@ -329,6 +333,18 @@
   },
   "no_projection": [
    {
+    "name": "Bucky Irving",
+    "pos": "RB",
+    "team": "TB",
+    "salary": 7900
+   },
+   {
+    "name": "Davante Adams",
+    "pos": "WR",
+    "team": "LAR",
+    "salary": 6800
+   },
+   {
     "name": "Tyler Shough",
     "pos": "QB",
     "team": "NO",
@@ -345,6 +361,12 @@
     "pos": "TE",
     "team": "CHI",
     "salary": 5000
+   },
+   {
+    "name": "Kimani Vidal",
+    "pos": "RB",
+    "team": "LAC",
+    "salary": 4800
    },
    {
     "name": "Tucker Kraft",
