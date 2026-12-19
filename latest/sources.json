@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:02:11Z",
+ "generated_at": "2026-12-19T01:56:16Z",
  "sources": [
   {
    "name": "draftkings_csv",
@@ -21,20 +21,315 @@
    "label": "DraftKings salaries",
    "kind": "salaries",
    "access": "Unofficial public endpoint",
-   "status": "failed",
+   "status": "ok",
+   "fetched_at": "2026-12-19T01:56:16Z",
+   "rows": 689,
+   "coverage": null,
+   "error": null,
+   "stale_hours": null,
+   "notes": [
+    "Sunday-Monday slate (Sun-Mon) (draft group 158281)",
+    "draftables API refused; used fallback csv_endpoint"
+   ]
+  },
+  {
+   "name": "nflverse_ids",
+   "label": "Player ID crosswalk",
+   "kind": "reference",
+   "access": "Open data (GitHub)",
+   "status": "ok",
+   "fetched_at": "2026-12-19T01:56:16Z",
+   "rows": 4228,
+   "coverage": null,
+   "error": null,
+   "stale_hours": null,
+   "notes": []
+  },
+  {
+   "name": "nflverse_schedule",
+   "label": "Schedule & Vegas lines",
+   "kind": "reference",
+   "access": "Open data (GitHub)",
+   "status": "ok",
+   "fetched_at": "2026-12-19T01:56:16Z",
+   "rows": 272,
+   "coverage": null,
+   "error": null,
+   "stale_hours": null,
+   "notes": []
+  },
+  {
+   "name": "sleeper",
+   "label": "Sleeper projections",
+   "kind": "projections",
+   "access": "Undocumented public endpoint",
+   "status": "ok",
+   "fetched_at": "2026-12-19T01:56:16Z",
+   "rows": 451,
+   "coverage": 0.982,
+   "error": null,
+   "stale_hours": null,
+   "notes": []
+  },
+  {
+   "name": "espn",
+   "label": "ESPN projections",
+   "kind": "projections",
+   "access": "Unofficial public endpoint",
+   "status": "ok",
+   "fetched_at": "2026-12-19T01:56:16Z",
+   "rows": 341,
+   "coverage": 0.951,
+   "error": null,
+   "stale_hours": null,
+   "notes": [
+    "limit 1000 + sort by owned: 1000 players, 341 week-15 projections",
+    "using: limit 1000 + sort by owned"
+   ]
+  },
+  {
+   "name": "cbs",
+   "label": "CBS projections",
+   "kind": "projections",
+   "access": "Scraped HTML",
+   "status": "ok",
+   "fetched_at": "2026-12-19T01:56:16Z",
+   "rows": 364,
+   "coverage": 0.986,
+   "error": null,
+   "stale_hours": null,
+   "notes": []
+  },
+  {
+   "name": "vegas_dst",
+   "label": "Vegas DST model",
+   "kind": "projections",
+   "access": "Derived from nflverse lines",
+   "status": "ok",
+   "fetched_at": "2026-12-19T01:56:16Z",
+   "rows": 26,
+   "coverage": 1.0,
+   "error": null,
+   "stale_hours": null,
+   "notes": []
+  },
+  {
+   "name": "draftsharks",
+   "label": "DraftSharks projections",
+   "kind": "projections",
+   "access": "Scraped (auto-discovered)",
+   "status": "disabled",
    "fetched_at": null,
    "rows": 0,
    "coverage": null,
-   "error": "HTTPError: 403 Forbidden: '<HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1> You don\\'t have permission to access \"http&#58;&#47;&#47;www&#46;draftkings&#46;co'",
+   "error": null,
+   "stale_hours": null,
+   "notes": []
+  },
+  {
+   "name": "rotoballer",
+   "label": "RotoBaller projections",
+   "kind": "projections",
+   "access": "Scraped (auto-discovered)",
+   "status": "disabled",
+   "fetched_at": null,
+   "rows": 0,
+   "coverage": null,
+   "error": null,
+   "stale_hours": null,
+   "notes": []
+  },
+  {
+   "name": "fantasyknockout",
+   "label": "Fantasy Knockout projections",
+   "kind": "projections",
+   "access": "Scraped (auto-discovered)",
+   "status": "disabled",
+   "fetched_at": null,
+   "rows": 0,
+   "coverage": null,
+   "error": null,
+   "stale_hours": null,
+   "notes": []
+  },
+  {
+   "name": "yahoo",
+   "label": "Yahoo projections",
+   "kind": "projections",
+   "access": "Scraped (auto-discovered)",
+   "status": "disabled",
+   "fetched_at": null,
+   "rows": 0,
+   "coverage": null,
+   "error": null,
+   "stale_hours": null,
+   "notes": []
+  },
+  {
+   "name": "pff",
+   "label": "PFF projections",
+   "kind": "projections",
+   "access": "Scraped (auto-discovered)",
+   "status": "disabled",
+   "fetched_at": null,
+   "rows": 0,
+   "coverage": null,
+   "error": null,
+   "stale_hours": null,
+   "notes": []
+  },
+  {
+   "name": "bettingpros",
+   "label": "BettingPros projections",
+   "kind": "projections",
+   "access": "Scraped (auto-discovered)",
+   "status": "disabled",
+   "fetched_at": null,
+   "rows": 0,
+   "coverage": null,
+   "error": null,
+   "stale_hours": null,
+   "notes": []
+  },
+  {
+   "name": "fantasypoints",
+   "label": "Fantasy Points projections",
+   "kind": "projections",
+   "access": "Scraped (auto-discovered)",
+   "status": "disabled",
+   "fetched_at": null,
+   "rows": 0,
+   "coverage": null,
+   "error": null,
+   "stale_hours": null,
+   "notes": []
+  },
+  {
+   "name": "nflcom",
+   "label": "NFL.com projections",
+   "kind": "projections",
+   "access": "Scraped (auto-discovered)",
+   "status": "disabled",
+   "fetched_at": null,
+   "rows": 0,
+   "coverage": null,
+   "error": null,
+   "stale_hours": null,
+   "notes": []
+  },
+  {
+   "name": "fantasysixpack",
+   "label": "Fantasy Six Pack projections",
+   "kind": "projections",
+   "access": "Scraped (auto-discovered)",
+   "status": "disabled",
+   "fetched_at": null,
+   "rows": 0,
+   "coverage": null,
+   "error": null,
+   "stale_hours": null,
+   "notes": []
+  },
+  {
+   "name": "sleeper_status",
+   "label": "Sleeper injuries",
+   "kind": "status",
+   "access": "Documented public API (unofficial)",
+   "status": "ok",
+   "fetched_at": "2026-12-19T01:56:16Z",
+   "rows": 854,
+   "coverage": null,
+   "error": null,
+   "stale_hours": null,
+   "notes": []
+  },
+  {
+   "name": "nflverse_stats",
+   "label": "Historical stats",
+   "kind": "reference",
+   "access": "Open data (GitHub)",
+   "status": "ok",
+   "fetched_at": "2026-12-19T01:56:16Z",
+   "rows": 10733,
+   "coverage": null,
+   "error": null,
+   "stale_hours": null,
+   "notes": []
+  },
+  {
+   "name": "nflverse_team_stats",
+   "label": "Team stats (DST results)",
+   "kind": "reference",
+   "access": "Open data (GitHub)",
+   "status": "ok",
+   "fetched_at": "2026-12-19T01:56:16Z",
+   "rows": 418,
+   "coverage": null,
+   "error": null,
    "stale_hours": null,
    "notes": [
-    "cached snapshot too old (81h)"
+    "2026 week 1: graded 208 players, consensus MAE 5.81, bias +0.38, 22% below floor",
+    "2026 week 2: graded 230 players, consensus MAE 5.27, bias -0.89, 27% below floor",
+    "2026 week 3: graded 223 players, consensus MAE 5.33, bias -0.06, 22% below floor",
+    "2026 week 4: graded 206 players, consensus MAE 5.89, bias +0.49, 23% below floor",
+    "2026 week 5: graded 194 players, consensus MAE 5.74, bias +0.13, 23% below floor",
+    "2026 week 6: graded 179 players, consensus MAE 5.16, bias -0.6, 21% below floor",
+    "2026 week 7: graded 177 players, consensus MAE 5.66, bias -0.25, 18% below floor",
+    "2026 week 8: graded 190 players, consensus MAE 5.77, bias -0.17, 19% below floor",
+    "2026 week 9: graded 194 players, consensus MAE 5.11, bias -0.49, 16% below floor",
+    "2026 week 10: graded 185 players, consensus MAE 5.65, bias +0.23, 20% below floor",
+    "2026 week 11: graded 174 players, consensus MAE 4.78, bias -0.66, 17% below floor",
+    "2026 week 12: graded 165 players, consensus MAE 5.09, bias +0.3, 17% below floor",
+    "2026 week 13: graded 187 players, consensus MAE 5.41, bias -0.25, 21% below floor",
+    "2026 week 14: graded 210 players, consensus MAE 5.61, bias +0.81, 16% below floor"
    ]
   }
  ],
- "failed": [
-  "draftkings"
- ],
- "match_report": {},
- "notes": []
+ "failed": [],
+ "match_report": {
+  "unmatched": {
+   "sleeper": [
+    {
+     "name": "Nicholas Singleton",
+     "pos": "RB",
+     "team": "TEN",
+     "points": 2.38
+    }
+   ],
+   "espn": [
+    {
+     "name": "Nicholas Singleton",
+     "pos": "RB",
+     "team": "TEN",
+     "points": 2.87
+    }
+   ],
+   "cbs": [
+    {
+     "name": "Christopher Brooks",
+     "pos": "RB",
+     "team": "GB",
+     "points": 3.1
+    },
+    {
+     "name": "Joe Mixon",
+     "pos": "RB",
+     "team": "HOU",
+     "points": 1.56
+    },
+    {
+     "name": "Nicholas Singleton",
+     "pos": "RB",
+     "team": "TEN",
+     "points": 1.44
+    }
+   ],
+   "vegas_dst": []
+  },
+  "no_projection": [],
+  "calibration": {}
+ },
+ "notes": [
+  "history: week 15 snapshot belongs to draft group 157850, which has started; not overwritten with draft group 158281"
+ ]
 }
