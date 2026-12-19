@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T01:56:16Z",
+ "generated_at": "2026-12-19T15:20:08Z",
  "sources": [
   {
    "name": "draftkings_csv",
@@ -22,7 +22,7 @@
    "kind": "salaries",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-19T01:56:16Z",
+   "fetched_at": "2026-12-19T15:20:08Z",
    "rows": 689,
    "coverage": null,
    "error": null,
@@ -38,7 +38,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-19T01:56:16Z",
+   "fetched_at": "2026-12-19T15:20:08Z",
    "rows": 4228,
    "coverage": null,
    "error": null,
@@ -51,7 +51,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-19T01:56:16Z",
+   "fetched_at": "2026-12-19T15:20:08Z",
    "rows": 272,
    "coverage": null,
    "error": null,
@@ -64,7 +64,7 @@
    "kind": "projections",
    "access": "Undocumented public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-19T01:56:16Z",
+   "fetched_at": "2026-12-19T15:20:08Z",
    "rows": 451,
    "coverage": 0.982,
    "error": null,
@@ -77,9 +77,9 @@
    "kind": "projections",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-19T01:56:16Z",
+   "fetched_at": "2026-12-19T15:20:08Z",
    "rows": 341,
-   "coverage": 0.951,
+   "coverage": 0.958,
    "error": null,
    "stale_hours": null,
    "notes": [
@@ -93,7 +93,7 @@
    "kind": "projections",
    "access": "Scraped HTML",
    "status": "ok",
-   "fetched_at": "2026-12-19T01:56:16Z",
+   "fetched_at": "2026-12-19T15:20:08Z",
    "rows": 364,
    "coverage": 0.986,
    "error": null,
@@ -106,7 +106,7 @@
    "kind": "projections",
    "access": "Derived from nflverse lines",
    "status": "ok",
-   "fetched_at": "2026-12-19T01:56:16Z",
+   "fetched_at": "2026-12-19T15:20:08Z",
    "rows": 26,
    "coverage": 1.0,
    "error": null,
@@ -241,7 +241,9 @@
    "coverage": null,
    "error": null,
    "stale_hours": null,
-   "notes": []
+   "notes": [
+    "reused download from 13.4h ago (refreshed every 20h)"
+   ]
   },
   {
    "name": "nflverse_stats",
@@ -249,7 +251,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-19T01:56:16Z",
+   "fetched_at": "2026-12-19T15:20:08Z",
    "rows": 10733,
    "coverage": null,
    "error": null,
@@ -262,7 +264,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-19T01:56:16Z",
+   "fetched_at": "2026-12-19T15:20:08Z",
    "rows": 418,
    "coverage": null,
    "error": null,
