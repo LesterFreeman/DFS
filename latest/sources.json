@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T01:43:58Z",
+ "generated_at": "2026-12-20T15:31:29Z",
  "sources": [
   {
    "name": "draftkings_csv",
@@ -22,7 +22,7 @@
    "kind": "salaries",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-20T01:43:58Z",
+   "fetched_at": "2026-12-20T15:31:29Z",
    "rows": 689,
    "coverage": null,
    "error": null,
@@ -38,7 +38,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-20T01:43:58Z",
+   "fetched_at": "2026-12-20T15:31:29Z",
    "rows": 4228,
    "coverage": null,
    "error": null,
@@ -51,7 +51,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-20T01:43:58Z",
+   "fetched_at": "2026-12-20T15:31:29Z",
    "rows": 272,
    "coverage": null,
    "error": null,
@@ -64,9 +64,9 @@
    "kind": "projections",
    "access": "Undocumented public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-20T01:43:58Z",
+   "fetched_at": "2026-12-20T15:31:29Z",
    "rows": 448,
-   "coverage": 0.982,
+   "coverage": 0.976,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -77,9 +77,9 @@
    "kind": "projections",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-20T01:43:58Z",
+   "fetched_at": "2026-12-20T15:31:29Z",
    "rows": 340,
-   "coverage": 0.965,
+   "coverage": 0.958,
    "error": null,
    "stale_hours": null,
    "notes": [
@@ -93,9 +93,9 @@
    "kind": "projections",
    "access": "Scraped HTML",
    "status": "ok",
-   "fetched_at": "2026-12-20T01:43:58Z",
+   "fetched_at": "2026-12-20T15:31:29Z",
    "rows": 364,
-   "coverage": 0.986,
+   "coverage": 0.972,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -106,7 +106,7 @@
    "kind": "projections",
    "access": "Derived from nflverse lines",
    "status": "ok",
-   "fetched_at": "2026-12-20T01:43:58Z",
+   "fetched_at": "2026-12-20T15:31:29Z",
    "rows": 26,
    "coverage": 1.0,
    "error": null,
@@ -241,7 +241,9 @@
    "coverage": null,
    "error": null,
    "stale_hours": null,
-   "notes": []
+   "notes": [
+    "reused download from 13.8h ago (refreshed every 20h)"
+   ]
   },
   {
    "name": "nflverse_stats",
@@ -249,8 +251,8 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-20T01:43:58Z",
-   "rows": 10733,
+   "fetched_at": "2026-12-20T15:31:29Z",
+   "rows": 10780,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -262,8 +264,8 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-20T01:43:58Z",
-   "rows": 418,
+   "fetched_at": "2026-12-20T15:31:29Z",
+   "rows": 422,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -293,7 +295,7 @@
      "name": "Nicholas Singleton",
      "pos": "RB",
      "team": "TEN",
-     "points": 1.87
+     "points": 1.89
     }
    ],
    "espn": [
@@ -326,7 +328,14 @@
    ],
    "vegas_dst": []
   },
-  "no_projection": [],
+  "no_projection": [
+   {
+    "name": "Ollie Gordon II",
+    "pos": "RB",
+    "team": "MIA",
+    "salary": 5400
+   }
+  ],
   "calibration": {}
  },
  "notes": [
