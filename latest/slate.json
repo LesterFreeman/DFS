@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T17:35:48Z",
+ "generated_at": "2026-12-20T19:32:12Z",
  "sample": false,
  "season": 2026,
  "week": 15,
@@ -158,11 +158,11 @@
    "away": "NE",
    "home": "KC",
    "kickoff": "2026-12-22T01:15:00Z",
-   "total": 36.5,
+   "total": 37.5,
    "spread": 10.5,
    "implied": {
-    "KC": 23.5,
-    "NE": 13.0
+    "KC": 24.0,
+    "NE": 13.5
    }
   }
  ],
