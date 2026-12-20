@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T20:16:16Z",
+ "generated_at": "2026-12-20T21:54:20Z",
  "sources": [
   {
    "name": "draftkings_csv",
@@ -22,7 +22,7 @@
    "kind": "salaries",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-20T20:16:16Z",
+   "fetched_at": "2026-12-20T21:54:20Z",
    "rows": 689,
    "coverage": null,
    "error": null,
@@ -38,7 +38,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-20T20:16:16Z",
+   "fetched_at": "2026-12-20T21:54:20Z",
    "rows": 4228,
    "coverage": null,
    "error": null,
@@ -51,7 +51,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-20T20:16:16Z",
+   "fetched_at": "2026-12-20T21:54:20Z",
    "rows": 272,
    "coverage": null,
    "error": null,
@@ -64,9 +64,9 @@
    "kind": "projections",
    "access": "Undocumented public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-20T20:16:16Z",
-   "rows": 437,
-   "coverage": 0.988,
+   "fetched_at": "2026-12-20T21:54:20Z",
+   "rows": 436,
+   "coverage": 0.943,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -77,13 +77,13 @@
    "kind": "projections",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-20T20:16:16Z",
-   "rows": 340,
-   "coverage": 0.971,
+   "fetched_at": "2026-12-20T21:54:20Z",
+   "rows": 339,
+   "coverage": 0.919,
    "error": null,
    "stale_hours": null,
    "notes": [
-    "limit 1000 + sort by owned: 1000 players, 340 week-15 projections",
+    "limit 1000 + sort by owned: 1000 players, 339 week-15 projections",
     "using: limit 1000 + sort by owned"
    ]
   },
@@ -93,9 +93,9 @@
    "kind": "projections",
    "access": "Scraped HTML",
    "status": "ok",
-   "fetched_at": "2026-12-20T20:16:16Z",
+   "fetched_at": "2026-12-20T21:54:20Z",
    "rows": 363,
-   "coverage": 0.986,
+   "coverage": 0.932,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -106,7 +106,7 @@
    "kind": "projections",
    "access": "Derived from nflverse lines",
    "status": "ok",
-   "fetched_at": "2026-12-20T20:16:16Z",
+   "fetched_at": "2026-12-20T21:54:20Z",
    "rows": 26,
    "coverage": 1.0,
    "error": null,
@@ -236,9 +236,9 @@
    "kind": "projections",
    "access": "Uploaded CSV",
    "status": "ok",
-   "fetched_at": "2026-12-20T20:16:16Z",
+   "fetched_at": "2026-12-20T21:54:20Z",
    "rows": 588,
-   "coverage": 1.0,
+   "coverage": 0.954,
    "error": null,
    "stale_hours": null,
    "notes": [
@@ -251,14 +251,12 @@
    "kind": "status",
    "access": "Documented public API (unofficial)",
    "status": "ok",
-   "fetched_at": "2026-12-20T01:43:58Z",
-   "rows": 854,
+   "fetched_at": "2026-12-20T21:54:20Z",
+   "rows": 853,
    "coverage": null,
    "error": null,
    "stale_hours": null,
-   "notes": [
-    "reused download from 18.5h ago (refreshed every 20h)"
-   ]
+   "notes": []
   },
   {
    "name": "nflverse_stats",
@@ -266,7 +264,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-20T20:16:16Z",
+   "fetched_at": "2026-12-20T21:54:20Z",
    "rows": 10780,
    "coverage": null,
    "error": null,
@@ -279,7 +277,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-20T20:16:16Z",
+   "fetched_at": "2026-12-20T21:54:20Z",
    "rows": 422,
    "coverage": null,
    "error": null,
@@ -363,7 +361,56 @@
     }
    ]
   },
-  "no_projection": [],
+  "no_projection": [
+   {
+    "name": "Bucky Irving",
+    "pos": "RB",
+    "team": "TB",
+    "salary": 7600
+   },
+   {
+    "name": "Trevor Lawrence",
+    "pos": "QB",
+    "team": "JAX",
+    "salary": 6200
+   },
+   {
+    "name": "Tyler Shough",
+    "pos": "QB",
+    "team": "NO",
+    "salary": 5600
+   },
+   {
+    "name": "Ollie Gordon II",
+    "pos": "RB",
+    "team": "MIA",
+    "salary": 5400
+   },
+   {
+    "name": "Quinshon Judkins",
+    "pos": "RB",
+    "team": "CLE",
+    "salary": 5200
+   },
+   {
+    "name": "Tyjae Spears",
+    "pos": "RB",
+    "team": "TEN",
+    "salary": 4500
+   },
+   {
+    "name": "Tucker Kraft",
+    "pos": "TE",
+    "team": "GB",
+    "salary": 4200
+   },
+   {
+    "name": "Darren Waller",
+    "pos": "TE",
+    "team": "CAR",
+    "salary": 3400
+   }
+  ],
   "calibration": {}
  },
  "notes": [

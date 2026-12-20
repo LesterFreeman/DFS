@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T20:16:16Z",
+ "generated_at": "2026-12-20T21:54:20Z",
  "sample": false,
  "season": 2026,
  "week": 15,
@@ -123,10 +123,10 @@
    "home": "LAR",
    "kickoff": "2026-12-20T21:25:00Z",
    "total": 51.5,
-   "spread": 3.5,
+   "spread": 4.5,
    "implied": {
-    "LAR": 27.5,
-    "DAL": 24.0
+    "LAR": 28.0,
+    "DAL": 23.5
    }
   },
   {
