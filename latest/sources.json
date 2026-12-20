@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T15:31:29Z",
+ "generated_at": "2026-12-20T17:35:48Z",
  "sources": [
   {
    "name": "draftkings_csv",
@@ -22,7 +22,7 @@
    "kind": "salaries",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-20T15:31:29Z",
+   "fetched_at": "2026-12-20T17:35:48Z",
    "rows": 689,
    "coverage": null,
    "error": null,
@@ -38,7 +38,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-20T15:31:29Z",
+   "fetched_at": "2026-12-20T17:35:48Z",
    "rows": 4228,
    "coverage": null,
    "error": null,
@@ -51,7 +51,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-20T15:31:29Z",
+   "fetched_at": "2026-12-20T17:35:48Z",
    "rows": 272,
    "coverage": null,
    "error": null,
@@ -64,9 +64,9 @@
    "kind": "projections",
    "access": "Undocumented public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-20T15:31:29Z",
-   "rows": 448,
-   "coverage": 0.976,
+   "fetched_at": "2026-12-20T17:35:48Z",
+   "rows": 449,
+   "coverage": 0.988,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -77,9 +77,9 @@
    "kind": "projections",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-20T15:31:29Z",
+   "fetched_at": "2026-12-20T17:35:48Z",
    "rows": 340,
-   "coverage": 0.958,
+   "coverage": 0.972,
    "error": null,
    "stale_hours": null,
    "notes": [
@@ -93,9 +93,9 @@
    "kind": "projections",
    "access": "Scraped HTML",
    "status": "ok",
-   "fetched_at": "2026-12-20T15:31:29Z",
-   "rows": 364,
-   "coverage": 0.972,
+   "fetched_at": "2026-12-20T17:35:48Z",
+   "rows": 363,
+   "coverage": 0.986,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -106,7 +106,7 @@
    "kind": "projections",
    "access": "Derived from nflverse lines",
    "status": "ok",
-   "fetched_at": "2026-12-20T15:31:29Z",
+   "fetched_at": "2026-12-20T17:35:48Z",
    "rows": 26,
    "coverage": 1.0,
    "error": null,
@@ -231,6 +231,21 @@
    "notes": []
   },
   {
+   "name": "fantasypros",
+   "label": "Fantasypros (uploaded)",
+   "kind": "projections",
+   "access": "Uploaded CSV",
+   "status": "ok",
+   "fetched_at": "2026-12-20T17:35:48Z",
+   "rows": 588,
+   "coverage": 1.0,
+   "error": null,
+   "stale_hours": null,
+   "notes": [
+    "using projections/fantasypros_week15_dst.csv (uploaded Sun Dec 20 17:34Z), projections/fantasypros_week15_flex.csv (uploaded Sun Dec 20 17:34Z), projections/fantasypros_week15_qb.csv (uploaded Sun Dec 20 17:34Z)"
+   ]
+  },
+  {
    "name": "sleeper_status",
    "label": "Sleeper injuries",
    "kind": "status",
@@ -242,7 +257,7 @@
    "error": null,
    "stale_hours": null,
    "notes": [
-    "reused download from 13.8h ago (refreshed every 20h)"
+    "reused download from 15.9h ago (refreshed every 20h)"
    ]
   },
   {
@@ -251,7 +266,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-20T15:31:29Z",
+   "fetched_at": "2026-12-20T17:35:48Z",
    "rows": 10780,
    "coverage": null,
    "error": null,
@@ -264,7 +279,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-20T15:31:29Z",
+   "fetched_at": "2026-12-20T17:35:48Z",
    "rows": 422,
    "coverage": null,
    "error": null,
@@ -295,7 +310,7 @@
      "name": "Nicholas Singleton",
      "pos": "RB",
      "team": "TEN",
-     "points": 1.89
+     "points": 1.94
     }
    ],
    "espn": [
@@ -326,16 +341,29 @@
      "points": 1.44
     }
    ],
-   "vegas_dst": []
+   "vegas_dst": [],
+   "fantasypros": [
+    {
+     "name": "Nicholas Singleton",
+     "pos": "RB",
+     "team": "TEN",
+     "points": 1.94
+    },
+    {
+     "name": "LaJohntay Wester",
+     "pos": "WR",
+     "team": "NYG",
+     "points": 0.0
+    },
+    {
+     "name": "Charlie Jones",
+     "pos": "WR",
+     "team": "NYG",
+     "points": 0.0
+    }
+   ]
   },
-  "no_projection": [
-   {
-    "name": "Ollie Gordon II",
-    "pos": "RB",
-    "team": "MIA",
-    "salary": 5400
-   }
-  ],
+  "no_projection": [],
   "calibration": {}
  },
  "notes": [
