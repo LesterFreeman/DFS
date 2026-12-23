@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T17:22:07Z",
+ "generated_at": "2026-12-23T16:59:33Z",
  "sources": [
   {
    "name": "draftkings_csv",
@@ -22,13 +22,13 @@
    "kind": "salaries",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-22T17:22:07Z",
-   "rows": 420,
+   "fetched_at": "2026-12-23T16:59:33Z",
+   "rows": 523,
    "coverage": null,
    "error": null,
    "stale_hours": null,
    "notes": [
-    "no Sunday-Monday slate listed (Sunday slates: Main); using Main (draft group 158533)",
+    "Sunday-Monday slate (Sun-Mon) (draft group 158535)",
     "draftables API refused; used fallback csv_endpoint"
    ]
   },
@@ -38,7 +38,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-22T17:22:07Z",
+   "fetched_at": "2026-12-23T16:59:33Z",
    "rows": 4228,
    "coverage": null,
    "error": null,
@@ -51,7 +51,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-22T17:22:07Z",
+   "fetched_at": "2026-12-23T16:59:33Z",
    "rows": 272,
    "coverage": null,
    "error": null,
@@ -64,8 +64,8 @@
    "kind": "projections",
    "access": "Undocumented public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-22T17:22:07Z",
-   "rows": 468,
+   "fetched_at": "2026-12-23T16:59:33Z",
+   "rows": 467,
    "coverage": 1.0,
    "error": null,
    "stale_hours": null,
@@ -77,9 +77,9 @@
    "kind": "projections",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-22T17:22:07Z",
+   "fetched_at": "2026-12-23T16:59:33Z",
    "rows": 349,
-   "coverage": 0.979,
+   "coverage": 0.975,
    "error": null,
    "stale_hours": null,
    "notes": [
@@ -93,9 +93,9 @@
    "kind": "projections",
    "access": "Scraped HTML",
    "status": "ok",
-   "fetched_at": "2026-12-22T17:22:07Z",
-   "rows": 364,
-   "coverage": 0.989,
+   "fetched_at": "2026-12-23T16:59:33Z",
+   "rows": 365,
+   "coverage": 0.992,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -106,8 +106,8 @@
    "kind": "projections",
    "access": "Derived from nflverse lines",
    "status": "ok",
-   "fetched_at": "2026-12-22T17:22:07Z",
-   "rows": 16,
+   "fetched_at": "2026-12-23T16:59:33Z",
+   "rows": 20,
    "coverage": 1.0,
    "error": null,
    "stale_hours": null,
@@ -236,8 +236,8 @@
    "kind": "status",
    "access": "Documented public API (unofficial)",
    "status": "ok",
-   "fetched_at": "2026-12-22T17:22:07Z",
-   "rows": 853,
+   "fetched_at": "2026-12-23T16:59:33Z",
+   "rows": 855,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -249,7 +249,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-22T17:22:07Z",
+   "fetched_at": "2026-12-23T16:59:33Z",
    "rows": 11070,
    "coverage": null,
    "error": null,
@@ -262,7 +262,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-22T17:22:07Z",
+   "fetched_at": "2026-12-23T16:59:33Z",
    "rows": 448,
    "coverage": null,
    "error": null,
@@ -310,13 +310,19 @@
      "name": "Hayden Rucci",
      "pos": "TE",
      "team": "LAC",
-     "points": 2.01
+     "points": 2.0
     },
     {
      "name": "Nicholas Singleton",
      "pos": "RB",
      "team": "TEN",
-     "points": 1.47
+     "points": 1.48
+    },
+    {
+     "name": "John FitzPatrick",
+     "pos": "TE",
+     "team": "KC",
+     "points": 1.22
     }
    ],
    "vegas_dst": []

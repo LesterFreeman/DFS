@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T17:22:07Z",
+ "generated_at": "2026-12-23T16:59:33Z",
  "sample": false,
  "season": 2026,
  "week": 16,
  "week_source": "schedule",
  "slate_date": "2026-12-27",
- "draft_group_id": 158533,
- "slate_label": "Main",
+ "draft_group_id": 158535,
+ "slate_label": "(Sun-Mon)",
  "games": [
   {
    "game": "ARI@NO",
@@ -15,10 +15,10 @@
    "home": "NO",
    "kickoff": "2026-12-27T18:00:00Z",
    "total": 44.5,
-   "spread": 6.5,
+   "spread": 6.0,
    "implied": {
-    "NO": 25.5,
-    "ARI": 19.0
+    "NO": 25.25,
+    "ARI": 19.25
    }
   },
   {
@@ -87,10 +87,10 @@
    "home": "LV",
    "kickoff": "2026-12-27T21:05:00Z",
    "total": 51.5,
-   "spread": 2.5,
+   "spread": 3.0,
    "implied": {
-    "LV": 27.0,
-    "TEN": 24.5
+    "LV": 27.25,
+    "TEN": 24.25
    }
   },
   {
@@ -98,11 +98,35 @@
    "away": "SF",
    "home": "KC",
    "kickoff": "2026-12-27T21:25:00Z",
-   "total": 47.5,
+   "total": 46.5,
    "spread": -3.0,
    "implied": {
-    "KC": 22.25,
-    "SF": 25.25
+    "KC": 21.75,
+    "SF": 24.75
+   }
+  },
+  {
+   "game": "JAX@DAL",
+   "away": "JAX",
+   "home": "DAL",
+   "kickoff": "2026-12-28T01:20:00Z",
+   "total": 54.5,
+   "spread": -3.5,
+   "implied": {
+    "DAL": 25.5,
+    "JAX": 29.0
+   }
+  },
+  {
+   "game": "NYG@DET",
+   "away": "NYG",
+   "home": "DET",
+   "kickoff": "2026-12-29T01:15:00Z",
+   "total": 50.5,
+   "spread": 5.5,
+   "implied": {
+    "DET": 28.0,
+    "NYG": 22.5
    }
   }
  ],
@@ -112,16 +136,12 @@
   "BUF",
   "CHI",
   "CIN",
-  "DAL",
   "DEN",
-  "DET",
   "GB",
   "HOU",
   "IND",
-  "JAX",
   "LAR",
   "MIN",
-  "NYG",
   "PHI",
   "SEA",
   "WAS"
