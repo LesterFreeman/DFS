@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T16:46:33Z",
+ "generated_at": "2026-12-27T19:57:56Z",
  "sources": [
   {
    "name": "draftkings_csv",
@@ -22,13 +22,13 @@
    "kind": "salaries",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-27T16:46:33Z",
+   "fetched_at": "2026-12-27T19:57:56Z",
    "rows": 528,
    "coverage": null,
    "error": null,
    "stale_hours": null,
    "notes": [
-    "Sunday-Monday slate (Sun-Mon) (draft group 158535)",
+    "kept this week's slate (Sun-Mon) after kickoff (DraftKings' lobby no longer lists it) (draft group 158535)",
     "draftables API refused; used fallback csv_endpoint"
    ]
   },
@@ -38,7 +38,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-27T16:46:33Z",
+   "fetched_at": "2026-12-27T19:57:56Z",
    "rows": 4229,
    "coverage": null,
    "error": null,
@@ -51,7 +51,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-27T16:46:33Z",
+   "fetched_at": "2026-12-27T19:57:56Z",
    "rows": 272,
    "coverage": null,
    "error": null,
@@ -64,8 +64,8 @@
    "kind": "projections",
    "access": "Undocumented public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-27T16:46:33Z",
-   "rows": 443,
+   "fetched_at": "2026-12-27T19:57:56Z",
+   "rows": 437,
    "coverage": 1.0,
    "error": null,
    "stale_hours": null,
@@ -77,13 +77,13 @@
    "kind": "projections",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-27T16:46:33Z",
-   "rows": 340,
-   "coverage": 0.982,
+   "fetched_at": "2026-12-27T19:57:56Z",
+   "rows": 341,
+   "coverage": 1.0,
    "error": null,
    "stale_hours": null,
    "notes": [
-    "limit 1000 + sort by owned: 1000 players, 340 week-16 projections",
+    "limit 1000 + sort by owned: 1000 players, 341 week-16 projections",
     "using: limit 1000 + sort by owned"
    ]
   },
@@ -93,8 +93,8 @@
    "kind": "projections",
    "access": "Scraped HTML",
    "status": "ok",
-   "fetched_at": "2026-12-27T16:46:33Z",
-   "rows": 364,
+   "fetched_at": "2026-12-27T19:57:56Z",
+   "rows": 363,
    "coverage": 1.0,
    "error": null,
    "stale_hours": null,
@@ -106,7 +106,7 @@
    "kind": "projections",
    "access": "Derived from nflverse lines",
    "status": "ok",
-   "fetched_at": "2026-12-27T16:46:33Z",
+   "fetched_at": "2026-12-27T19:57:56Z",
    "rows": 20,
    "coverage": 1.0,
    "error": null,
@@ -241,7 +241,9 @@
    "coverage": null,
    "error": null,
    "stale_hours": null,
-   "notes": []
+   "notes": [
+    "reused download from 3.2h ago (refreshed every 20h)"
+   ]
   },
   {
    "name": "nflverse_stats",
@@ -249,7 +251,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-27T16:46:33Z",
+   "fetched_at": "2026-12-27T19:57:56Z",
    "rows": 11203,
    "coverage": null,
    "error": null,
@@ -262,7 +264,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-27T16:46:33Z",
+   "fetched_at": "2026-12-27T19:57:56Z",
    "rows": 460,
    "coverage": null,
    "error": null,
@@ -294,7 +296,7 @@
      "name": "Nicholas Singleton",
      "pos": "RB",
      "team": "TEN",
-     "points": 1.09
+     "points": 1.25
     }
    ],
    "espn": [
@@ -324,5 +326,7 @@
   "no_projection": [],
   "calibration": {}
  },
- "notes": []
+ "notes": [
+  "history: kept the pre-kickoff projections of 317 players whose games have started"
+ ]
 }
