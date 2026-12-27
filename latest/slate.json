@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T15:59:32Z",
+ "generated_at": "2026-12-27T02:20:21Z",
  "sample": false,
  "season": 2026,
  "week": 16,
@@ -15,10 +15,10 @@
    "home": "NO",
    "kickoff": "2026-12-27T18:00:00Z",
    "total": 45.5,
-   "spread": 6.5,
+   "spread": 7.0,
    "implied": {
-    "NO": 26.0,
-    "ARI": 19.5
+    "NO": 26.25,
+    "ARI": 19.25
    }
   },
   {
@@ -74,11 +74,11 @@
    "away": "TB",
    "home": "ATL",
    "kickoff": "2026-12-27T18:00:00Z",
-   "total": 41.5,
-   "spread": -3.0,
+   "total": 40.5,
+   "spread": -3.5,
    "implied": {
-    "ATL": 19.25,
-    "TB": 22.25
+    "ATL": 18.5,
+    "TB": 22.0
    }
   },
   {
@@ -110,11 +110,11 @@
    "away": "JAX",
    "home": "DAL",
    "kickoff": "2026-12-28T01:20:00Z",
-   "total": 55.5,
+   "total": 54.5,
    "spread": -3.5,
    "implied": {
-    "DAL": 26.0,
-    "JAX": 29.5
+    "DAL": 25.5,
+    "JAX": 29.0
    }
   },
   {
