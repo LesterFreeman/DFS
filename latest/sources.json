@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T20:58:37Z",
+ "generated_at": "2026-12-27T22:38:26Z",
  "sources": [
   {
    "name": "draftkings_csv",
@@ -22,7 +22,7 @@
    "kind": "salaries",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-27T20:58:37Z",
+   "fetched_at": "2026-12-27T22:38:26Z",
    "rows": 528,
    "coverage": null,
    "error": null,
@@ -38,7 +38,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-27T20:58:37Z",
+   "fetched_at": "2026-12-27T22:38:26Z",
    "rows": 4229,
    "coverage": null,
    "error": null,
@@ -51,7 +51,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-27T20:58:37Z",
+   "fetched_at": "2026-12-27T22:38:26Z",
    "rows": 272,
    "coverage": null,
    "error": null,
@@ -64,9 +64,9 @@
    "kind": "projections",
    "access": "Undocumented public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-27T20:58:37Z",
+   "fetched_at": "2026-12-27T22:38:26Z",
    "rows": 437,
-   "coverage": 1.0,
+   "coverage": 0.943,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -77,9 +77,9 @@
    "kind": "projections",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-27T20:58:37Z",
+   "fetched_at": "2026-12-27T22:38:26Z",
    "rows": 341,
-   "coverage": 1.0,
+   "coverage": 0.925,
    "error": null,
    "stale_hours": null,
    "notes": [
@@ -93,9 +93,9 @@
    "kind": "projections",
    "access": "Scraped HTML",
    "status": "ok",
-   "fetched_at": "2026-12-27T20:58:37Z",
+   "fetched_at": "2026-12-27T22:38:26Z",
    "rows": 363,
-   "coverage": 1.0,
+   "coverage": 0.925,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -106,7 +106,7 @@
    "kind": "projections",
    "access": "Derived from nflverse lines",
    "status": "ok",
-   "fetched_at": "2026-12-27T20:58:37Z",
+   "fetched_at": "2026-12-27T22:38:26Z",
    "rows": 20,
    "coverage": 1.0,
    "error": null,
@@ -242,7 +242,7 @@
    "error": null,
    "stale_hours": null,
    "notes": [
-    "reused download from 4.2h ago (refreshed every 20h)"
+    "reused download from 5.9h ago (refreshed every 20h)"
    ]
   },
   {
@@ -251,8 +251,8 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-27T20:58:37Z",
-   "rows": 11203,
+   "fetched_at": "2026-12-27T22:38:26Z",
+   "rows": 11336,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -264,8 +264,8 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-27T20:58:37Z",
-   "rows": 460,
+   "fetched_at": "2026-12-27T22:38:26Z",
+   "rows": 472,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -323,10 +323,59 @@
    ],
    "vegas_dst": []
   },
-  "no_projection": [],
+  "no_projection": [
+   {
+    "name": "Bijan Robinson",
+    "pos": "RB",
+    "team": "ATL",
+    "salary": 7500
+   },
+   {
+    "name": "Bucky Irving",
+    "pos": "RB",
+    "team": "TB",
+    "salary": 7400
+   },
+   {
+    "name": "Drake London",
+    "pos": "WR",
+    "team": "ATL",
+    "salary": 6400
+   },
+   {
+    "name": "Lamar Jackson",
+    "pos": "QB",
+    "team": "BAL",
+    "salary": 6300
+   },
+   {
+    "name": "Tyler Shough",
+    "pos": "QB",
+    "team": "NO",
+    "salary": 5800
+   },
+   {
+    "name": "Tre' Harris",
+    "pos": "WR",
+    "team": "LAC",
+    "salary": 4100
+   },
+   {
+    "name": "Pat Freiermuth",
+    "pos": "TE",
+    "team": "PIT",
+    "salary": 3500
+   },
+   {
+    "name": "Darren Waller",
+    "pos": "TE",
+    "team": "CAR",
+    "salary": 3400
+   }
+  ],
   "calibration": {}
  },
  "notes": [
-  "history: kept the pre-kickoff projections of 317 players whose games have started"
+  "history: kept the pre-kickoff projections of 426 players whose games have started"
  ]
 }
