@@ -22228,12 +22228,12 @@
   "kickoff": null,
   "late": false,
   "salary": 2500,
-  "status": "ACTIVE",
+  "status": "O",
   "status_detail": {
-   "draftkings": "ACTIVE",
+   "draftkings": "O",
    "sleeper": "ACTIVE"
   },
-  "status_conflict": false,
+  "status_conflict": true,
   "projections": {
    "sleeper": 5.08,
    "espn": 4.02,
@@ -22259,7 +22259,7 @@
   "cv": 0.813,
   "hist_games": 16,
   "hist_mean": 3.49,
-  "in_pool": true,
+  "in_pool": false,
   "log": [
    {
     "week": 15,
