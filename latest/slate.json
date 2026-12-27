@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-27T02:20:21Z",
+ "generated_at": "2026-12-27T16:46:33Z",
  "sample": false,
  "season": 2026,
  "week": 16,
@@ -14,11 +14,11 @@
    "away": "ARI",
    "home": "NO",
    "kickoff": "2026-12-27T18:00:00Z",
-   "total": 45.5,
-   "spread": 7.0,
+   "total": 44.5,
+   "spread": 7.5,
    "implied": {
-    "NO": 26.25,
-    "ARI": 19.25
+    "NO": 26.0,
+    "ARI": 18.5
    }
   },
   {
@@ -38,11 +38,11 @@
    "away": "CLE",
    "home": "BAL",
    "kickoff": "2026-12-27T18:00:00Z",
-   "total": 41.5,
+   "total": 42.5,
    "spread": 3.0,
    "implied": {
-    "BAL": 22.25,
-    "CLE": 19.25
+    "BAL": 22.75,
+    "CLE": 19.75
    }
   },
   {
@@ -62,11 +62,11 @@
    "away": "NE",
    "home": "NYJ",
    "kickoff": "2026-12-27T18:00:00Z",
-   "total": 40.5,
+   "total": 41.5,
    "spread": 2.5,
    "implied": {
-    "NYJ": 21.5,
-    "NE": 19.0
+    "NYJ": 22.0,
+    "NE": 19.5
    }
   },
   {
@@ -75,10 +75,10 @@
    "home": "ATL",
    "kickoff": "2026-12-27T18:00:00Z",
    "total": 40.5,
-   "spread": -3.5,
+   "spread": -3.0,
    "implied": {
-    "ATL": 18.5,
-    "TB": 22.0
+    "ATL": 18.75,
+    "TB": 21.75
    }
   },
   {
@@ -98,11 +98,11 @@
    "away": "SF",
    "home": "KC",
    "kickoff": "2026-12-27T21:25:00Z",
-   "total": 46.5,
+   "total": 47.5,
    "spread": -2.5,
    "implied": {
-    "KC": 22.0,
-    "SF": 24.5
+    "KC": 22.5,
+    "SF": 25.0
    }
   },
   {
@@ -110,11 +110,11 @@
    "away": "JAX",
    "home": "DAL",
    "kickoff": "2026-12-28T01:20:00Z",
-   "total": 54.5,
-   "spread": -3.5,
+   "total": 55.5,
+   "spread": -3.0,
    "implied": {
-    "DAL": 25.5,
-    "JAX": 29.0
+    "DAL": 26.25,
+    "JAX": 29.25
    }
   },
   {
