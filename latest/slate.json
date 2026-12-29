@@ -1,149 +1,159 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T20:36:27Z",
+ "generated_at": "2026-12-29T17:41:04Z",
  "sample": false,
  "season": 2026,
- "week": 16,
+ "week": 17,
  "week_source": "schedule",
- "slate_date": "2026-12-28",
- "draft_group_id": 158535,
- "slate_label": "(Sun-Mon)",
+ "slate_date": "2027-01-03",
+ "draft_group_id": 155989,
+ "slate_label": "Main",
  "games": [
   {
-   "game": "ARI@NO",
-   "away": "ARI",
-   "home": "NO",
-   "kickoff": "2026-12-27T18:00:00Z",
-   "total": 44.5,
-   "spread": 7.5,
-   "implied": {
-    "NO": 26.0,
-    "ARI": 18.5
-   }
-  },
-  {
-   "game": "CAR@PIT",
-   "away": "CAR",
-   "home": "PIT",
-   "kickoff": "2026-12-27T18:00:00Z",
-   "total": 42.5,
-   "spread": -3.0,
-   "implied": {
-    "PIT": 19.75,
-    "CAR": 22.75
-   }
-  },
-  {
-   "game": "CLE@BAL",
-   "away": "CLE",
-   "home": "BAL",
-   "kickoff": "2026-12-27T18:00:00Z",
-   "total": 42.5,
-   "spread": 3.0,
-   "implied": {
-    "BAL": 22.75,
-    "CLE": 19.75
-   }
-  },
-  {
-   "game": "LAC@MIA",
-   "away": "LAC",
+   "game": "BUF@MIA",
+   "away": "BUF",
    "home": "MIA",
-   "kickoff": "2026-12-27T18:00:00Z",
-   "total": 42.5,
+   "kickoff": "2027-01-03T18:00:00Z",
+   "total": 43.5,
+   "spread": -17.5,
+   "implied": {
+    "MIA": 13.0,
+    "BUF": 30.5
+   }
+  },
+  {
+   "game": "IND@CLE",
+   "away": "IND",
+   "home": "CLE",
+   "kickoff": "2027-01-03T18:00:00Z",
+   "total": 40.5,
+   "spread": 4.5,
+   "implied": {
+    "CLE": 22.5,
+    "IND": 18.0
+   }
+  },
+  {
+   "game": "LAR@TB",
+   "away": "LAR",
+   "home": "TB",
+   "kickoff": "2027-01-03T18:00:00Z",
+   "total": 40.5,
+   "spread": -3.5,
+   "implied": {
+    "TB": 18.5,
+    "LAR": 22.0
+   }
+  },
+  {
+   "game": "MIN@NYJ",
+   "away": "MIN",
+   "home": "NYJ",
+   "kickoff": "2027-01-03T18:00:00Z",
+   "total": 37.5,
    "spread": -4.5,
    "implied": {
-    "MIA": 19.0,
-    "LAC": 23.5
+    "NYJ": 16.5,
+    "MIN": 21.0
    }
   },
   {
-   "game": "NE@NYJ",
-   "away": "NE",
-   "home": "NYJ",
-   "kickoff": "2026-12-27T18:00:00Z",
-   "total": 41.5,
-   "spread": 2.5,
-   "implied": {
-    "NYJ": 22.0,
-    "NE": 19.5
-   }
-  },
-  {
-   "game": "TB@ATL",
-   "away": "TB",
+   "game": "NO@ATL",
+   "away": "NO",
    "home": "ATL",
-   "kickoff": "2026-12-27T18:00:00Z",
-   "total": 40.5,
+   "kickoff": "2027-01-03T18:00:00Z",
+   "total": 44.5,
    "spread": -3.0,
    "implied": {
-    "ATL": 18.75,
-    "TB": 21.75
+    "ATL": 20.75,
+    "NO": 23.75
    }
   },
   {
-   "game": "TEN@LV",
-   "away": "TEN",
-   "home": "LV",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "total": 52.5,
-   "spread": 2.5,
+   "game": "NYG@DAL",
+   "away": "NYG",
+   "home": "DAL",
+   "kickoff": "2027-01-03T18:00:00Z",
+   "total": 53.5,
+   "spread": 3.0,
    "implied": {
-    "LV": 27.5,
-    "TEN": 25.0
+    "DAL": 28.25,
+    "NYG": 25.25
    }
   },
   {
-   "game": "SF@KC",
-   "away": "SF",
-   "home": "KC",
-   "kickoff": "2026-12-27T21:25:00Z",
-   "total": 47.5,
+   "game": "PIT@TEN",
+   "away": "PIT",
+   "home": "TEN",
+   "kickoff": "2027-01-03T18:00:00Z",
+   "total": 37.5,
    "spread": -1.5,
    "implied": {
-    "KC": 23.0,
-    "SF": 24.5
+    "TEN": 18.0,
+    "PIT": 19.5
    }
   },
   {
-   "game": "JAX@DAL",
-   "away": "JAX",
-   "home": "DAL",
-   "kickoff": "2026-12-28T01:20:00Z",
-   "total": 57.5,
+   "game": "SEA@CAR",
+   "away": "SEA",
+   "home": "CAR",
+   "kickoff": "2027-01-03T18:00:00Z",
+   "total": 45.5,
    "spread": -3.0,
    "implied": {
-    "DAL": 27.25,
-    "JAX": 30.25
+    "CAR": 21.25,
+    "SEA": 24.25
    }
   },
   {
-   "game": "NYG@DET",
-   "away": "NYG",
-   "home": "DET",
-   "kickoff": "2026-12-29T01:15:00Z",
-   "total": 50.5,
-   "spread": 7.0,
+   "game": "LV@ARI",
+   "away": "LV",
+   "home": "ARI",
+   "kickoff": "2027-01-03T21:05:00Z",
+   "total": 46.5,
+   "spread": -5.5,
    "implied": {
-    "DET": 28.75,
-    "NYG": 21.75
+    "ARI": 20.5,
+    "LV": 26.0
+   }
+  },
+  {
+   "game": "DET@CHI",
+   "away": "DET",
+   "home": "CHI",
+   "kickoff": "2027-01-03T21:25:00Z",
+   "total": 50.5,
+   "spread": 4.5,
+   "implied": {
+    "CHI": 27.5,
+    "DET": 23.0
+   }
+  },
+  {
+   "game": "PHI@SF",
+   "away": "PHI",
+   "home": "SF",
+   "kickoff": "2027-01-03T21:25:00Z",
+   "total": 40.5,
+   "spread": 17.5,
+   "implied": {
+    "SF": 29.0,
+    "PHI": 11.5
    }
   }
  ],
- "first_kickoff": "2026-12-27T18:00:00Z",
+ "first_kickoff": "2027-01-03T18:00:00Z",
  "byes": [],
  "off_slate_teams": [
-  "BUF",
-  "CHI",
+  "BAL",
   "CIN",
   "DEN",
   "GB",
   "HOU",
-  "IND",
-  "LAR",
-  "MIN",
-  "PHI",
-  "SEA",
+  "JAX",
+  "KC",
+  "LAC",
+  "NE",
   "WAS"
  ],
  "salary_cap": 50000,

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T20:36:27Z",
+ "generated_at": "2026-12-29T17:41:04Z",
  "sources": [
   {
    "name": "draftkings_csv",
@@ -22,13 +22,13 @@
    "kind": "salaries",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-28T20:36:27Z",
-   "rows": 528,
+   "fetched_at": "2026-12-29T17:41:04Z",
+   "rows": 575,
    "coverage": null,
    "error": null,
    "stale_hours": null,
    "notes": [
-    "kept this week's slate (Sun-Mon) after kickoff (DraftKings' lobby no longer lists it) (draft group 158535)",
+    "no Sunday-Monday slate listed (Sunday slates: Main); using Main (draft group 155989)",
     "draftables API refused; used fallback csv_endpoint"
    ]
   },
@@ -38,7 +38,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-28T20:36:27Z",
+   "fetched_at": "2026-12-29T17:41:04Z",
    "rows": 4229,
    "coverage": null,
    "error": null,
@@ -51,7 +51,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-28T20:36:27Z",
+   "fetched_at": "2026-12-29T17:41:04Z",
    "rows": 272,
    "coverage": null,
    "error": null,
@@ -64,9 +64,9 @@
    "kind": "projections",
    "access": "Undocumented public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-28T20:36:27Z",
-   "rows": 436,
-   "coverage": 0.905,
+   "fetched_at": "2026-12-29T17:41:04Z",
+   "rows": 470,
+   "coverage": 0.98,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -77,13 +77,13 @@
    "kind": "projections",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-28T20:36:27Z",
-   "rows": 340,
-   "coverage": 0.882,
+   "fetched_at": "2026-12-29T17:41:04Z",
+   "rows": 345,
+   "coverage": 0.969,
    "error": null,
    "stale_hours": null,
    "notes": [
-    "limit 1000 + sort by owned: 1000 players, 340 week-16 projections",
+    "limit 1000 + sort by owned: 1000 players, 345 week-17 projections",
     "using: limit 1000 + sort by owned"
    ]
   },
@@ -93,9 +93,9 @@
    "kind": "projections",
    "access": "Scraped HTML",
    "status": "ok",
-   "fetched_at": "2026-12-28T20:36:27Z",
-   "rows": 363,
-   "coverage": 0.882,
+   "fetched_at": "2026-12-29T17:41:04Z",
+   "rows": 364,
+   "coverage": 0.953,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -106,8 +106,8 @@
    "kind": "projections",
    "access": "Derived from nflverse lines",
    "status": "ok",
-   "fetched_at": "2026-12-28T20:36:27Z",
-   "rows": 20,
+   "fetched_at": "2026-12-29T17:41:04Z",
+   "rows": 22,
    "coverage": 1.0,
    "error": null,
    "stale_hours": null,
@@ -236,8 +236,8 @@
    "kind": "status",
    "access": "Documented public API (unofficial)",
    "status": "ok",
-   "fetched_at": "2026-12-28T20:36:27Z",
-   "rows": 855,
+   "fetched_at": "2026-12-29T17:41:04Z",
+   "rows": 854,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -249,8 +249,8 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-28T20:36:27Z",
-   "rows": 11401,
+   "fetched_at": "2026-12-29T17:41:04Z",
+   "rows": 11420,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -262,8 +262,8 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-28T20:36:27Z",
-   "rows": 478,
+   "fetched_at": "2026-12-29T17:41:04Z",
+   "rows": 480,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -282,7 +282,8 @@
     "2026 week 12: graded 165 players, consensus MAE 5.09, bias +0.3, 17% below floor",
     "2026 week 13: graded 187 players, consensus MAE 5.41, bias -0.25, 21% below floor",
     "2026 week 14: graded 210 players, consensus MAE 5.61, bias +0.81, 16% below floor",
-    "2026 week 15: not graded yet (snapshot has no games)"
+    "2026 week 15: not graded yet (snapshot has no games)",
+    "2026 week 16: graded 147 players, consensus MAE 5.7, bias -1.11, 24% below floor"
    ]
   }
  ],
@@ -294,7 +295,7 @@
      "name": "Nicholas Singleton",
      "pos": "RB",
      "team": "TEN",
-     "points": 1.25
+     "points": 0.93
     }
    ],
    "espn": [
@@ -302,114 +303,21 @@
      "name": "Nicholas Singleton",
      "pos": "RB",
      "team": "TEN",
-     "points": 3.28
+     "points": 0.94
     }
    ],
-   "cbs": [
-    {
-     "name": "Hayden Rucci",
-     "pos": "TE",
-     "team": "LAC",
-     "points": 2.0
-    },
-    {
-     "name": "Nicholas Singleton",
-     "pos": "RB",
-     "team": "TEN",
-     "points": 1.48
-    }
-   ],
+   "cbs": [],
    "vegas_dst": []
   },
   "no_projection": [
    {
-    "name": "Bijan Robinson",
-    "pos": "RB",
-    "team": "ATL",
-    "salary": 7500
-   },
-   {
-    "name": "Bucky Irving",
-    "pos": "RB",
-    "team": "TB",
-    "salary": 7400
-   },
-   {
-    "name": "Carnell Tate",
-    "pos": "WR",
-    "team": "TEN",
-    "salary": 7100
-   },
-   {
-    "name": "Drake London",
-    "pos": "WR",
-    "team": "ATL",
-    "salary": 6400
-   },
-   {
-    "name": "Lamar Jackson",
+    "name": "Geno Smith",
     "pos": "QB",
-    "team": "BAL",
-    "salary": 6300
-   },
-   {
-    "name": "Tyler Shough",
-    "pos": "QB",
-    "team": "NO",
-    "salary": 5800
-   },
-   {
-    "name": "Mike Evans",
-    "pos": "WR",
-    "team": "SF",
-    "salary": 5800
-   },
-   {
-    "name": "Deebo Samuel Sr.",
-    "pos": "WR",
-    "team": "SF",
-    "salary": 5500
-   },
-   {
-    "name": "Tyjae Spears",
-    "pos": "RB",
-    "team": "TEN",
-    "salary": 4500
-   },
-   {
-    "name": "De'Zhaun Stribling",
-    "pos": "WR",
-    "team": "SF",
-    "salary": 4300
-   },
-   {
-    "name": "Tre' Harris",
-    "pos": "WR",
-    "team": "LAC",
-    "salary": 4100
-   },
-   {
-    "name": "Pat Freiermuth",
-    "pos": "TE",
-    "team": "PIT",
-    "salary": 3500
-   },
-   {
-    "name": "Darren Waller",
-    "pos": "TE",
-    "team": "CAR",
-    "salary": 3400
-   },
-   {
-    "name": "Jake Ferguson",
-    "pos": "TE",
-    "team": "DAL",
-    "salary": 3300
+    "team": "NYJ",
+    "salary": 5200
    }
   ],
   "calibration": {}
  },
- "notes": [
-  "history: kept the pre-kickoff projections of 477 players whose games have started"
- ]
+ "notes": []
 }
