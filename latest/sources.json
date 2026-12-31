@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T22:17:21Z",
+ "generated_at": "2026-12-31T17:40:55Z",
  "sources": [
   {
    "name": "draftkings_csv",
@@ -22,7 +22,7 @@
    "kind": "salaries",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-30T22:17:21Z",
+   "fetched_at": "2026-12-31T17:40:55Z",
    "rows": 682,
    "coverage": null,
    "error": null,
@@ -38,7 +38,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-30T22:17:21Z",
+   "fetched_at": "2026-12-31T17:40:55Z",
    "rows": 4229,
    "coverage": null,
    "error": null,
@@ -51,7 +51,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-30T22:17:21Z",
+   "fetched_at": "2026-12-31T17:40:55Z",
    "rows": 272,
    "coverage": null,
    "error": null,
@@ -64,8 +64,8 @@
    "kind": "projections",
    "access": "Undocumented public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-30T22:17:21Z",
-   "rows": 465,
+   "fetched_at": "2026-12-31T17:40:55Z",
+   "rows": 464,
    "coverage": 0.989,
    "error": null,
    "stale_hours": null,
@@ -77,13 +77,13 @@
    "kind": "projections",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-30T22:17:21Z",
-   "rows": 343,
+   "fetched_at": "2026-12-31T17:40:55Z",
+   "rows": 342,
    "coverage": 0.98,
    "error": null,
    "stale_hours": null,
    "notes": [
-    "limit 1000 + sort by owned: 1000 players, 343 week-17 projections",
+    "limit 1000 + sort by owned: 1000 players, 342 week-17 projections",
     "using: limit 1000 + sort by owned"
    ]
   },
@@ -93,8 +93,8 @@
    "kind": "projections",
    "access": "Scraped HTML",
    "status": "ok",
-   "fetched_at": "2026-12-30T22:17:21Z",
-   "rows": 366,
+   "fetched_at": "2026-12-31T17:40:55Z",
+   "rows": 365,
    "coverage": 0.973,
    "error": null,
    "stale_hours": null,
@@ -106,7 +106,7 @@
    "kind": "projections",
    "access": "Derived from nflverse lines",
    "status": "ok",
-   "fetched_at": "2026-12-30T22:17:21Z",
+   "fetched_at": "2026-12-31T17:40:55Z",
    "rows": 26,
    "coverage": 1.0,
    "error": null,
@@ -241,7 +241,9 @@
    "coverage": null,
    "error": null,
    "stale_hours": null,
-   "notes": []
+   "notes": [
+    "reused download from 19.4h ago (refreshed every 20h)"
+   ]
   },
   {
    "name": "nflverse_stats",
@@ -249,8 +251,8 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-30T22:17:21Z",
-   "rows": 11420,
+   "fetched_at": "2026-12-31T17:40:55Z",
+   "rows": 11421,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -262,7 +264,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-30T22:17:21Z",
+   "fetched_at": "2026-12-31T17:40:55Z",
    "rows": 480,
    "coverage": null,
    "error": null,
@@ -312,6 +314,12 @@
      "pos": "RB",
      "team": "GB",
      "points": 2.73
+    },
+    {
+     "name": "Dare Ogunbowale",
+     "pos": "RB",
+     "team": "HOU",
+     "points": 1.14
     }
    ],
    "vegas_dst": []

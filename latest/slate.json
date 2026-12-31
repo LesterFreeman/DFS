@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T22:17:21Z",
+ "generated_at": "2026-12-31T17:40:55Z",
  "sample": false,
  "season": 2026,
  "week": 17,
@@ -26,11 +26,11 @@
    "away": "IND",
    "home": "CLE",
    "kickoff": "2027-01-03T18:00:00Z",
-   "total": 40.5,
-   "spread": 6.0,
+   "total": 41.5,
+   "spread": 6.5,
    "implied": {
-    "CLE": 23.25,
-    "IND": 17.25
+    "CLE": 24.0,
+    "IND": 17.5
    }
   },
   {
