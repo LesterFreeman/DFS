@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T17:40:55Z",
+ "generated_at": "2027-01-01T17:55:20Z",
  "sources": [
   {
    "name": "draftkings_csv",
@@ -22,7 +22,7 @@
    "kind": "salaries",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-31T17:40:55Z",
+   "fetched_at": "2027-01-01T17:55:20Z",
    "rows": 682,
    "coverage": null,
    "error": null,
@@ -38,7 +38,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-31T17:40:55Z",
+   "fetched_at": "2027-01-01T17:55:20Z",
    "rows": 4229,
    "coverage": null,
    "error": null,
@@ -51,7 +51,7 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-31T17:40:55Z",
+   "fetched_at": "2027-01-01T17:55:20Z",
    "rows": 272,
    "coverage": null,
    "error": null,
@@ -64,9 +64,9 @@
    "kind": "projections",
    "access": "Undocumented public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-31T17:40:55Z",
-   "rows": 464,
-   "coverage": 0.989,
+   "fetched_at": "2027-01-01T17:55:20Z",
+   "rows": 457,
+   "coverage": 0.966,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -77,13 +77,13 @@
    "kind": "projections",
    "access": "Unofficial public endpoint",
    "status": "ok",
-   "fetched_at": "2026-12-31T17:40:55Z",
-   "rows": 342,
-   "coverage": 0.98,
+   "fetched_at": "2027-01-01T17:55:20Z",
+   "rows": 343,
+   "coverage": 0.973,
    "error": null,
    "stale_hours": null,
    "notes": [
-    "limit 1000 + sort by owned: 1000 players, 342 week-17 projections",
+    "limit 1000 + sort by owned: 1000 players, 343 week-17 projections",
     "using: limit 1000 + sort by owned"
    ]
   },
@@ -93,9 +93,9 @@
    "kind": "projections",
    "access": "Scraped HTML",
    "status": "ok",
-   "fetched_at": "2026-12-31T17:40:55Z",
+   "fetched_at": "2027-01-01T17:55:20Z",
    "rows": 365,
-   "coverage": 0.973,
+   "coverage": 0.966,
    "error": null,
    "stale_hours": null,
    "notes": []
@@ -106,7 +106,7 @@
    "kind": "projections",
    "access": "Derived from nflverse lines",
    "status": "ok",
-   "fetched_at": "2026-12-31T17:40:55Z",
+   "fetched_at": "2027-01-01T17:55:20Z",
    "rows": 26,
    "coverage": 1.0,
    "error": null,
@@ -236,14 +236,12 @@
    "kind": "status",
    "access": "Documented public API (unofficial)",
    "status": "ok",
-   "fetched_at": "2026-12-30T22:17:21Z",
-   "rows": 857,
+   "fetched_at": "2027-01-01T17:55:20Z",
+   "rows": 858,
    "coverage": null,
    "error": null,
    "stale_hours": null,
-   "notes": [
-    "reused download from 19.4h ago (refreshed every 20h)"
-   ]
+   "notes": []
   },
   {
    "name": "nflverse_stats",
@@ -251,8 +249,8 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-31T17:40:55Z",
-   "rows": 11421,
+   "fetched_at": "2027-01-01T17:55:20Z",
+   "rows": 11442,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -264,8 +262,8 @@
    "kind": "reference",
    "access": "Open data (GitHub)",
    "status": "ok",
-   "fetched_at": "2026-12-31T17:40:55Z",
-   "rows": 480,
+   "fetched_at": "2027-01-01T17:55:20Z",
+   "rows": 482,
    "coverage": null,
    "error": null,
    "stale_hours": null,
@@ -305,7 +303,7 @@
      "name": "Nicholas Singleton",
      "pos": "RB",
      "team": "TEN",
-     "points": 0.95
+     "points": 0.96
     }
    ],
    "cbs": [
