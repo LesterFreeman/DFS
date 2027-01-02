@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T17:55:20Z",
+ "generated_at": "2027-01-02T03:10:46Z",
  "sample": false,
  "season": 2026,
  "week": 17,
@@ -15,10 +15,10 @@
    "home": "MIA",
    "kickoff": "2027-01-03T18:00:00Z",
    "total": 44.5,
-   "spread": -16.5,
+   "spread": -15.5,
    "implied": {
-    "MIA": 14.0,
-    "BUF": 30.5
+    "MIA": 14.5,
+    "BUF": 30.0
    }
   },
   {
@@ -123,10 +123,10 @@
    "home": "CHI",
    "kickoff": "2027-01-03T21:25:00Z",
    "total": 49.5,
-   "spread": 6.0,
+   "spread": 5.5,
    "implied": {
-    "CHI": 27.75,
-    "DET": 21.75
+    "CHI": 27.5,
+    "DET": 22.0
    }
   },
   {
@@ -135,10 +135,10 @@
    "home": "SF",
    "kickoff": "2027-01-03T21:25:00Z",
    "total": 38.5,
-   "spread": 15.5,
+   "spread": 16.5,
    "implied": {
-    "SF": 27.0,
-    "PHI": 11.5
+    "SF": 27.5,
+    "PHI": 11.0
    }
   },
   {
